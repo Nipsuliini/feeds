@@ -4,22 +4,72 @@
     <title>kauppakeskuswilla</title>
     <link>https://www.kauppakeskuswilla.fi/</link>
     <description>Product feed – kauppakeskuswilla</description>
-    <lastBuildDate>Thu, 10 Dec 2026 10:18:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:28:30 +0000</lastBuildDate>
     <item>
-            <g:id>offer-28326</g:id>
-            <g:title>Pipot | Euro Moda</g:title>
+            <g:id>offer-36242</g:id>
+            <g:title>Pyjamasetti | Luhta Brand Store</g:title>
+            <g:description>Luhta pyjamasetti 59,90.</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/luhta-brand-store</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/12/Naiset_pyjamasetti_1080x1080-2.png</g:image_link>
+            <g:price>79.80 EUR</g:price>
+            <g:sale_price>59.90 EUR</g:sale_price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Luhta Brand Store</g:brand>
+            <g:product_type>Tarjoukset &gt; Muoti ja pukeutuminen</g:product_type>
+            <g:custom_label_0>Luhta Brand Store</g:custom_label_0>
+            <g:custom_label_1>59,90 €</g:custom_label_1>
+            <g:custom_label_2>59,90 €</g:custom_label_2>
+            <g:custom_label_3>11.12.–24.12.2026</g:custom_label_3>
+    </item>
+    <item>
+            <g:id>offer-36244</g:id>
+            <g:title>Luhta yöasu | Luhta Brand Store</g:title>
+            <g:description>Luhta yöasu</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/luhta-brand-store</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/12/2_32188_856_LA_669-2-square.jpg</g:image_link>
+            <g:price>59.90 EUR</g:price>
+            <g:sale_price>44.90 EUR</g:sale_price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Luhta Brand Store</g:brand>
+            <g:product_type>Tarjoukset &gt; Muoti ja pukeutuminen</g:product_type>
+            <g:custom_label_0>Luhta Brand Store</g:custom_label_0>
+            <g:custom_label_1>44,90 €</g:custom_label_1>
+            <g:custom_label_2>44,90 €</g:custom_label_2>
+            <g:custom_label_3>11.12.–24.12.2026</g:custom_label_3>
+    </item>
+    <item>
+            <g:id>offer-32419</g:id>
+            <g:title>Mekko | Euro Moda</g:title>
             <g:description>Useita värejä</g:description>
             <g:link>https://www.kauppakeskuswilla.fi/liike/euromoda</g:link>
-            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2024/10/57296260-bf41-4ca7-8287-b36516415347.jpeg</g:image_link>
-            <g:price>20.00 EUR</g:price>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2025/12/61915851-eda7-4793-ad65-9e5b37dbe94b.jpeg</g:image_link>
+            <g:price>29.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Euro Moda</g:brand>
             <g:product_type>Tarjoukset &gt; Muoti ja pukeutuminen</g:product_type>
             <g:custom_label_0>Euro Moda</g:custom_label_0>
-            <g:custom_label_1>20 €</g:custom_label_1>
-            <g:custom_label_2>20 €</g:custom_label_2>
-            <g:custom_label_3>10.12.–20.12.2026</g:custom_label_3>
+            <g:custom_label_1>29 €</g:custom_label_1>
+            <g:custom_label_3>11.12.–20.12.2026</g:custom_label_3>
+    </item>
+    <item>
+            <g:id>offer-32478</g:id>
+            <g:title>Mekko | Euro Moda</g:title>
+            <g:description>Useita värejä</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/euromoda</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2025/12/ec5e2eab-760f-42a5-884e-ff09c4ac3bc6-1.jpeg</g:image_link>
+            <g:price>59.00 EUR</g:price>
+            <g:sale_price>39.00 EUR</g:sale_price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Euro Moda</g:brand>
+            <g:product_type>Tarjoukset &gt; Muoti ja pukeutuminen</g:product_type>
+            <g:custom_label_0>Euro Moda</g:custom_label_0>
+            <g:custom_label_1>39 €</g:custom_label_1>
+            <g:custom_label_2>39 €</g:custom_label_2>
+            <g:custom_label_3>11.12.–20.12.2026</g:custom_label_3>
     </item>
     <item>
             <g:id>offer-12794</g:id>
@@ -69,6 +119,22 @@
             <g:custom_label_1>29 €</g:custom_label_1>
             <g:custom_label_2>29 €</g:custom_label_2>
             <g:custom_label_3>10.12.–12.12.2026</g:custom_label_3>
+    </item>
+    <item>
+            <g:id>offer-28326</g:id>
+            <g:title>Pipot | Euro Moda</g:title>
+            <g:description>Useita värejä</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/euromoda</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2024/10/57296260-bf41-4ca7-8287-b36516415347.jpeg</g:image_link>
+            <g:price>20.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Euro Moda</g:brand>
+            <g:product_type>Tarjoukset &gt; Muoti ja pukeutuminen</g:product_type>
+            <g:custom_label_0>Euro Moda</g:custom_label_0>
+            <g:custom_label_1>20 €</g:custom_label_1>
+            <g:custom_label_2>20 €</g:custom_label_2>
+            <g:custom_label_3>10.12.–20.12.2026</g:custom_label_3>
     </item>
     <item>
             <g:id>offer-18703</g:id>
@@ -218,74 +284,6 @@
             <g:custom_label_3>2.12.2026–31.1.2027</g:custom_label_3>
     </item>
     <item>
-            <g:id>offer-35054</g:id>
-            <g:title>2MOONS KRISTIE | Click Shoes</g:title>
-            <g:description>Musta venyke nilkkuri</g:description>
-            <g:link>https://www.kauppakeskuswilla.fi/liike/click-shoes</g:link>
-            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/08/KRISTIE-BLACK.jpg</g:image_link>
-            <g:price>79.90 EUR</g:price>
-            <g:sale_price>39.90 EUR</g:sale_price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Click Shoes</g:brand>
-            <g:product_type>Tarjoukset &gt; Muoti ja pukeutuminen</g:product_type>
-            <g:custom_label_0>Click Shoes</g:custom_label_0>
-            <g:custom_label_1>39,90 €</g:custom_label_1>
-            <g:custom_label_2>39,90 €</g:custom_label_2>
-            <g:custom_label_3>1.12.2026–31.1.2027</g:custom_label_3>
-    </item>
-    <item>
-            <g:id>offer-35839</g:id>
-            <g:title>2MOONS MURRAN | Click Shoes</g:title>
-            <g:description>Nilkkuri mustan ja ruskean värisenä</g:description>
-            <g:link>https://www.kauppakeskuswilla.fi/liike/click-shoes</g:link>
-            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/08/MURRAN-BRN.jpg</g:image_link>
-            <g:price>79.90 EUR</g:price>
-            <g:sale_price>39.90 EUR</g:sale_price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Click Shoes</g:brand>
-            <g:product_type>Tarjoukset &gt; Muoti ja pukeutuminen</g:product_type>
-            <g:custom_label_0>Click Shoes</g:custom_label_0>
-            <g:custom_label_1>39,90 €</g:custom_label_1>
-            <g:custom_label_2>39,90 €</g:custom_label_2>
-            <g:custom_label_3>1.12.2026–31.1.2027</g:custom_label_3>
-    </item>
-    <item>
-            <g:id>offer-35065</g:id>
-            <g:title>Catmandoo Chandler | Click Shoes</g:title>
-            <g:description>Miehille ruskea ja musta kävelykenkä</g:description>
-            <g:link>https://www.kauppakeskuswilla.fi/liike/click-shoes</g:link>
-            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/08/CHANDLER-CAM.jpg</g:image_link>
-            <g:price>49.90 EUR</g:price>
-            <g:sale_price>39.90 EUR</g:sale_price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Click Shoes</g:brand>
-            <g:product_type>Tarjoukset &gt; Muoti ja pukeutuminen</g:product_type>
-            <g:custom_label_0>Click Shoes</g:custom_label_0>
-            <g:custom_label_1>39,90 €</g:custom_label_1>
-            <g:custom_label_2>39,90 €</g:custom_label_2>
-            <g:custom_label_3>1.12.2026–31.1.2027</g:custom_label_3>
-    </item>
-    <item>
-            <g:id>offer-35841</g:id>
-            <g:title>2Moons Amabel | Click Shoes</g:title>
-            <g:description>Karvanilkkuri naisille väreinä musta ruskea ja luonnonvalkoinen</g:description>
-            <g:link>https://www.kauppakeskuswilla.fi/liike/click-shoes</g:link>
-            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/11/AMABEL.jpg</g:image_link>
-            <g:price>49.90 EUR</g:price>
-            <g:sale_price>29.90 EUR</g:sale_price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Click Shoes</g:brand>
-            <g:product_type>Tarjoukset &gt; Muoti ja pukeutuminen</g:product_type>
-            <g:custom_label_0>Click Shoes</g:custom_label_0>
-            <g:custom_label_1>29,90 €</g:custom_label_1>
-            <g:custom_label_2>29,90 €</g:custom_label_2>
-            <g:custom_label_3>1.12.2026–31.1.2027</g:custom_label_3>
-    </item>
-    <item>
             <g:id>offer-35067</g:id>
             <g:title>Catmandoo Lavon | Click Shoes</g:title>
             <g:description>Miehille vedenkestävä nilkkuri karvavuorella. Värit ruskea ja musta</g:description>
@@ -387,6 +385,22 @@
             <g:custom_label_3>1.12.2026–31.1.2027</g:custom_label_3>
     </item>
     <item>
+            <g:id>offer-29815</g:id>
+            <g:title>Näytönsuojat asennettuna | Fonum</g:title>
+            <g:description>Suojaa puhelimesi ja kellosi naarmuilta ja kolhuilta. Meiltä näytönsuojat jopa 10 000 eri puhelin- ja kellomallille.</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/fonum</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/11/fonum_kktuote_1080x1080.jpg</g:image_link>
+            <g:price>9.99 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Fonum</g:brand>
+            <g:product_type>Tarjoukset &gt; Palvelut</g:product_type>
+            <g:custom_label_0>Fonum</g:custom_label_0>
+            <g:custom_label_1>9,99 €</g:custom_label_1>
+            <g:custom_label_2>49,99 €</g:custom_label_2>
+            <g:custom_label_3>1.12.–31.12.2026</g:custom_label_3>
+    </item>
+    <item>
             <g:id>offer-35724</g:id>
             <g:title>Musse Efany | Click Shoes</g:title>
             <g:description>Nahkainen maihari</g:description>
@@ -436,22 +450,6 @@
             <g:custom_label_1>39,90 €</g:custom_label_1>
             <g:custom_label_2>39,90 €</g:custom_label_2>
             <g:custom_label_3>1.12.2026–31.1.2027</g:custom_label_3>
-    </item>
-    <item>
-            <g:id>offer-29815</g:id>
-            <g:title>Näytönsuojat asennettuna | Fonum</g:title>
-            <g:description>Suojaa puhelimesi ja kellosi naarmuilta ja kolhuilta. Meiltä näytönsuojat jopa 10 000 eri puhelin- ja kellomallille.</g:description>
-            <g:link>https://www.kauppakeskuswilla.fi/liike/fonum</g:link>
-            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/11/fonum_kktuote_1080x1080.jpg</g:image_link>
-            <g:price>9.99 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Fonum</g:brand>
-            <g:product_type>Tarjoukset &gt; Palvelut</g:product_type>
-            <g:custom_label_0>Fonum</g:custom_label_0>
-            <g:custom_label_1>9,99 €</g:custom_label_1>
-            <g:custom_label_2>49,99 €</g:custom_label_2>
-            <g:custom_label_3>1.12.–31.12.2026</g:custom_label_3>
     </item>
     <item>
             <g:id>offer-35734</g:id>
@@ -606,21 +604,72 @@
             <g:custom_label_3>1.12.–24.12.2026</g:custom_label_3>
     </item>
     <item>
-            <g:id>offer-25778</g:id>
-            <g:title>Nivelteho 120+60 kaps | BioPro</g:title>
-            <g:description>Rakennusaineita &amp; voitelua niveliin! Nivelteho Nivelvoide 120ml 18,90.</g:description>
-            <g:link>https://www.kauppakeskuswilla.fi/liike/biopro</g:link>
-            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/11/NivelTeho-some-1080-x1080px.jpg</g:image_link>
-            <g:price>38.90 EUR</g:price>
+            <g:id>offer-35054</g:id>
+            <g:title>2MOONS KRISTIE | Click Shoes</g:title>
+            <g:description>Musta venyke nilkkuri</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/click-shoes</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/08/KRISTIE-BLACK.jpg</g:image_link>
+            <g:price>79.90 EUR</g:price>
+            <g:sale_price>39.90 EUR</g:sale_price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Click Shoes</g:brand>
+            <g:product_type>Tarjoukset &gt; Muoti ja pukeutuminen</g:product_type>
+            <g:custom_label_0>Click Shoes</g:custom_label_0>
+            <g:custom_label_1>39,90 €</g:custom_label_1>
+            <g:custom_label_2>39,90 €</g:custom_label_2>
+            <g:custom_label_3>1.12.2026–31.1.2027</g:custom_label_3>
+    </item>
+    <item>
+            <g:id>offer-35839</g:id>
+            <g:title>2MOONS MURRAN | Click Shoes</g:title>
+            <g:description>Nilkkuri mustan ja ruskean värisenä</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/click-shoes</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/08/MURRAN-BRN.jpg</g:image_link>
+            <g:price>79.90 EUR</g:price>
+            <g:sale_price>39.90 EUR</g:sale_price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Click Shoes</g:brand>
+            <g:product_type>Tarjoukset &gt; Muoti ja pukeutuminen</g:product_type>
+            <g:custom_label_0>Click Shoes</g:custom_label_0>
+            <g:custom_label_1>39,90 €</g:custom_label_1>
+            <g:custom_label_2>39,90 €</g:custom_label_2>
+            <g:custom_label_3>1.12.2026–31.1.2027</g:custom_label_3>
+    </item>
+    <item>
+            <g:id>offer-35065</g:id>
+            <g:title>Catmandoo Chandler | Click Shoes</g:title>
+            <g:description>Miehille ruskea ja musta kävelykenkä</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/click-shoes</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/08/CHANDLER-CAM.jpg</g:image_link>
+            <g:price>49.90 EUR</g:price>
+            <g:sale_price>39.90 EUR</g:sale_price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Click Shoes</g:brand>
+            <g:product_type>Tarjoukset &gt; Muoti ja pukeutuminen</g:product_type>
+            <g:custom_label_0>Click Shoes</g:custom_label_0>
+            <g:custom_label_1>39,90 €</g:custom_label_1>
+            <g:custom_label_2>39,90 €</g:custom_label_2>
+            <g:custom_label_3>1.12.2026–31.1.2027</g:custom_label_3>
+    </item>
+    <item>
+            <g:id>offer-35841</g:id>
+            <g:title>2Moons Amabel | Click Shoes</g:title>
+            <g:description>Karvanilkkuri naisille väreinä musta ruskea ja luonnonvalkoinen</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/click-shoes</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/11/AMABEL.jpg</g:image_link>
+            <g:price>49.90 EUR</g:price>
             <g:sale_price>29.90 EUR</g:sale_price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>BioPro</g:brand>
-            <g:product_type>Tarjoukset &gt; Kauneus ja hyvinvointi</g:product_type>
-            <g:custom_label_0>BioPro</g:custom_label_0>
+            <g:brand>Click Shoes</g:brand>
+            <g:product_type>Tarjoukset &gt; Muoti ja pukeutuminen</g:product_type>
+            <g:custom_label_0>Click Shoes</g:custom_label_0>
             <g:custom_label_1>29,90 €</g:custom_label_1>
             <g:custom_label_2>29,90 €</g:custom_label_2>
-            <g:custom_label_3>30.11.–31.12.2026</g:custom_label_3>
+            <g:custom_label_3>1.12.2026–31.1.2027</g:custom_label_3>
     </item>
     <item>
             <g:id>offer-14220</g:id>
@@ -707,6 +756,23 @@
             <g:custom_label_3>30.11.–24.12.2026</g:custom_label_3>
     </item>
     <item>
+            <g:id>offer-25778</g:id>
+            <g:title>Nivelteho 120+60 kaps | BioPro</g:title>
+            <g:description>Rakennusaineita &amp; voitelua niveliin! Nivelteho Nivelvoide 120ml 18,90.</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/biopro</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/11/NivelTeho-some-1080-x1080px.jpg</g:image_link>
+            <g:price>38.90 EUR</g:price>
+            <g:sale_price>29.90 EUR</g:sale_price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>BioPro</g:brand>
+            <g:product_type>Tarjoukset &gt; Kauneus ja hyvinvointi</g:product_type>
+            <g:custom_label_0>BioPro</g:custom_label_0>
+            <g:custom_label_1>29,90 €</g:custom_label_1>
+            <g:custom_label_2>29,90 €</g:custom_label_2>
+            <g:custom_label_3>30.11.–31.12.2026</g:custom_label_3>
+    </item>
+    <item>
             <g:id>offer-36126</g:id>
             <g:title>Värikynät | Clas Ohlson</g:title>
             <g:description>värikynät 120 kpl</g:description>
@@ -756,74 +822,6 @@
             <g:custom_label_1>20 €</g:custom_label_1>
             <g:custom_label_2>20 €</g:custom_label_2>
             <g:custom_label_3>22.11.2026–30.11.2027</g:custom_label_3>
-    </item>
-    <item>
-            <g:id>offer-5926</g:id>
-            <g:title>Erä MOROCCANOIL-tuotteita | Kampaamo-myymälä Clips</g:title>
-            <g:description>Moroccanoil tarjoaa täydellisen hiustuotteiden valikoiman, joka sisältää ainutlaatuisia tuotteita hiustenhoitoon- ja muotoiluun, jokaiselle hiustyypille sekä tarpeelle.</g:description>
-            <g:link>https://www.kauppakeskuswilla.fi/liike/kampaamo-myymala-clips</g:link>
-            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/02/Moroccanoil-ryhma-2026-pieni.jpg</g:image_link>
-            <g:price>31.95 EUR</g:price>
-            <g:sale_price>22.36 EUR</g:sale_price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kampaamo-myymälä Clips</g:brand>
-            <g:product_type>Tarjoukset &gt; Kauneus ja hyvinvointi</g:product_type>
-            <g:custom_label_0>Kampaamo-myymälä Clips</g:custom_label_0>
-            <g:custom_label_1>22,36 €</g:custom_label_1>
-            <g:custom_label_2>37,06 €</g:custom_label_2>
-            <g:custom_label_3>12.11.–18.12.2026</g:custom_label_3>
-    </item>
-    <item>
-            <g:id>offer-26917</g:id>
-            <g:title>Four Reasons Professional | Kampaamo-myymälä Clips</g:title>
-            <g:description>Haluatko lisää rakennetta, pitoa, pehmeyttä, sileyttä tai kiiltoa? Onko sinulla karheat, kuivat, värjätyt, paksut, hennot tai vahingoittuneet hiukset? Uudistuneesta FR Professional-sarjasta löydät juuri oikean tuoteyhdistelmän sinun hiuksillesi.</g:description>
-            <g:link>https://www.kauppakeskuswilla.fi/liike/kampaamo-myymala-clips</g:link>
-            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/02/FR-Professional-ryhma-2026-pieni.jpg</g:image_link>
-            <g:price>20.95 EUR</g:price>
-            <g:sale_price>14.66 EUR</g:sale_price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kampaamo-myymälä Clips</g:brand>
-            <g:product_type>Tarjoukset &gt; Kauneus ja hyvinvointi</g:product_type>
-            <g:custom_label_0>Kampaamo-myymälä Clips</g:custom_label_0>
-            <g:custom_label_1>14,66 €</g:custom_label_1>
-            <g:custom_label_2>18,86 €</g:custom_label_2>
-            <g:custom_label_3>12.11.–18.12.2026</g:custom_label_3>
-    </item>
-    <item>
-            <g:id>offer-9004</g:id>
-            <g:title>Erä Wella Sebastian -tuotteita | Kampaamo-myymälä Clips</g:title>
-            <g:description>Uudistuneesta Sebastian-tuotesarjasta löydät shampoo- ja hoitotuotteet väriä suojaamaan, hiusta kosteuttamaan, volyymia tuomaan sekä hiuspohjaa tasapainottamaan.</g:description>
-            <g:link>https://www.kauppakeskuswilla.fi/liike/kampaamo-myymala-clips</g:link>
-            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/11/UUSI-Sebastian-2025-Hydre-Shampoo.jpg</g:image_link>
-            <g:price>28.95 EUR</g:price>
-            <g:sale_price>17.37 EUR</g:sale_price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kampaamo-myymälä Clips</g:brand>
-            <g:product_type>Tarjoukset &gt; Kauneus ja hyvinvointi</g:product_type>
-            <g:custom_label_0>Kampaamo-myymälä Clips</g:custom_label_0>
-            <g:custom_label_1>17,37 €</g:custom_label_1>
-            <g:custom_label_2>28,17 €</g:custom_label_2>
-            <g:custom_label_3>12.11.–18.12.2026</g:custom_label_3>
-    </item>
-    <item>
-            <g:id>offer-28281</g:id>
-            <g:title>Erä Wella Ultimate-sarjojen tuotteita | Kampaamo-myymälä Clips</g:title>
-            <g:description>Erä Wellan Ultimate Repair ja Ultimate Smooth -sarjojen tuotteita -40 %</g:description>
-            <g:link>https://www.kauppakeskuswilla.fi/liike/kampaamo-myymala-clips</g:link>
-            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/05/Ultimate-Smooth-ryhma-2026.jpeg</g:image_link>
-            <g:price>26.95 EUR</g:price>
-            <g:sale_price>16.17 EUR</g:sale_price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kampaamo-myymälä Clips</g:brand>
-            <g:product_type>Tarjoukset &gt; Kauneus ja hyvinvointi</g:product_type>
-            <g:custom_label_0>Kampaamo-myymälä Clips</g:custom_label_0>
-            <g:custom_label_1>16,17 €</g:custom_label_1>
-            <g:custom_label_2>29,97 €</g:custom_label_2>
-            <g:custom_label_3>12.11.–18.12.2026</g:custom_label_3>
     </item>
     <item>
             <g:id>offer-30821</g:id>
@@ -908,6 +906,74 @@
             <g:custom_label_0>Kampaamo-myymälä Clips</g:custom_label_0>
             <g:custom_label_1>20,27 €</g:custom_label_1>
             <g:custom_label_2>22,36 €</g:custom_label_2>
+            <g:custom_label_3>12.11.–18.12.2026</g:custom_label_3>
+    </item>
+    <item>
+            <g:id>offer-5926</g:id>
+            <g:title>Erä MOROCCANOIL-tuotteita | Kampaamo-myymälä Clips</g:title>
+            <g:description>Moroccanoil tarjoaa täydellisen hiustuotteiden valikoiman, joka sisältää ainutlaatuisia tuotteita hiustenhoitoon- ja muotoiluun, jokaiselle hiustyypille sekä tarpeelle.</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/kampaamo-myymala-clips</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/02/Moroccanoil-ryhma-2026-pieni.jpg</g:image_link>
+            <g:price>31.95 EUR</g:price>
+            <g:sale_price>22.36 EUR</g:sale_price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kampaamo-myymälä Clips</g:brand>
+            <g:product_type>Tarjoukset &gt; Kauneus ja hyvinvointi</g:product_type>
+            <g:custom_label_0>Kampaamo-myymälä Clips</g:custom_label_0>
+            <g:custom_label_1>22,36 €</g:custom_label_1>
+            <g:custom_label_2>37,06 €</g:custom_label_2>
+            <g:custom_label_3>12.11.–18.12.2026</g:custom_label_3>
+    </item>
+    <item>
+            <g:id>offer-26917</g:id>
+            <g:title>Four Reasons Professional | Kampaamo-myymälä Clips</g:title>
+            <g:description>Haluatko lisää rakennetta, pitoa, pehmeyttä, sileyttä tai kiiltoa? Onko sinulla karheat, kuivat, värjätyt, paksut, hennot tai vahingoittuneet hiukset? Uudistuneesta FR Professional-sarjasta löydät juuri oikean tuoteyhdistelmän sinun hiuksillesi.</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/kampaamo-myymala-clips</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/02/FR-Professional-ryhma-2026-pieni.jpg</g:image_link>
+            <g:price>20.95 EUR</g:price>
+            <g:sale_price>14.66 EUR</g:sale_price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kampaamo-myymälä Clips</g:brand>
+            <g:product_type>Tarjoukset &gt; Kauneus ja hyvinvointi</g:product_type>
+            <g:custom_label_0>Kampaamo-myymälä Clips</g:custom_label_0>
+            <g:custom_label_1>14,66 €</g:custom_label_1>
+            <g:custom_label_2>18,86 €</g:custom_label_2>
+            <g:custom_label_3>12.11.–18.12.2026</g:custom_label_3>
+    </item>
+    <item>
+            <g:id>offer-9004</g:id>
+            <g:title>Erä Wella Sebastian -tuotteita | Kampaamo-myymälä Clips</g:title>
+            <g:description>Uudistuneesta Sebastian-tuotesarjasta löydät shampoo- ja hoitotuotteet väriä suojaamaan, hiusta kosteuttamaan, volyymia tuomaan sekä hiuspohjaa tasapainottamaan.</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/kampaamo-myymala-clips</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/11/UUSI-Sebastian-2025-Hydre-Shampoo.jpg</g:image_link>
+            <g:price>28.95 EUR</g:price>
+            <g:sale_price>17.37 EUR</g:sale_price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kampaamo-myymälä Clips</g:brand>
+            <g:product_type>Tarjoukset &gt; Kauneus ja hyvinvointi</g:product_type>
+            <g:custom_label_0>Kampaamo-myymälä Clips</g:custom_label_0>
+            <g:custom_label_1>17,37 €</g:custom_label_1>
+            <g:custom_label_2>28,17 €</g:custom_label_2>
+            <g:custom_label_3>12.11.–18.12.2026</g:custom_label_3>
+    </item>
+    <item>
+            <g:id>offer-28281</g:id>
+            <g:title>Erä Wella Ultimate-sarjojen tuotteita | Kampaamo-myymälä Clips</g:title>
+            <g:description>Erä Wellan Ultimate Repair ja Ultimate Smooth -sarjojen tuotteita -40 %</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/kampaamo-myymala-clips</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2026/05/Ultimate-Smooth-ryhma-2026.jpeg</g:image_link>
+            <g:price>26.95 EUR</g:price>
+            <g:sale_price>16.17 EUR</g:sale_price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kampaamo-myymälä Clips</g:brand>
+            <g:product_type>Tarjoukset &gt; Kauneus ja hyvinvointi</g:product_type>
+            <g:custom_label_0>Kampaamo-myymälä Clips</g:custom_label_0>
+            <g:custom_label_1>16,17 €</g:custom_label_1>
+            <g:custom_label_2>29,97 €</g:custom_label_2>
             <g:custom_label_3>12.11.–18.12.2026</g:custom_label_3>
     </item>
     <item>
@@ -1007,39 +1073,6 @@
             <g:custom_label_3>29.10.–31.12.2026</g:custom_label_3>
     </item>
     <item>
-            <g:id>offer-32248</g:id>
-            <g:title>Juoma aterian ostajalle 2,50€ | Picnic</g:title>
-            <g:description>Ostaessasi patongin, salaatin tai uuniperunan, 0,33 l juoma / kahvi tarjoushintaan 2,50 €</g:description>
-            <g:link>https://www.kauppakeskuswilla.fi/liike/picnic</g:link>
-            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2025/11/Juoma-aterian-ostajalle.png</g:image_link>
-            <g:price>3.20 EUR</g:price>
-            <g:sale_price>2.50 EUR</g:sale_price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Picnic</g:brand>
-            <g:product_type>Tarjoukset &gt; Ruoka ja juoma</g:product_type>
-            <g:custom_label_0>Picnic</g:custom_label_0>
-            <g:custom_label_1>2,50 €</g:custom_label_1>
-            <g:custom_label_2>2,50 €</g:custom_label_2>
-            <g:custom_label_3>19.10.–31.12.2026</g:custom_label_3>
-    </item>
-    <item>
-            <g:id>offer-32250</g:id>
-            <g:title>Patonkiateria | Picnic</g:title>
-            <g:description>Valitsemasi patonki, pieni salaatti sekä 0,33 l virvoitusjuoma yhteishintaan 14,00 €</g:description>
-            <g:link>https://www.kauppakeskuswilla.fi/liike/picnic</g:link>
-            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2025/11/Patonkiateria.png</g:image_link>
-            <g:price>14.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Picnic</g:brand>
-            <g:product_type>Tarjoukset &gt; Ruoka ja juoma</g:product_type>
-            <g:custom_label_0>Picnic</g:custom_label_0>
-            <g:custom_label_1>14 €</g:custom_label_1>
-            <g:custom_label_2>14 €</g:custom_label_2>
-            <g:custom_label_3>19.10.–31.12.2026</g:custom_label_3>
-    </item>
-    <item>
             <g:id>offer-28949</g:id>
             <g:title>Kuukauden patonki | Picnic</g:title>
             <g:description>Kuukauden patonki Picnic äpillä hintaan 6,90€</g:description>
@@ -1074,6 +1107,23 @@
             <g:custom_label_3>19.10.2026–31.1.2027</g:custom_label_3>
     </item>
     <item>
+            <g:id>offer-32248</g:id>
+            <g:title>Juoma aterian ostajalle 2,50€ | Picnic</g:title>
+            <g:description>Ostaessasi patongin, salaatin tai uuniperunan, 0,33 l juoma / kahvi tarjoushintaan 2,50 €</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/picnic</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2025/11/Juoma-aterian-ostajalle.png</g:image_link>
+            <g:price>3.20 EUR</g:price>
+            <g:sale_price>2.50 EUR</g:sale_price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Picnic</g:brand>
+            <g:product_type>Tarjoukset &gt; Ruoka ja juoma</g:product_type>
+            <g:custom_label_0>Picnic</g:custom_label_0>
+            <g:custom_label_1>2,50 €</g:custom_label_1>
+            <g:custom_label_2>2,50 €</g:custom_label_2>
+            <g:custom_label_3>19.10.–31.12.2026</g:custom_label_3>
+    </item>
+    <item>
             <g:id>offer-35597</g:id>
             <g:title>All day breakfast 9,90€ | Picnic</g:title>
             <g:description>Valitse kahvi/tee ja kaksi aamiaistuotetta (aamiaisleipä/kulho/smoothie)</g:description>
@@ -1089,6 +1139,22 @@
             <g:custom_label_1>9,90 €</g:custom_label_1>
             <g:custom_label_2>9,90 €</g:custom_label_2>
             <g:custom_label_3>19.10.2026–31.1.2027</g:custom_label_3>
+    </item>
+    <item>
+            <g:id>offer-32250</g:id>
+            <g:title>Patonkiateria | Picnic</g:title>
+            <g:description>Valitsemasi patonki, pieni salaatti sekä 0,33 l virvoitusjuoma yhteishintaan 14,00 €</g:description>
+            <g:link>https://www.kauppakeskuswilla.fi/liike/picnic</g:link>
+            <g:image_link>https://d2ms7h5k0ql8pz.cloudfront.net/content/uploads/2025/11/Patonkiateria.png</g:image_link>
+            <g:price>14.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Picnic</g:brand>
+            <g:product_type>Tarjoukset &gt; Ruoka ja juoma</g:product_type>
+            <g:custom_label_0>Picnic</g:custom_label_0>
+            <g:custom_label_1>14 €</g:custom_label_1>
+            <g:custom_label_2>14 €</g:custom_label_2>
+            <g:custom_label_3>19.10.–31.12.2026</g:custom_label_3>
     </item>
     <item>
             <g:id>offer-33767</g:id>
