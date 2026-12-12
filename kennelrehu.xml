@@ -4,7 +4,7 @@
     <title>kennelrehu</title>
     <link>https://www.kennelrehu.fi/</link>
     <description>Product feed – kennelrehu</description>
-    <lastBuildDate>Fri, 11 Dec 2026 11:28:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:45:59 +0000</lastBuildDate>
     <item>
             <g:id>894-1016</g:id>
             <g:title>Beef Chips M nautalastu</g:title>
@@ -32,38 +32,6 @@ Säilytys kuivassa huoneenlämmössä.</g:description>
             <g:product_type>Herkut &gt; Herkut puruluut</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Herkut rasvaa alle 10 %</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>348-283</g:id>
-            <g:title>Beef Powerstick nautatikku</g:title>
-            <g:description>NUTRIMENT puruluut valmistetaan Suomessa käsityönä vain
-ensiluokkaisista raaka-aineista. Valmistusmenetelmä on suunniteltu alusta
-alkaen vain puruluiden ja muiden koiranherkkujen valmistukseen, lemmikkisi
-parhaaksi! Suomalaiset Nutrimentin puruluut valmistetaan aina yhdestä
-nahkakappaleesta perinteisellä kuivaamismenetelmällä, jo vuodesta 1989!
-- 100 % suomalaista käsityötä.
-- Bakterologisesti puhdas.
-- Tutkittu ja turvallinen.
-- Poistaa hammaskiveä ja ehkäisee ientulehdusta.
-- Maistuva ja herkullinen ajanviete koiralle.
-- Kevyt, alhainen energiapitoisuus.
-- Avainlipputuote
-Ravintosisältö: Raakavalkuainen 87,2%, Raakarasva 1,6%, Kosteus 6,2%
-Paino n. 30 g
-Pituus n. 15 cm
-Leveys n. 1,5 cm
-Paksuus n. 1,5 cm
-Muistathan valvoa koiraasi sen syödessä puruluita sekä pitää aina raikasta vettä saatavilla.
-Säilytys kuivassa huoneenlämmössä.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/323-beef-powerstick-nautatikku-348</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/348/image_1920?unique=803e7b9</g:image_link>
-            <g:price>2.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Herkut &gt; Herkut puruluut</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Pennuille, Nauta, Herkut rasvaa alle 10 %</g:custom_label_1>
     </item>
     <item>
             <g:id>793-859</g:id>
@@ -246,6 +214,38 @@ ruokavaliota.
             <g:custom_label_1>Luuttomat lihat, Luulliset lihat, Rasvaa alle 10 %, Rasvaa yli 20 %, Pennuille, Kissoille, Sydän, Si</g:custom_label_1>
     </item>
     <item>
+            <g:id>348-283</g:id>
+            <g:title>Beef Powerstick nautatikku</g:title>
+            <g:description>NUTRIMENT puruluut valmistetaan Suomessa käsityönä vain
+ensiluokkaisista raaka-aineista. Valmistusmenetelmä on suunniteltu alusta
+alkaen vain puruluiden ja muiden koiranherkkujen valmistukseen, lemmikkisi
+parhaaksi! Suomalaiset Nutrimentin puruluut valmistetaan aina yhdestä
+nahkakappaleesta perinteisellä kuivaamismenetelmällä, jo vuodesta 1989!
+- 100 % suomalaista käsityötä.
+- Bakterologisesti puhdas.
+- Tutkittu ja turvallinen.
+- Poistaa hammaskiveä ja ehkäisee ientulehdusta.
+- Maistuva ja herkullinen ajanviete koiralle.
+- Kevyt, alhainen energiapitoisuus.
+- Avainlipputuote
+Ravintosisältö: Raakavalkuainen 87,2%, Raakarasva 1,6%, Kosteus 6,2%
+Paino n. 30 g
+Pituus n. 15 cm
+Leveys n. 1,5 cm
+Paksuus n. 1,5 cm
+Muistathan valvoa koiraasi sen syödessä puruluita sekä pitää aina raikasta vettä saatavilla.
+Säilytys kuivassa huoneenlämmössä.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/323-beef-powerstick-nautatikku-348</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/348/image_1920?unique=803e7b9</g:image_link>
+            <g:price>2.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Herkut &gt; Herkut puruluut</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Pennuille, Nauta, Herkut rasvaa alle 10 %</g:custom_label_1>
+    </item>
+    <item>
             <g:id>440-415</g:id>
             <g:title>Beef Toast S nautapuruluu nautatäytteellä</g:title>
             <g:description>Beef Toast -puruluu on valmistettu naudan nahasta sekä naudan lihasta perinteisellä kuivaamismenetelmällä.
@@ -315,34 +315,6 @@ Säilytys kuivassa huoneenlämmössä.</g:description>
             <g:custom_label_1>Nauta, Herkut rasvaa alle 10 %</g:custom_label_1>
     </item>
     <item>
-            <g:id>446-421</g:id>
-            <g:title>Belly stick S naudanmahatikku</g:title>
-            <g:description>Kylmäkuivaamalla valmistettu suomalainen naudanmahapötkö. Erityisesti pienemmille koirille suunnattu herkkupatukka kääntää nirsoimmankin koiran käpälät kattoa kohti!
-NUTRIMENT puruluut valmistetaan Suomessa käsityönä vain
-ensiluokkaisista raaka-aineista. Valmistusmenetelmä on suunniteltu alusta
-alkaen vain puruluiden ja muiden koiranherkkujen valmistukseen, lemmikkisi
-parhaaksi!
-- 100 % suomalaista käsityötä.
-- Vain suomalaisia raaka-aineita
-- Bakterologisesti puhdas.
-- Tutkittu ja turvallinen.
-- Maistuva ja herkullinen ajanviete koiralle.
-- Avainlipputuote
-Koostumus: Naudan maha (90 %, Suomi), kasviglyseriini, kasvikuitu, mausteet, suola. Lisäaineet/kg: Teknologiset lisäaineet: Kaliumsorbaatti (1k202) 3200 mg.
-Ravintosisältö: Raakavalkuainen 36,6 %, Raakarasva 30,3 %, Kosteus 3,1 %
-Mitat: pituus noin 12 cm, leveys noin 1,5 cm, paksuus noin 1,5 cm, paino noin 20 g.
-Valmistusmaa: Suomi.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/582-belly-stick-s-naudanmahatikku-446</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/446/image_1920?unique=10b3175</g:image_link>
-            <g:price>1.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Kissojen suosikit &gt; Kissojen suosikit herkut kissoille</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Maha, Kissoille, Nauta, Herkut rasvaa yli 20%</g:custom_label_1>
-    </item>
-    <item>
             <g:id>877-982</g:id>
             <g:title>Belly Roll M nautapuruluu naudanmahalla</g:title>
             <g:description>Belly Roll M on puruluiden aatelia. Super herkullinen mahatanko vetoaa nirsoimpaankin koiraan - tätä ei voi vastustaa!
@@ -376,6 +348,34 @@ Säilytys kuivassa huoneenlämmössä.</g:description>
             <g:product_type>Herkut &gt; Herkut puruluut</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Maha, Nauta</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>446-421</g:id>
+            <g:title>Belly stick S naudanmahatikku</g:title>
+            <g:description>Kylmäkuivaamalla valmistettu suomalainen naudanmahapötkö. Erityisesti pienemmille koirille suunnattu herkkupatukka kääntää nirsoimmankin koiran käpälät kattoa kohti!
+NUTRIMENT puruluut valmistetaan Suomessa käsityönä vain
+ensiluokkaisista raaka-aineista. Valmistusmenetelmä on suunniteltu alusta
+alkaen vain puruluiden ja muiden koiranherkkujen valmistukseen, lemmikkisi
+parhaaksi!
+- 100 % suomalaista käsityötä.
+- Vain suomalaisia raaka-aineita
+- Bakterologisesti puhdas.
+- Tutkittu ja turvallinen.
+- Maistuva ja herkullinen ajanviete koiralle.
+- Avainlipputuote
+Koostumus: Naudan maha (90 %, Suomi), kasviglyseriini, kasvikuitu, mausteet, suola. Lisäaineet/kg: Teknologiset lisäaineet: Kaliumsorbaatti (1k202) 3200 mg.
+Ravintosisältö: Raakavalkuainen 36,6 %, Raakarasva 30,3 %, Kosteus 3,1 %
+Mitat: pituus noin 12 cm, leveys noin 1,5 cm, paksuus noin 1,5 cm, paino noin 20 g.
+Valmistusmaa: Suomi.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/582-belly-stick-s-naudanmahatikku-446</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/446/image_1920?unique=10b3175</g:image_link>
+            <g:price>1.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Kissojen suosikit &gt; Kissojen suosikit herkut kissoille</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Maha, Kissoille, Nauta, Herkut rasvaa yli 20%</g:custom_label_1>
     </item>
     <item>
             <g:id>436-411</g:id>
@@ -456,25 +456,6 @@ betakaroteeni 0.18 mg 0.12 mg</g:description>
             <g:custom_label_0>fi</g:custom_label_0>
     </item>
     <item>
-            <g:id>450-425</g:id>
-            <g:title>Best Friend Nordic Hevonen pururulla 4 kpl</g:title>
-            <g:description>Nordic Horse -hevosrouheluut ovat kauan odotettu lisä hypoallergeeniseen tuoteperheeseemme. Hevonen soveltuu monille yliherkkyyksistä kärsiville lemmikeille. Erityisen maukas resepti koostuu puhtaasti 100 % hevosen nahkavuodista, ilman mitään lisättyä. Luontaisesti houkutteleva maku, ja hevosrouheluun rapea mutta sitkeä rakenne saa kaikki koirat rakastumaan näihin purtaviin. Suussasulavan herkulliset hevosrouheluut sopivat kaikille koirille pennuista senioreihin sekä pienistä koirista suuriin koiriin.
-100 % hevosennahat (alkuperä EU)
-Proteiinia: 89
-Raakakuitu: 1
-Tuhka: 0.5
-Rasvaa: 1.3</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/820-best-friend-nordic-hevonen-pururulla-4-kpl-450</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/450/image_1920?unique=dd59d47</g:image_link>
-            <g:price>6.50 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Herkut &gt; Herkut puruluut</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Erityisruokavaliot / allergiat, Pennuille, Senioreille, Hevonen, Herkut rasvaa alle 10 %</g:custom_label_1>
-    </item>
-    <item>
             <g:id>435-410</g:id>
             <g:title>BerryOMG Vitality&amp;Defence</g:title>
             <g:description>Berry OMG Vitality &amp; Defence - kosteuttaa ja antaa elinvoimaa koirille ja kissoille
@@ -513,6 +494,25 @@ Luteiini 3,6 mg 2,5 mg</g:description>
             <g:product_type>Lisaravinteet</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Senioreille, Kissoille</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>450-425</g:id>
+            <g:title>Best Friend Nordic Hevonen pururulla 4 kpl</g:title>
+            <g:description>Nordic Horse -hevosrouheluut ovat kauan odotettu lisä hypoallergeeniseen tuoteperheeseemme. Hevonen soveltuu monille yliherkkyyksistä kärsiville lemmikeille. Erityisen maukas resepti koostuu puhtaasti 100 % hevosen nahkavuodista, ilman mitään lisättyä. Luontaisesti houkutteleva maku, ja hevosrouheluun rapea mutta sitkeä rakenne saa kaikki koirat rakastumaan näihin purtaviin. Suussasulavan herkulliset hevosrouheluut sopivat kaikille koirille pennuista senioreihin sekä pienistä koirista suuriin koiriin.
+100 % hevosennahat (alkuperä EU)
+Proteiinia: 89
+Raakakuitu: 1
+Tuhka: 0.5
+Rasvaa: 1.3</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/820-best-friend-nordic-hevonen-pururulla-4-kpl-450</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/450/image_1920?unique=dd59d47</g:image_link>
+            <g:price>6.50 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Herkut &gt; Herkut puruluut</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Erityisruokavaliot / allergiat, Pennuille, Senioreille, Hevonen, Herkut rasvaa alle 10 %</g:custom_label_1>
     </item>
     <item>
             <g:id>449-424</g:id>
@@ -768,24 +768,6 @@ mukaisesti.</g:description>
             <g:custom_label_1>Luuttomat lihat, Rasvaa alle 10 %, Kissoille, Sydän, Sisäelimet, Broileri</g:custom_label_1>
     </item>
     <item>
-            <g:id>460-444</g:id>
-            <g:title>Broilerin sydän kuivattu 200 g</g:title>
-            <g:description>Broilerin sydän on erittäin pieni, maistuva herkkupala. Se ei juuri sotke tai murene ja sopii siksi täydellisesti myös koulutuspalkkioksi ja kissan namiksi. Broilerin sydän on lisäaineeton ja maistuva herkku.
-- Koostumus: Suomalainen broilerinsydän.
-- Ravintoarvo / 100 g: proteiini 63,0 g, raakarasva 25,5 g, tuhka 3,9 g.
-- Täydennysrehu. Tarjoa herkkuna tai palkkiona raikkaan veden kanssa.
-- Rehuaine, vain lemmikkieläimille.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/558-broilerin-sydan-kuivattu-200-g-460</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/460/image_1920?unique=dd59d47</g:image_link>
-            <g:price>9.50 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Kissojen suosikit &gt; Kissojen suosikit herkut kissoille</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Kissoille, Broileri, Herkut rasvaa yli 20%</g:custom_label_1>
-    </item>
-    <item>
             <g:id>361-306</g:id>
             <g:title>Broilerin sydän kokonainen 5 kg</g:title>
             <g:description>Broilerin sydän on monen koiran ja kissan herkku. Se sisältää runsaasti muun muassa sydämen terveydelle välttämätöntä tauriinia, jota erityisesti kissat tarvitsevat säännöllisesti ravintoonsa lisättynä voidakseen hyvin. Raakaruokinnassa broilerinsydän luokitellaan lihaksi, ja kokonainen kanansydän tarjoaakin mukavaa pureskeltavaa kaikille koirille ja kissoille. Parhaan ravitsemuksellisen hyödyn saa kun broilerinsydämet syöttää raakana, mutta tarvittaessa kanansydämet voi myös kypsentää esimerkiksi keittämällä. Nämä on pakattu näppäriin 500 gramman annospusseihin, eli yksi pussi sisältää noin 50 kanan sydäntä.
@@ -806,6 +788,24 @@ mukaisesti.</g:description>
             <g:product_type>Lihat &gt; Lihat sisaelimet</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Palalihat ja pullat, Kissoille, Sydän, Sisäelimet, Broileri</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>460-444</g:id>
+            <g:title>Broilerin sydän kuivattu 200 g</g:title>
+            <g:description>Broilerin sydän on erittäin pieni, maistuva herkkupala. Se ei juuri sotke tai murene ja sopii siksi täydellisesti myös koulutuspalkkioksi ja kissan namiksi. Broilerin sydän on lisäaineeton ja maistuva herkku.
+- Koostumus: Suomalainen broilerinsydän.
+- Ravintoarvo / 100 g: proteiini 63,0 g, raakarasva 25,5 g, tuhka 3,9 g.
+- Täydennysrehu. Tarjoa herkkuna tai palkkiona raikkaan veden kanssa.
+- Rehuaine, vain lemmikkieläimille.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/558-broilerin-sydan-kuivattu-200-g-460</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/460/image_1920?unique=dd59d47</g:image_link>
+            <g:price>9.50 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Kissojen suosikit &gt; Kissojen suosikit herkut kissoille</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Kissoille, Broileri, Herkut rasvaa yli 20%</g:custom_label_1>
     </item>
     <item>
             <g:id>314-235</g:id>
@@ -1220,29 +1220,6 @@ Vahdithan kissaa sen leikeissä.</g:description>
             <g:custom_label_0>fi</g:custom_label_0>
     </item>
     <item>
-            <g:id>330-253</g:id>
-            <g:title>Hevosen luut 5 kg</g:title>
-            <g:description>Hevosen luita paloiteltuna. Pakkaus sisältää erilaisia ja erikokoisia heppaluita: sääriluun paloja, rustoluita, selkärankaa ja kylkiluita. Hevonen on hyvä vaihtoehto myös monille allergioista tai yliherkkyyksistä kärsiville koirille.
-Älä jätä koiraasi valvomatta sen syödessä luita.
-- Koostumus: Suomalaista hevosen luuta paloiteltuna.
-- Pakkaus: 5 kg pahvipakkaus.
-- Ravintoarvo / 100 g: proteiini 17 g, rasva 10 g, kosteus 40 g, energia: 620 kJ / 83,64 kcal.
-- Säilytys: Säilytetään pakkasessa -18 C. Raaka tuote.
-- Sulatus: Sulata tuote jääkaapissa kannellisessa astiassa. Tuote säilyy jääkaapissa 2-3 päivää sulatuksen jälkeen.
-- Käyttö: Tarjotaan lemmikille ensisijaisesti raakana, voidaan myös kypsentää.
-- Täydennysravinto. Tarjotaan osana monipuolista ruokavaliota.
-- Laatikon mitat: pituus 39 cm, leveys 15 cm, korkeus 22 cm.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/231-hevosen-luut-5-kg-330</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/330/image_1920?unique=b9956f9</g:image_link>
-            <g:price>19.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Luut</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Erityisruokavaliot / allergiat, Luut hevonen, Hevonen</g:custom_label_1>
-    </item>
-    <item>
             <g:id>336-267</g:id>
             <g:title>Haima 2 kg</g:title>
             <g:description>Haimaa ei sovellu normaaliruokavaliota noudattaville koirille - sianhaimaa käytetään haiman vajaatoiminnan ja haimatulehduksen yhteydessä. Päiväannos määräytyy koiran yksilöllisen ravintosuunnitelman mukaisesti. Sian haima on pakattu helposti annosteltaviin siivuihin.
@@ -1293,6 +1270,29 @@ Huomaathan, että haimassa on muita lihatuotteita lyhyempi säilyvyysaika (3-4 k
             <g:item_group_id>336</g:item_group_id>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Erityisruokavaliot / allergiat, Sisäelimet, Possu</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>330-253</g:id>
+            <g:title>Hevosen luut 5 kg</g:title>
+            <g:description>Hevosen luita paloiteltuna. Pakkaus sisältää erilaisia ja erikokoisia heppaluita: sääriluun paloja, rustoluita, selkärankaa ja kylkiluita. Hevonen on hyvä vaihtoehto myös monille allergioista tai yliherkkyyksistä kärsiville koirille.
+Älä jätä koiraasi valvomatta sen syödessä luita.
+- Koostumus: Suomalaista hevosen luuta paloiteltuna.
+- Pakkaus: 5 kg pahvipakkaus.
+- Ravintoarvo / 100 g: proteiini 17 g, rasva 10 g, kosteus 40 g, energia: 620 kJ / 83,64 kcal.
+- Säilytys: Säilytetään pakkasessa -18 C. Raaka tuote.
+- Sulatus: Sulata tuote jääkaapissa kannellisessa astiassa. Tuote säilyy jääkaapissa 2-3 päivää sulatuksen jälkeen.
+- Käyttö: Tarjotaan lemmikille ensisijaisesti raakana, voidaan myös kypsentää.
+- Täydennysravinto. Tarjotaan osana monipuolista ruokavaliota.
+- Laatikon mitat: pituus 39 cm, leveys 15 cm, korkeus 22 cm.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/231-hevosen-luut-5-kg-330</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/330/image_1920?unique=b9956f9</g:image_link>
+            <g:price>19.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Luut</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Erityisruokavaliot / allergiat, Luut hevonen, Hevonen</g:custom_label_1>
     </item>
     <item>
             <g:id>255-161</g:id>
@@ -1455,6 +1455,31 @@ Käyttö- ja annosteluohje: Tarjoile Jahti&amp;Vahti Extra Energia -koiran täys
             <g:custom_label_1>Rasvaa yli 20 %, Kana</g:custom_label_1>
     </item>
     <item>
+            <g:id>392-348</g:id>
+            <g:title>Jahti&amp;Vahti Kevyt 12 kg</g:title>
+            <g:description>Jahti&amp;Vahti Kevyt on suunniteltu erityisesti vähemmän energiaa kuluttaville aikuisille ja ikääntyville koirille. Vähärasvainen täysravinto sopii myös hyvin koirille, joiden painoa halutaan kontrolloida. Jahti&amp;Vahti Kevyt -kuivaruoka auttaa pitämään seniori-ikäisen koiran hyvässä kunnossa.
+Koiranruuan raaka-aineina on käytetty suomalaista kanaa sekä ohraa ja hyvin sulavaa kauraa. Juurikasleike tuo koiranruokaan terveellisiä kuituja, jotka ylläpitävät kylläisyyden tunnetta ja ovat tarpeellisia ruuansulatukselle.
+Koiranruuassa mahaa hellii ainutlaatuinen, patentoitu Progut®-valmiste. Se on saatavilla vain Jahti&amp;Vahti-tuotteissa, missään muissa koirien kuivaruuissa sitä ei ole. Progutin hyvät ominaisuudet tukevat suoliston normaalia toimintaa sekä eläimen luontaista vastustuskykyä. Jahti&amp;Vahti Kevyt on maku-, väri- ja lisäaineeton, eikä sisällä vehnää, maissia, kalaa tai soijaa.
+• Sisältää maltillisesti energiaa
+• Soveltuu aikuisille koirille
+• Soveltuu ikääntyville koirille
+• Valmistettu Suomessa kotimaisista raaka-aineista
+• Progut® tukee vastustuskykyä ja suoliston normaalia toimintaa
+Koostumus:
+Ohra, kaura, kananlihajauho, juurikasleike, kananrasva, hydrolysoitu panimohiiva ProGut® (pat. nr. EP 1387620)”, vitamiinit ja kivennäisaineet, antioksidantit (tokoferoliseos). Huom! Tarkista koostumus säkistä ennen käyttöä!
+Ravintosisältö: raakavalkuainen 23 %, raakarasva 8 %, raakakuitu 5 %, kosteus 8 %, hehkutusjäännös 5,2 %, muuntokelpoinen energia MJ/kg 1,45 / 346 kcal/100 g, kalsium 1,0 %, fosfori 0,9 %, A-vitamiini 15000 KY/kg, D3-vitamiini 1500/kg, tauriini 1000 mg.
+Käyttö- ja annosteluohje: Tarjoile Jahti&amp;Vahti Kevyt -täysravinto kuivana tai vedellä kostutettuna. Pidä raikasta vettä koiran saatavilla. Päivittäinen annos riippuu koiran iästä, koosta, rodusta ja aktiivisuudesta.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/410-jahti-vahti-kevyt-12-kg-392</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/392/image_1920?unique=b9956f9</g:image_link>
+            <g:price>40.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Kuivaruoat ja makkarat &gt; Kuivaruoat ja makkarat kuivaruoat</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Rasvaa alle 10 %, Senioreille, Kana</g:custom_label_1>
+    </item>
+    <item>
             <g:id>421-378</g:id>
             <g:title>Jahti&amp;Vahti Kanariisi 3 kg</g:title>
             <g:description>Jahti&amp;Vahti Kana ja Riisi sisältää kaikki koirasi tarvitsemat ravintoaineet tasapainoisessa suhteessa. Sen valmistuksessa on käytetty kotimaista kananlihaa, ja resepti on kehitetty hyödyntäen herkänkin koiran suolistolle hyvin soveltuvat raaka-aineet.
@@ -1509,31 +1534,6 @@ Tarjoa Jahti&amp;Vahti Kana ja Riisi -täysravinto kuivana, vedellä kostutettun
             <g:item_group_id>421</g:item_group_id>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Kana</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>392-348</g:id>
-            <g:title>Jahti&amp;Vahti Kevyt 12 kg</g:title>
-            <g:description>Jahti&amp;Vahti Kevyt on suunniteltu erityisesti vähemmän energiaa kuluttaville aikuisille ja ikääntyville koirille. Vähärasvainen täysravinto sopii myös hyvin koirille, joiden painoa halutaan kontrolloida. Jahti&amp;Vahti Kevyt -kuivaruoka auttaa pitämään seniori-ikäisen koiran hyvässä kunnossa.
-Koiranruuan raaka-aineina on käytetty suomalaista kanaa sekä ohraa ja hyvin sulavaa kauraa. Juurikasleike tuo koiranruokaan terveellisiä kuituja, jotka ylläpitävät kylläisyyden tunnetta ja ovat tarpeellisia ruuansulatukselle.
-Koiranruuassa mahaa hellii ainutlaatuinen, patentoitu Progut®-valmiste. Se on saatavilla vain Jahti&amp;Vahti-tuotteissa, missään muissa koirien kuivaruuissa sitä ei ole. Progutin hyvät ominaisuudet tukevat suoliston normaalia toimintaa sekä eläimen luontaista vastustuskykyä. Jahti&amp;Vahti Kevyt on maku-, väri- ja lisäaineeton, eikä sisällä vehnää, maissia, kalaa tai soijaa.
-• Sisältää maltillisesti energiaa
-• Soveltuu aikuisille koirille
-• Soveltuu ikääntyville koirille
-• Valmistettu Suomessa kotimaisista raaka-aineista
-• Progut® tukee vastustuskykyä ja suoliston normaalia toimintaa
-Koostumus:
-Ohra, kaura, kananlihajauho, juurikasleike, kananrasva, hydrolysoitu panimohiiva ProGut® (pat. nr. EP 1387620)”, vitamiinit ja kivennäisaineet, antioksidantit (tokoferoliseos). Huom! Tarkista koostumus säkistä ennen käyttöä!
-Ravintosisältö: raakavalkuainen 23 %, raakarasva 8 %, raakakuitu 5 %, kosteus 8 %, hehkutusjäännös 5,2 %, muuntokelpoinen energia MJ/kg 1,45 / 346 kcal/100 g, kalsium 1,0 %, fosfori 0,9 %, A-vitamiini 15000 KY/kg, D3-vitamiini 1500/kg, tauriini 1000 mg.
-Käyttö- ja annosteluohje: Tarjoile Jahti&amp;Vahti Kevyt -täysravinto kuivana tai vedellä kostutettuna. Pidä raikasta vettä koiran saatavilla. Päivittäinen annos riippuu koiran iästä, koosta, rodusta ja aktiivisuudesta.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/410-jahti-vahti-kevyt-12-kg-392</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/392/image_1920?unique=b9956f9</g:image_link>
-            <g:price>40.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Kuivaruoat ja makkarat &gt; Kuivaruoat ja makkarat kuivaruoat</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Rasvaa alle 10 %, Senioreille, Kana</g:custom_label_1>
     </item>
     <item>
             <g:id>389-345</g:id>
@@ -1731,31 +1731,6 @@ Käyttö- ja annosteluohje: Tarjoa Jahti&amp;Vahti Viljaton -täysravinto kuivan
             <g:custom_label_1>Kana</g:custom_label_1>
     </item>
     <item>
-            <g:id>364-310</g:id>
-            <g:title>Jauheliha sika-nauta 20 kg</g:title>
-            <g:description>Hyvä perusjauheliha koiran raakaruokintaan. Sikanauta sopii mainiosti raakaruokintaan ja lisäämään maittavuutta kuivamuonan sekaan.
-Isompi 2 kg:n annoskoko helpottaa ison koiran tai lauman ruokintaa.
-- Koostumus: Suomalaista naudan- ja sian lihaa jauhettuna ja raakapakastettuna. Sisältää myös naudan keuhkoa ja kurkkutorvea, yhteensä alle 20 %.
-- Pakkaus: 20 kg, sisältäen 10*2 kg annospötköä.
-- Ravintoarvo / 100 g: proteiini 17,5 g, rasva 21 g, kosteus 52 g
-- Säilytys: Säilytetään pakkasessa -18 C. Raaka tuote.
-- Sulatus: Sulata tuote jääkaapissa kannellisessa astiassa. Tuote säilyy jääkaapissa 2-3 päivää sulatuksen jälkeen.
-- Käyttö: Tarjotaan lemmikille ensisijaisesti raakana, voidaan myös kypsentää.
-- Täydennysravinto. Tarjotaan osana monipuolista ruokavaliota.
-- Valmistuttaja: Kennel-Rehu Oy.
-- Valmistaja ja pakkaaja: Premium Pet Food.
-- Laatikon mitat: pituus 46 cm, leveys 38 cm, korkeus 20 cm.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/443-jauheliha-sika-nauta-20-kg-364</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/364/image_1920?unique=a743c4d</g:image_link>
-            <g:price>54.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Lihat &gt; Lihat luuttomat lihat</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Luuttomat lihat, Rasvaa yli 20 %, Sika-nauta</g:custom_label_1>
-    </item>
-    <item>
             <g:id>226-123</g:id>
             <g:title>Jauheliha sika-nauta 5 kg</g:title>
             <g:description>Suomalaista sika-nauta-jauhelihaa koirille. Hyvä ja toimiva perusjauheliha koiran raakaruokintaan. Kokeile myös lisätä kuivamuonan joukkoon tuomaan maittavuutta koirasi päivittäiseen ruoka-ateriaan. Tarjoile raakana tai kypsänä, osana liharuokintaa tai kuivaruoan kaverina – monikäyttöinen possu-nautajauheliha on toimiva kestosuosikki!
@@ -1806,19 +1781,29 @@ Isompi 2 kg:n annoskoko helpottaa ison koiran tai lauman ruokintaa.
             <g:custom_label_1>Luuttomat lihat, Sika-nauta</g:custom_label_1>
     </item>
     <item>
-            <g:id>929-1058</g:id>
-            <g:title>Joulu hot dog 60cm</g:title>
-            <g:description>Hemmottele koirasi leikkimieltä Joulun Herkku Hot Dog -lelulla – hauskalla ja juhlallisella versiolla klassisesta lohturuoasta. Tämä pitkän hot dogin muotoinen pehmolelu tuo iloa niin leikkihetkiin kuin rauhallisiin lepohetkiin. Pehmoisen päälliskankaan alta löytyy neljä vinkuvaa lateksipötköä.
-Lelun pituus 60 cm.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/730-joulu-hot-dog-60cm-929</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/929/image_1920?unique=636b524</g:image_link>
-            <g:price>12.00 EUR</g:price>
-            <g:availability>out of stock</g:availability>
+            <g:id>364-310</g:id>
+            <g:title>Jauheliha sika-nauta 20 kg</g:title>
+            <g:description>Hyvä perusjauheliha koiran raakaruokintaan. Sikanauta sopii mainiosti raakaruokintaan ja lisäämään maittavuutta kuivamuonan sekaan.
+Isompi 2 kg:n annoskoko helpottaa ison koiran tai lauman ruokintaa.
+- Koostumus: Suomalaista naudan- ja sian lihaa jauhettuna ja raakapakastettuna. Sisältää myös naudan keuhkoa ja kurkkutorvea, yhteensä alle 20 %.
+- Pakkaus: 20 kg, sisältäen 10*2 kg annospötköä.
+- Ravintoarvo / 100 g: proteiini 17,5 g, rasva 21 g, kosteus 52 g
+- Säilytys: Säilytetään pakkasessa -18 C. Raaka tuote.
+- Sulatus: Sulata tuote jääkaapissa kannellisessa astiassa. Tuote säilyy jääkaapissa 2-3 päivää sulatuksen jälkeen.
+- Käyttö: Tarjotaan lemmikille ensisijaisesti raakana, voidaan myös kypsentää.
+- Täydennysravinto. Tarjotaan osana monipuolista ruokavaliota.
+- Valmistuttaja: Kennel-Rehu Oy.
+- Valmistaja ja pakkaaja: Premium Pet Food.
+- Laatikon mitat: pituus 46 cm, leveys 38 cm, korkeus 20 cm.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/443-jauheliha-sika-nauta-20-kg-364</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/364/image_1920?unique=a743c4d</g:image_link>
+            <g:price>54.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Tarvikkeet &gt; Tarvikkeet tarvikkeet &gt; Tarvikkeet koiran lelut</g:product_type>
+            <g:product_type>Lihat &gt; Lihat luuttomat lihat</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Joulu</g:custom_label_1>
+            <g:custom_label_1>Luuttomat lihat, Rasvaa yli 20 %, Sika-nauta</g:custom_label_1>
     </item>
     <item>
             <g:id>869-970</g:id>
@@ -1836,6 +1821,21 @@ Sarjassa on kahta eri mallista lelua: Teeter ja Toppler (katso tuotekuva). Jos t
             <g:brand>Kennel-Rehu</g:brand>
             <g:product_type>Tarvikkeet</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
+    </item>
+    <item>
+            <g:id>929-1058</g:id>
+            <g:title>Joulu hot dog 60cm</g:title>
+            <g:description>Hemmottele koirasi leikkimieltä Joulun Herkku Hot Dog -lelulla – hauskalla ja juhlallisella versiolla klassisesta lohturuoasta. Tämä pitkän hot dogin muotoinen pehmolelu tuo iloa niin leikkihetkiin kuin rauhallisiin lepohetkiin. Pehmoisen päälliskankaan alta löytyy neljä vinkuvaa lateksipötköä.
+Lelun pituus 60 cm.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/730-joulu-hot-dog-60cm-929</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/929/image_1920?unique=636b524</g:image_link>
+            <g:price>12.00 EUR</g:price>
+            <g:availability>out of stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Tarvikkeet &gt; Tarvikkeet tarvikkeet &gt; Tarvikkeet koiran lelut</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Joulu</g:custom_label_1>
     </item>
     <item>
             <g:id>928-1057</g:id>
@@ -2984,7 +2984,7 @@ Vahdithan koiraasi sen leikkiessä. Emme voi taata lelujen kestävyyttä.</g:des
             <g:link>https://www.kennelrehu.fi/shop/163-lohi-kypsa-5-kg-313</g:link>
             <g:image_link>https://www.kennelrehu.fi/web/image/product.template/313/image_1920?unique=b9956f9</g:image_link>
             <g:price>23.00 EUR</g:price>
-            <g:availability>out of stock</g:availability>
+            <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Kennel-Rehu</g:brand>
             <g:product_type>Kypsat ruoat</g:product_type>
@@ -3134,6 +3134,22 @@ hevoset: 15-50 ml/pv</g:description>
             <g:custom_label_1>Rasvaa yli 20 %, Pennuille, Senioreille, Lohi</g:custom_label_1>
     </item>
     <item>
+            <g:id>776-838</g:id>
+            <g:title>LovePaws luomu Tassuvaha</g:title>
+            <g:description>LovePaws® luomu tassuvaha on loistava tuote muun muassa karheiden ja kuivien tassujen, kovettumien ja halkeamien sekä haavojen hoitoon ja ennaltaehkäisyyn antibakteeristen ainesosien ansiosta. LovePaws® tassuvaha antaa hyvän suojan esimerkiksi pakkasta ja asfalttia vastaan.
+LovePaws® on Suomessa valmistettu korkealaatuinen luomutuote, joka soveltuu kaiken ikäisille ja kokoisille koirille.
+Ainesosat: Kookosöljy, oliiviöljy, sheavoi ja mehiläisvaha. Ei sisällä vettä, lisäaineita, säilöntäaineita tai kemikaaleja.
+LovePaws® tassuvahaa on helppo käyttää, sillä se imeytyy nopeasti. Ei sotke eikä tahmaa.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/909-lovepaws-luomu-tassuvaha-776</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/776/image_1920?unique=22277c9</g:image_link>
+            <g:price>19.90 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Tarvikkeet</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+    </item>
+    <item>
             <g:id>273-180</g:id>
             <g:title>Lohi raaka 5 kg</g:title>
             <g:description>Lohi sisältää paljon hyvälaatuisia rasvoja sekä tärkeitä omega-rasvahappoja. Koiran iho kiittää ja turkki kiiltää! Mukaan jauhetut kalan ruodot ovat erinomainen kalsiumin lähde. Lohi onkin mitä parhain ja edullinen ruoka koirallesi.
@@ -3182,22 +3198,6 @@ hevoset: 15-50 ml/pv</g:description>
             <g:item_group_id>273</g:item_group_id>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Luulliset lihat, Rasvaa yli 20 %, Kissoille, Lohi</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>776-838</g:id>
-            <g:title>LovePaws luomu Tassuvaha</g:title>
-            <g:description>LovePaws® luomu tassuvaha on loistava tuote muun muassa karheiden ja kuivien tassujen, kovettumien ja halkeamien sekä haavojen hoitoon ja ennaltaehkäisyyn antibakteeristen ainesosien ansiosta. LovePaws® tassuvaha antaa hyvän suojan esimerkiksi pakkasta ja asfalttia vastaan.
-LovePaws® on Suomessa valmistettu korkealaatuinen luomutuote, joka soveltuu kaiken ikäisille ja kokoisille koirille.
-Ainesosat: Kookosöljy, oliiviöljy, sheavoi ja mehiläisvaha. Ei sisällä vettä, lisäaineita, säilöntäaineita tai kemikaaleja.
-LovePaws® tassuvahaa on helppo käyttää, sillä se imeytyy nopeasti. Ei sotke eikä tahmaa.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/909-lovepaws-luomu-tassuvaha-776</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/776/image_1920?unique=22277c9</g:image_link>
-            <g:price>19.90 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Tarvikkeet</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
     </item>
     <item>
             <g:id>310-230</g:id>
@@ -3284,30 +3284,6 @@ Pehmolelun korkeus 13 cm ja halkaisija 18 cm</g:description>
             <g:product_type>Tarvikkeet &gt; Tarvikkeet tarvikkeet &gt; Tarvikkeet koiran lelut</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Joulu</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>862-963</g:id>
-            <g:title>Merilevä 200 g</g:title>
-            <g:description>Merilevä sisältää 100 % Ascophyllum nodosum -merilevää, joka on kerätty Irlannin rannikolta, puhtailta Pohjois-Atlantin vesiltä. Luomulaatuinen merilevä sisältää monipuolisesti luonnon kivennäis- ja hivenaineita ja sopii erinomaisesti hivenainelisäksi täydentämään ruokintaa. Merilevää syötetään täyttämään erityisesti jodin tarvetta raakaruokinnassa. Riittävä hivenaineiden saanti on tärkeää erityisesti raakaruokinnassa ja kotiruokinnassa, mutta myös kasvaville koirille, aktiivisessa käytössä oleville koirille, tiineille ja imettäville nartuille sekä vanhoille koirille.
-Sisältö: 100 % Ascophyllum nodosum -merilevää.
-Alkuperämaa: Irlanti.
-Ravintosisältö keskimäärin: Raakatuhka 26 %, raakaproteiini 4,9 %, raakarasva 4,1 %, kalsium 1,2 %, magnesium 0,7 %, natrium 3,3 %, jodi 581 ug/g.
-Käyttö: Käytetään päivittäin muun ruokinnan ohella rehuun sekoitettuna.
-Sisältää mittalusikan 1 ml (=n. 0,8 g)
-Annostelusuositus:
-pienet koirat ja kissat - hyppysellinen
-keskikokoiset koirat - 1/2 mittaa
-Isot koirat 1 mitta
-Jättikoirat 2 mittaa</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/951-merileva-200-g-862</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/862/image_1920?unique=b9956f9</g:image_link>
-            <g:price>4.80 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Kasvikset</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Uutuustuote, Kasvikset</g:custom_label_1>
     </item>
     <item>
             <g:id>860-954</g:id>
@@ -3556,6 +3532,30 @@ hellävaraisesti. Erinomainen päivittäiseen turkinhoitoon.</g:description>
             <g:custom_label_0>fi</g:custom_label_0>
     </item>
     <item>
+            <g:id>862-963</g:id>
+            <g:title>Merilevä 200 g</g:title>
+            <g:description>Merilevä sisältää 100 % Ascophyllum nodosum -merilevää, joka on kerätty Irlannin rannikolta, puhtailta Pohjois-Atlantin vesiltä. Luomulaatuinen merilevä sisältää monipuolisesti luonnon kivennäis- ja hivenaineita ja sopii erinomaisesti hivenainelisäksi täydentämään ruokintaa. Merilevää syötetään täyttämään erityisesti jodin tarvetta raakaruokinnassa. Riittävä hivenaineiden saanti on tärkeää erityisesti raakaruokinnassa ja kotiruokinnassa, mutta myös kasvaville koirille, aktiivisessa käytössä oleville koirille, tiineille ja imettäville nartuille sekä vanhoille koirille.
+Sisältö: 100 % Ascophyllum nodosum -merilevää.
+Alkuperämaa: Irlanti.
+Ravintosisältö keskimäärin: Raakatuhka 26 %, raakaproteiini 4,9 %, raakarasva 4,1 %, kalsium 1,2 %, magnesium 0,7 %, natrium 3,3 %, jodi 581 ug/g.
+Käyttö: Käytetään päivittäin muun ruokinnan ohella rehuun sekoitettuna.
+Sisältää mittalusikan 1 ml (=n. 0,8 g)
+Annostelusuositus:
+pienet koirat ja kissat - hyppysellinen
+keskikokoiset koirat - 1/2 mittaa
+Isot koirat 1 mitta
+Jättikoirat 2 mittaa</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/951-merileva-200-g-862</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/862/image_1920?unique=b9956f9</g:image_link>
+            <g:price>4.80 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Kasvikset</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Uutuustuote, Kasvikset</g:custom_label_1>
+    </item>
+    <item>
             <g:id>319-241</g:id>
             <g:title>Merilevä 800 g</g:title>
             <g:description>Merilevä sisältää 100 % Ascophyllum nodosum -merilevää, joka on kerätty Irlannin rannikolta, puhtailta Pohjois-Atlantin vesiltä. Luomulaatuinen merilevä sisältää monipuolisesti luonnon kivennäis- ja hivenaineita ja sopii erinomaisesti hivenainelisäksi täydentämään ruokintaa. Merilevää syötetään täyttämään erityisesti jodin tarvetta raakaruokinnassa. Riittävä hivenaineiden saanti on tärkeää erityisesti raakaruokinnassa ja kotiruokinnassa, mutta myös kasvaville koirille, aktiivisessa käytössä oleville koirille, tiineille ja imettäville nartuille sekä vanhoille koirille.
@@ -3618,39 +3618,6 @@ aina raikasta vettä saatavilla. Säilytys kuivassa huoneenlämmössä.</g:descr
             <g:custom_label_1>Nauta, Hirvi, Herkut rasvaa alle 10 %</g:custom_label_1>
     </item>
     <item>
-            <g:id>437-412</g:id>
-            <g:title>Moose chips hirvilastu</g:title>
-            <g:description>Moose Chips on paksu hirvennahkainen lastu, joka on valmistettu perinteisellä kuivaamismenetelmällä ilman lisäaineita. Litteä viipaleen muoto helpottaa pienten koirien pureskelua. Hyvä valinta myös pennuille.
-Hirvennahasta valmistetut puruluut ovat erittäin kestäviä ja herkullisia. Niissä käytetään koko hirvennahka, mukaan lukien paras osa eli pintanahka. Näin voidaan tarjota koirallesi ainutlaatuinen, erittäin kestävä ja allergiavapaa nautinto aidosta luonnontuotteesta.
-NUTRIMENT
-puruluut valmistetaan Suomessa käsityönä vain ensiluokkaisista raaka-aineista.
-Valmistusmenetelmä on suunniteltu alusta alkaen vain puruluiden ja muiden
-koiranherkkujen valmistukseen, lemmikkisi parhaaksi! Suomalaiset Nutrimentin
-puruluut valmistetaan aina yhdestä nahkakappaleesta perinteisellä
-kuivaamismenetelmällä, jo vuodesta 1989!
-- 100 % suomalaista käsityötä.
-- Bakterologisesti puhdas.
-- Tutkittu ja turvallinen.
-- Poistaa hammaskiveä ja ehkäisee ientulehdusta.
-- Maistuva ja herkullinen ajanviete koiralle.
-- Kevyt, alhainen energiapitoisuus.
-- Avainlipputuote
-Valmistusaineet: hirvennahka
-Ravintosisältö: Raakavalkuainen 87,7 %, Raakarasva 2,1 %, Kosteus 6,2 %
-Mitat: pituus noin 15 cm, leveys noin 5 cm, paksuus noin 0,3 cm, paino noin 20 g.
-Valmistusmaa: Suomi.
-Muistathan valvoa koiraasi sen syödessä puruluita sekä pitää aina raikasta vettä saatavilla. Säilytys kuivassa huoneenlämmössä.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/425-moose-chips-hirvilastu-437</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/437/image_1920?unique=bcc57db</g:image_link>
-            <g:price>3.00 EUR</g:price>
-            <g:availability>out of stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Herkut &gt; Herkut puruluut</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Erityisruokavaliot / allergiat, Hirvi, Herkut rasvaa alle 10 %</g:custom_label_1>
-    </item>
-    <item>
             <g:id>447-422</g:id>
             <g:title>Moose Combo nautapuruluu hirvisalamilla</g:title>
             <g:description>Rauh! Moose Combo yhdistelee kestävää naudannahkaa sekä maistuvan hirvisalamin perinteisellä kuivaamismenetelmällä.
@@ -3683,6 +3650,39 @@ Valvo koiraasi sen syödessä puruluita. Pidä aina raikasta vettä saatavilla. 
             <g:product_type>Herkut &gt; Herkut puruluut</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Nauta, Hirvi, Herkut rasvaa alle 10 %</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>437-412</g:id>
+            <g:title>Moose chips hirvilastu</g:title>
+            <g:description>Moose Chips on paksu hirvennahkainen lastu, joka on valmistettu perinteisellä kuivaamismenetelmällä ilman lisäaineita. Litteä viipaleen muoto helpottaa pienten koirien pureskelua. Hyvä valinta myös pennuille.
+Hirvennahasta valmistetut puruluut ovat erittäin kestäviä ja herkullisia. Niissä käytetään koko hirvennahka, mukaan lukien paras osa eli pintanahka. Näin voidaan tarjota koirallesi ainutlaatuinen, erittäin kestävä ja allergiavapaa nautinto aidosta luonnontuotteesta.
+NUTRIMENT
+puruluut valmistetaan Suomessa käsityönä vain ensiluokkaisista raaka-aineista.
+Valmistusmenetelmä on suunniteltu alusta alkaen vain puruluiden ja muiden
+koiranherkkujen valmistukseen, lemmikkisi parhaaksi! Suomalaiset Nutrimentin
+puruluut valmistetaan aina yhdestä nahkakappaleesta perinteisellä
+kuivaamismenetelmällä, jo vuodesta 1989!
+- 100 % suomalaista käsityötä.
+- Bakterologisesti puhdas.
+- Tutkittu ja turvallinen.
+- Poistaa hammaskiveä ja ehkäisee ientulehdusta.
+- Maistuva ja herkullinen ajanviete koiralle.
+- Kevyt, alhainen energiapitoisuus.
+- Avainlipputuote
+Valmistusaineet: hirvennahka
+Ravintosisältö: Raakavalkuainen 87,7 %, Raakarasva 2,1 %, Kosteus 6,2 %
+Mitat: pituus noin 15 cm, leveys noin 5 cm, paksuus noin 0,3 cm, paino noin 20 g.
+Valmistusmaa: Suomi.
+Muistathan valvoa koiraasi sen syödessä puruluita sekä pitää aina raikasta vettä saatavilla. Säilytys kuivassa huoneenlämmössä.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/425-moose-chips-hirvilastu-437</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/437/image_1920?unique=bcc57db</g:image_link>
+            <g:price>3.00 EUR</g:price>
+            <g:availability>out of stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Herkut &gt; Herkut puruluut</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Erityisruokavaliot / allergiat, Hirvi, Herkut rasvaa alle 10 %</g:custom_label_1>
     </item>
     <item>
             <g:id>444-419</g:id>
@@ -4039,26 +4039,6 @@ kosteus 56,8 %.</g:description>
             <g:custom_label_1>Pennuille, Senioreille, Nauta, Kalkkuna, Lammas</g:custom_label_1>
     </item>
     <item>
-            <g:id>457-441</g:id>
-            <g:title>Naudan mahalastu 200 g</g:title>
-            <g:description>Naudanmahalastu on kuivattu, jauhettu ja sen leivottu näkkileivän tyyppiseksi rapeaksi herkkupalaksi. Maha on perinteisesti vahvantuoksuinen herkku, mutta kuivattuna naudan maha ei tuoksu ehkä yhtä vahvasti. Suomalainen täyslihaherkku koiran kiitospalaksi ja välipalaksi.
-- Koostumus: Suomalainen naudanmaha.
-- Pakkaus: 200 g.
-- Mitat: yhden lastun pituus on 9 cm, paksuus 1 cm ja paino noin 20 g.
-- Ravintoarvo / 100 g: proteiini 72 g, rasva 18 g, hehkutusjäännös 4 g.
-- Säilytys: kuivassa ja huoneenlämmössä tai sitä viileämmässä lämpötilassa.
-- Täydennysrehu.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/441-naudan-mahalastu-200-g-457</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/457/image_1920?unique=dd59d47</g:image_link>
-            <g:price>8.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Herkut &gt; Herkut makupalat</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Maha, Nauta</g:custom_label_1>
-    </item>
-    <item>
             <g:id>241-144</g:id>
             <g:title>Naudan maha 5 kg</g:title>
             <g:description>Naudanmahan voi tarjota sellaisenaan, yhdistää muiden lihatuotteiden kanssa tai lisätä koiran muun ruoan sekaan tuomaan maittavuutta. Naudan maha sisältää paljon entsyymejä, jotka ovat hyväksi koiran ruoansulatukselle. Huolehdi koirasi suoliston bakteeritasapainosta tarjoamalla säännöllisesti naudan mahaa.
@@ -4109,6 +4089,26 @@ Naudan pötsinäkin mainittu maha on monesti koirien suurta herkkua. Tuotteen om
             <g:item_group_id>241</g:item_group_id>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Luuttomat lihat, Maha, Nauta</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>457-441</g:id>
+            <g:title>Naudan mahalastu 200 g</g:title>
+            <g:description>Naudanmahalastu on kuivattu, jauhettu ja sen leivottu näkkileivän tyyppiseksi rapeaksi herkkupalaksi. Maha on perinteisesti vahvantuoksuinen herkku, mutta kuivattuna naudan maha ei tuoksu ehkä yhtä vahvasti. Suomalainen täyslihaherkku koiran kiitospalaksi ja välipalaksi.
+- Koostumus: Suomalainen naudanmaha.
+- Pakkaus: 200 g.
+- Mitat: yhden lastun pituus on 9 cm, paksuus 1 cm ja paino noin 20 g.
+- Ravintoarvo / 100 g: proteiini 72 g, rasva 18 g, hehkutusjäännös 4 g.
+- Säilytys: kuivassa ja huoneenlämmössä tai sitä viileämmässä lämpötilassa.
+- Täydennysrehu.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/441-naudan-mahalastu-200-g-457</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/457/image_1920?unique=dd59d47</g:image_link>
+            <g:price>8.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Herkut &gt; Herkut makupalat</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Maha, Nauta</g:custom_label_1>
     </item>
     <item>
             <g:id>259-166</g:id>
@@ -4267,6 +4267,27 @@ Sopii myös kissalle!</g:description>
             <g:custom_label_1>Joulu</g:custom_label_1>
     </item>
     <item>
+            <g:id>889-1008</g:id>
+            <g:title>Nuolukuppi vaaleansininen 19 cm</g:title>
+            <g:description>Nuolukuppi tarjoaa nelijalkaiselle ystävällesi maistuvan tavan nauttia herkkuja tai ruoka-ateriansa ahmimatta. Jauheliha tai liha-ateria on helppo levittää uritettuun mattoon, jolloin koiran (tai kissan) ruokailuvauhti hidastuu merkittävästi. Ahmatin ruokailuhetki hidastuu ja myös mieli pysyy virkeänä, kun aterian kanssa saa tehdä töitä vähän pidempään. Nuolukupissa on pohjassa napakka imukuppi, jonka ansiosta kuppi pysyy kiinni lattiassa. Kupin halkaisija on 19 cm.
+- Hidastaa ahmatin ruokailuhetkeä
+- Pitää ruokailuhetken mielenkiintoisena
+- Ajavietteeksi tylsänä sadepäivänä
+- Hoitotoimenpiteiden, kuten harjauksen, kynsienleikkuun tai pesun ajaksi pitämään koira keskittyneenä paikallaan
+- Puhdistaa kieltä
+Vinkki! Erityisesti hienoksi jauhetut jauhelihamme, kuten kalkkuna raaka, possu raaka ja broiler raaka ovat erittäin helppoja levittää kuppiin. Nuolukuppi on konepestävä ja kestää pakastamisen.
+
+Sopii myös kissalle!</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/960-nuolukuppi-vaaleansininen-19-cm-889</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/889/image_1920?unique=402b917</g:image_link>
+            <g:price>14.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Tarvikkeet</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+    </item>
+    <item>
             <g:id>736-788</g:id>
             <g:title>Nuolukuppi vihreä 19 cm</g:title>
             <g:description>Nuolukuppi tarjoaa nelijalkaiselle ystävällesi maistuvan tavan nauttia herkkuja tai ruoka-ateriansa ahmimatta. Jauheliha tai liha-ateria on helppo levittää uritettuun mattoon, jolloin koiran (tai kissan) ruokailuvauhti hidastuu merkittävästi. Ahmatin ruokailuhetki hidastuu ja myös mieli pysyy virkeänä, kun aterian kanssa saa tehdä töitä vähän pidempään. Nuolukupissa on pohjassa napakka imukuppi, jonka ansiosta kuppi pysyy kiinni lattiassa. Kupin halkaisija on 19 cm.
@@ -4287,27 +4308,6 @@ Sopii myös kissalle!</g:description>
             <g:product_type>Tarvikkeet</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Joulu</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>889-1008</g:id>
-            <g:title>Nuolukuppi vaaleansininen 19 cm</g:title>
-            <g:description>Nuolukuppi tarjoaa nelijalkaiselle ystävällesi maistuvan tavan nauttia herkkuja tai ruoka-ateriansa ahmimatta. Jauheliha tai liha-ateria on helppo levittää uritettuun mattoon, jolloin koiran (tai kissan) ruokailuvauhti hidastuu merkittävästi. Ahmatin ruokailuhetki hidastuu ja myös mieli pysyy virkeänä, kun aterian kanssa saa tehdä töitä vähän pidempään. Nuolukupissa on pohjassa napakka imukuppi, jonka ansiosta kuppi pysyy kiinni lattiassa. Kupin halkaisija on 19 cm.
-- Hidastaa ahmatin ruokailuhetkeä
-- Pitää ruokailuhetken mielenkiintoisena
-- Ajavietteeksi tylsänä sadepäivänä
-- Hoitotoimenpiteiden, kuten harjauksen, kynsienleikkuun tai pesun ajaksi pitämään koira keskittyneenä paikallaan
-- Puhdistaa kieltä
-Vinkki! Erityisesti hienoksi jauhetut jauhelihamme, kuten kalkkuna raaka, possu raaka ja broiler raaka ovat erittäin helppoja levittää kuppiin. Nuolukuppi on konepestävä ja kestää pakastamisen.
-
-Sopii myös kissalle!</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/960-nuolukuppi-vaaleansininen-19-cm-889</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/889/image_1920?unique=402b917</g:image_link>
-            <g:price>14.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Tarvikkeet</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
     </item>
     <item>
             <g:id>616-607</g:id>
@@ -5039,31 +5039,6 @@ Nimestään huolimatta pentujauheliha on mainio valinta myös aikuisille koirill
             <g:custom_label_1>Luuttomat lihat, Pennuille, Kissoille, Nauta</g:custom_label_1>
     </item>
     <item>
-            <g:id>742-795</g:id>
-            <g:title>Pienet rustoluut 5 kg</g:title>
-            <g:description>Kampanjaerä! Suomalaisia naudan rustoluita sekä rustoja pienemmässä koossa, ajanvietteeksi ja hammashuoltoon. Pakkaus sisältää vaihtelevasti sekä rustoa että rustoluuta.
-Rustot ja rustoluut ovat naudan rintalastasta sahattuja paloja. Rusto on hieman huokoisempaa, ja rustoluu sisältää nimensä mukaisesti jo myös luutunutta osaa.
-Pienet rustoluut ovat sopivan kokoisia keskikokoisille ja pienemmille koirille. Älä jätä koiraasi ilman valvontaa kun se syö luita.
-- Koostumus: Suomalaista naudan rustoluuta sekä rustoa paloiksi sahattuna ja raakapakastettuna.
-- Pakkaus: 5 kg pahvipakkaus. Laatikossa noin 17-20 palaa. Yksi pala painaa keskimäärin 200-300 g.
-- Ravintoarvo / 100 g: proteiini 16 g, rasva 20 g, kosteus 40 g.
-- Säilytys: Säilytetään pakkasessa -18 C.
-- Sulatus: Sulata tuote jääkaapissa kannellisessa astiassa. Tuote säilyy jääkaapissa 3-4 päivää sulatuksen jälkeen. Voit tarjota tuotteen myös jäisenä lemmikille.
-- Käyttö: Tarjotaan lemmikille ensisijaisesti raakana, voi myös kypsentää.
-- Täydennysravinto. Tarjotaan osana monipuolista ruokavaliota.
-- Avainlipputuote - valmistettu Suomessa suomalaisista raaka-aineista.
-- Laatikon mitat: Pituus 39 cm, leveys 15 cm, korkeus 22 cm.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/902-pienet-rustoluut-5-kg-742</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/742/image_1920?unique=46bf893</g:image_link>
-            <g:price>19.00 EUR</g:price>
-            <g:availability>out of stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Luut</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Luut nauta, Nauta</g:custom_label_1>
-    </item>
-    <item>
             <g:id>851-934</g:id>
             <g:title>Pentujauheliha possu 5 kg</g:title>
             <g:description>Uutuus pennuille sekä herkuttelijoille! 
@@ -5122,6 +5097,31 @@ Nimestään huolimatta pentujauheliha on mainio valinta myös aikuisille koirill
             <g:custom_label_1>Luuttomat lihat, Pennuille, Kissoille, Sydän, Possu</g:custom_label_1>
     </item>
     <item>
+            <g:id>742-795</g:id>
+            <g:title>Pienet rustoluut 5 kg</g:title>
+            <g:description>Kampanjaerä! Suomalaisia naudan rustoluita sekä rustoja pienemmässä koossa, ajanvietteeksi ja hammashuoltoon. Pakkaus sisältää vaihtelevasti sekä rustoa että rustoluuta.
+Rustot ja rustoluut ovat naudan rintalastasta sahattuja paloja. Rusto on hieman huokoisempaa, ja rustoluu sisältää nimensä mukaisesti jo myös luutunutta osaa.
+Pienet rustoluut ovat sopivan kokoisia keskikokoisille ja pienemmille koirille. Älä jätä koiraasi ilman valvontaa kun se syö luita.
+- Koostumus: Suomalaista naudan rustoluuta sekä rustoa paloiksi sahattuna ja raakapakastettuna.
+- Pakkaus: 5 kg pahvipakkaus. Laatikossa noin 17-20 palaa. Yksi pala painaa keskimäärin 200-300 g.
+- Ravintoarvo / 100 g: proteiini 16 g, rasva 20 g, kosteus 40 g.
+- Säilytys: Säilytetään pakkasessa -18 C.
+- Sulatus: Sulata tuote jääkaapissa kannellisessa astiassa. Tuote säilyy jääkaapissa 3-4 päivää sulatuksen jälkeen. Voit tarjota tuotteen myös jäisenä lemmikille.
+- Käyttö: Tarjotaan lemmikille ensisijaisesti raakana, voi myös kypsentää.
+- Täydennysravinto. Tarjotaan osana monipuolista ruokavaliota.
+- Avainlipputuote - valmistettu Suomessa suomalaisista raaka-aineista.
+- Laatikon mitat: Pituus 39 cm, leveys 15 cm, korkeus 22 cm.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/902-pienet-rustoluut-5-kg-742</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/742/image_1920?unique=46bf893</g:image_link>
+            <g:price>19.00 EUR</g:price>
+            <g:availability>out of stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Luut</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Luut nauta, Nauta</g:custom_label_1>
+    </item>
+    <item>
             <g:id>627-629</g:id>
             <g:title>Piggles vinyylipallo</g:title>
             <g:description>Hassun hauska Piggles -vinyylipallo ilahduttaa koiraasi! Vinkuva vinyylipallo on halkaisijaltaan 8 cm. Värilajitelma, väri saattaa vaihdella.
@@ -5155,6 +5155,30 @@ Ravintoanalyysi: Kosteus 16 %, proteiini8 %, tuhka5 %, kuitu 2 %, rasva 1 %.</g:
             <g:custom_label_1>pienille koirille, Joulu, Kana</g:custom_label_1>
     </item>
     <item>
+            <g:id>320-242</g:id>
+            <g:title>Porkkanarouhe 500 g</g:title>
+            <g:description>Porkkana sisältää runsaasti hiilihydraatteja, sopivasti kuituja ja tietenkin beetakaroteenia. Beetakaroteeni saattaa aiheuttaa lievää pigmentin muutosta. Kuivattu porkkanarouhe on oiva lisä esimerkiksi koiran kotiruokintaan ja puuron joukkoon, ja rouhittu versio onkin helpommin sulava vaihtoehto kokonaiselle, tuoreelle porkkanalle. Porkkanarouhe kannattaa turvottaa ennen tarjoilua.
+
+- Koostumus: kuivattu ja rouhittu porkkana.
+
+- Ravintoarvo / 100 g: proteiini 5,5 g, hiilihydraatti 45,8 g, rasva 1,6 g, energia: 1130 kJ / 270 kcal
+
+- Säilytys: suljetussa pakkauksessa, kuivassa ja viileässä.
+
+- Lisäravinne. Tarjotaan osana monipuolista ja terveellistä ruokavaliota.
+
+- Alkuperämaa: Saksa.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/177-porkkanarouhe-500-g-320</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/320/image_1920?unique=b9956f9</g:image_link>
+            <g:price>10.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Kasvikset</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Kasvikset</g:custom_label_1>
+    </item>
+    <item>
             <g:id>442-417</g:id>
             <g:title>Pork Powerstick possunnahkarulla</g:title>
             <g:description>Nutriment
@@ -5185,30 +5209,6 @@ Säilytys kuivassa huoneenlämmössä.</g:description>
             <g:custom_label_1>Pennuille, Possu</g:custom_label_1>
     </item>
     <item>
-            <g:id>320-242</g:id>
-            <g:title>Porkkanarouhe 500 g</g:title>
-            <g:description>Porkkana sisältää runsaasti hiilihydraatteja, sopivasti kuituja ja tietenkin beetakaroteenia. Beetakaroteeni saattaa aiheuttaa lievää pigmentin muutosta. Kuivattu porkkanarouhe on oiva lisä esimerkiksi koiran kotiruokintaan ja puuron joukkoon, ja rouhittu versio onkin helpommin sulava vaihtoehto kokonaiselle, tuoreelle porkkanalle. Porkkanarouhe kannattaa turvottaa ennen tarjoilua.
-
-- Koostumus: kuivattu ja rouhittu porkkana.
-
-- Ravintoarvo / 100 g: proteiini 5,5 g, hiilihydraatti 45,8 g, rasva 1,6 g, energia: 1130 kJ / 270 kcal
-
-- Säilytys: suljetussa pakkauksessa, kuivassa ja viileässä.
-
-- Lisäravinne. Tarjotaan osana monipuolista ja terveellistä ruokavaliota.
-
-- Alkuperämaa: Saksa.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/177-porkkanarouhe-500-g-320</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/320/image_1920?unique=b9956f9</g:image_link>
-            <g:price>10.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Kasvikset</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Kasvikset</g:custom_label_1>
-    </item>
-    <item>
             <g:id>817-889</g:id>
             <g:title>Poro jauheliha, luullinen 9,6 kg</g:title>
             <g:description>Syötäisiinkö tänään riistaa? Luullinen poronjauheliha tulee Lapista.
@@ -5225,7 +5225,7 @@ Luullinen poronjauheliha tulee Lapista ja tarjoaa vähärasvaisen ja erilaisen m
             <g:link>https://www.kennelrehu.fi/shop/925-poro-jauheliha-luullinen-9-6-kg-817</g:link>
             <g:image_link>https://www.kennelrehu.fi/web/image/product.template/817/image_1920?unique=9d2bf89</g:image_link>
             <g:price>50.50 EUR</g:price>
-            <g:availability>in stock</g:availability>
+            <g:availability>out of stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Kennel-Rehu</g:brand>
             <g:product_type>Lihat &gt; Lihat luulliset lihat</g:product_type>
@@ -5384,6 +5384,52 @@ käsihygieniasta.</g:description>
             <g:custom_label_1>Possu, Herkut rasvaa yli 20%</g:custom_label_1>
     </item>
     <item>
+            <g:id>413-369</g:id>
+            <g:title>Possunkorvat 1 kpl</g:title>
+            <g:description>Miedolla lämmöllä kuivaksi paistetut possunkorvat ovat koirien kestosuosikki varmastikin kautta aikojen! Näitä kannattaa aina pitää varastossa pahan päivän varalle. Ja oikeastaan hyvän päivän varallekin. Tai oikeastaan joka päivälle. 
+Valitse valmiiksi 10 kappaleen pussiin pakattuna tai osta yksittäiskappaleina juuri teille sopiva määrä.
+- Koostumus: Suomalaiset ja ruotsalaiset possun korvat kuivattuna.
+- Paino: 1 korva painaa noin 40 grammaa, 10 kpl pussin paino noin 400 g.
+- Ravintoarvo / 100 g: proteiini 71,5 g, rasva 23,1 g, tuhka 2,3 g
+- Säilytys: kuivassa ja huoneenlämmössä tai sitä viileämmässä lämpötilassa.
+- Täydennysrehu. Tarjoa herkkuna tai palkkiona raikkaan veden kanssa.
+- Kuivattu ja pakattu Suomessa.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/possunkorvat-413#attr=199</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.product/369/image_1024</g:image_link>
+            <g:price>1.50 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Herkut &gt; Herkut makupalat</g:product_type>
+            <g:size>1 kpl</g:size>
+            <g:item_group_id>413</g:item_group_id>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Possu, Herkut rasvaa yli 20%</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>413-370</g:id>
+            <g:title>Possunkorvat 10 kpl / pss</g:title>
+            <g:description>Miedolla lämmöllä kuivaksi paistetut possunkorvat ovat koirien kestosuosikki varmastikin kautta aikojen! Näitä kannattaa aina pitää varastossa pahan päivän varalle. Ja oikeastaan hyvän päivän varallekin. Tai oikeastaan joka päivälle. 
+Valitse valmiiksi 10 kappaleen pussiin pakattuna tai osta yksittäiskappaleina juuri teille sopiva määrä.
+- Koostumus: Suomalaiset ja ruotsalaiset possun korvat kuivattuna.
+- Paino: 1 korva painaa noin 40 grammaa, 10 kpl pussin paino noin 400 g.
+- Ravintoarvo / 100 g: proteiini 71,5 g, rasva 23,1 g, tuhka 2,3 g
+- Säilytys: kuivassa ja huoneenlämmössä tai sitä viileämmässä lämpötilassa.
+- Täydennysrehu. Tarjoa herkkuna tai palkkiona raikkaan veden kanssa.
+- Kuivattu ja pakattu Suomessa.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/possunkorvat-413#attr=200</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.product/370/image_1024</g:image_link>
+            <g:price>15.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Herkut &gt; Herkut makupalat</g:product_type>
+            <g:size>10 kpl / pss</g:size>
+            <g:item_group_id>413</g:item_group_id>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Possu, Herkut rasvaa yli 20%</g:custom_label_1>
+    </item>
+    <item>
             <g:id>325-248</g:id>
             <g:title>Possupulla 6*1 kg täysravinto</g:title>
             <g:description>Raakatäysravintopullaan on lisätty koiran perusravitsemukseen tarvittavat vitamiinit ja kivennäiset. Sikapullassa on käytetty ainoastaan sikaa (liha, keuhko ja maksa), joten tämä lihapulla sopii myös monille rajoitetulla raaka-aineruokavaliolla oleville koirille. Possupullat ovat helppokäyttöisiä kaikille koirille – mutta ilahduttaa varmasti erityisesti pienten koirien omistajia.
@@ -5443,52 +5489,6 @@ Koiran paino kg -- Ruokintamäärä päivässä
             <g:product_type>Lihat &gt; Lihat luuttomat lihat</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Luuttomat lihat, Palalihat ja pullat, Täysravinto, Possu</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>413-369</g:id>
-            <g:title>Possunkorvat 1 kpl</g:title>
-            <g:description>Miedolla lämmöllä kuivaksi paistetut possunkorvat ovat koirien kestosuosikki varmastikin kautta aikojen! Näitä kannattaa aina pitää varastossa pahan päivän varalle. Ja oikeastaan hyvän päivän varallekin. Tai oikeastaan joka päivälle. 
-Valitse valmiiksi 10 kappaleen pussiin pakattuna tai osta yksittäiskappaleina juuri teille sopiva määrä.
-- Koostumus: Suomalaiset ja ruotsalaiset possun korvat kuivattuna.
-- Paino: 1 korva painaa noin 40 grammaa, 10 kpl pussin paino noin 400 g.
-- Ravintoarvo / 100 g: proteiini 71,5 g, rasva 23,1 g, tuhka 2,3 g
-- Säilytys: kuivassa ja huoneenlämmössä tai sitä viileämmässä lämpötilassa.
-- Täydennysrehu. Tarjoa herkkuna tai palkkiona raikkaan veden kanssa.
-- Kuivattu ja pakattu Suomessa.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/possunkorvat-413#attr=199</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.product/369/image_1024</g:image_link>
-            <g:price>1.50 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Herkut &gt; Herkut makupalat</g:product_type>
-            <g:size>1 kpl</g:size>
-            <g:item_group_id>413</g:item_group_id>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Possu, Herkut rasvaa yli 20%</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>413-370</g:id>
-            <g:title>Possunkorvat 10 kpl / pss</g:title>
-            <g:description>Miedolla lämmöllä kuivaksi paistetut possunkorvat ovat koirien kestosuosikki varmastikin kautta aikojen! Näitä kannattaa aina pitää varastossa pahan päivän varalle. Ja oikeastaan hyvän päivän varallekin. Tai oikeastaan joka päivälle. 
-Valitse valmiiksi 10 kappaleen pussiin pakattuna tai osta yksittäiskappaleina juuri teille sopiva määrä.
-- Koostumus: Suomalaiset ja ruotsalaiset possun korvat kuivattuna.
-- Paino: 1 korva painaa noin 40 grammaa, 10 kpl pussin paino noin 400 g.
-- Ravintoarvo / 100 g: proteiini 71,5 g, rasva 23,1 g, tuhka 2,3 g
-- Säilytys: kuivassa ja huoneenlämmössä tai sitä viileämmässä lämpötilassa.
-- Täydennysrehu. Tarjoa herkkuna tai palkkiona raikkaan veden kanssa.
-- Kuivattu ja pakattu Suomessa.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/possunkorvat-413#attr=200</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.product/370/image_1024</g:image_link>
-            <g:price>15.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Herkut &gt; Herkut makupalat</g:product_type>
-            <g:size>10 kpl / pss</g:size>
-            <g:item_group_id>413</g:item_group_id>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Possu, Herkut rasvaa yli 20%</g:custom_label_1>
     </item>
     <item>
             <g:id>279-198</g:id>
@@ -6189,26 +6189,6 @@ Valmistettu Euroopassa.</g:description>
             <g:custom_label_1>Erityisruokavaliot / allergiat, Hevonen, Herkut rasvaa alle 10 %</g:custom_label_1>
     </item>
     <item>
-            <g:id>347-282</g:id>
-            <g:title>Racinel Nordic hirvirouhe pururulla 4 kpl/pss</g:title>
-            <g:description>Raciel Nordic hirvirouhe valmistetaan luontoa kunnioittaen kokonahkaisten rullien leikkuujäämistä. Hirvirouheen salaisuus on sen pehmeämpi rakenne, joka antaa juuri sopivan vastuksen pennuille ja heikommille pureskelijoille. Uniikin reseptin ansiosta hirvirouhe on 100 % hirvennahkaa ilman täyte- ja sidosaineita ja samalla erityisen hyvin sulavaa. Houkuttelevan luonnollinen väri ja karhean pinnan aikaansaama suutuntuma herättävät nirsommankin koiran makunystyrät.
-Valmistusaineet: Hirvennahka
-Pakkauskoko: 65 g, sisältää 4 kpl 13 cm pituisia rouheluita.
-Ravintosisältö / 100 g: valkuainen 88 %, rasvapitoisuus 0,6 %, kuitupitoisuus &lt;1 %, hehkutusjäännös 1 %, energia: 310,87 Kcal
-Käyttö: Varmista, että koiralla on aina raikasta vettä tarjolla. Muista valvoa koiraasi aina kun sillä on purutuote.
-Rehuaine koirille.
-Valmistusmaa: Suomi.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/312-racinel-nordic-hirvirouhe-pururulla-4-kpl-pss-347</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/347/image_1920?unique=dd59d47</g:image_link>
-            <g:price>6.50 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Herkut &gt; Herkut puruluut</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Erityisruokavaliot / allergiat, Pennuille, Senioreille, Hirvi, Herkut rasvaa alle 10 %</g:custom_label_1>
-    </item>
-    <item>
             <g:id>599-587</g:id>
             <g:title>Racinel heppa purutikku 35 g</g:title>
             <g:description>Vähärasvaisesta 100 % hevosennahkasta valmistettu puruluu. Hevonen sopii useimmille allergisille koirille. Ilmakuivattu matalassa lämpötilassa.
@@ -6230,23 +6210,24 @@ Valmistettu Euroopassa.</g:description>
             <g:custom_label_1>Erityisruokavaliot / allergiat, Hevonen, Herkut rasvaa alle 10 %</g:custom_label_1>
     </item>
     <item>
-            <g:id>385-341</g:id>
-            <g:title>Riisi, ruskea 5 kg</g:title>
-            <g:description>Kypsennä pitkäjyväinen täysjyväriisi keittämällä tai uunissa hauduttamalla, laita mukaan jauheliha (valintasi mukaan kypsänä tai raakana) sekä monivitamiinivalmiste ja avot – koiran kotiruoka-annos on jäähdyttämistä vaille valmis! Pitkäjyväinen täysjyväriisi on gluteeniton ja GMO-vapaata. Parboiled-käsittelyn ansiosta riisin ravintoaineet imeytyvät jyvän ytimeen. Samalla tärkkelys kovettuu, jolloin riisi pysyy irtonaisempana eikä puuroudu ihan samaan tapaan kuten puuroriisi.
-Koostumus: pitkäjyväinen ruskea täysjyväriisi, parboiled.
-Ravintosisältö / 100 g: Proteiini 7,9 g, rasva 2,8 g, hiilihydraatti 71,7 g, ravintokuitu: 3,9 g, energia 1488 kJ / 352 kcal
-Käyttöohje: keittoaika noin 25 minuuttia.
-Säilytys: suljetussa säkissä tai astiassa, kuivassa ja viileässä paikassa valolta suojattuna.
-Alkuperämaa: Italia.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/569-riisi-ruskea-5-kg-385</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/385/image_1920?unique=b9956f9</g:image_link>
-            <g:price>19.00 EUR</g:price>
+            <g:id>347-282</g:id>
+            <g:title>Racinel Nordic hirvirouhe pururulla 4 kpl/pss</g:title>
+            <g:description>Raciel Nordic hirvirouhe valmistetaan luontoa kunnioittaen kokonahkaisten rullien leikkuujäämistä. Hirvirouheen salaisuus on sen pehmeämpi rakenne, joka antaa juuri sopivan vastuksen pennuille ja heikommille pureskelijoille. Uniikin reseptin ansiosta hirvirouhe on 100 % hirvennahkaa ilman täyte- ja sidosaineita ja samalla erityisen hyvin sulavaa. Houkuttelevan luonnollinen väri ja karhean pinnan aikaansaama suutuntuma herättävät nirsommankin koiran makunystyrät.
+Valmistusaineet: Hirvennahka
+Pakkauskoko: 65 g, sisältää 4 kpl 13 cm pituisia rouheluita.
+Ravintosisältö / 100 g: valkuainen 88 %, rasvapitoisuus 0,6 %, kuitupitoisuus &lt;1 %, hehkutusjäännös 1 %, energia: 310,87 Kcal
+Käyttö: Varmista, että koiralla on aina raikasta vettä tarjolla. Muista valvoa koiraasi aina kun sillä on purutuote.
+Rehuaine koirille.
+Valmistusmaa: Suomi.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/312-racinel-nordic-hirvirouhe-pururulla-4-kpl-pss-347</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/347/image_1920?unique=dd59d47</g:image_link>
+            <g:price>6.50 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Kasvikset</g:product_type>
+            <g:product_type>Herkut &gt; Herkut puruluut</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Puurotuotteet, Kasvikset</g:custom_label_1>
+            <g:custom_label_1>Erityisruokavaliot / allergiat, Pennuille, Senioreille, Hirvi, Herkut rasvaa alle 10 %</g:custom_label_1>
     </item>
     <item>
             <g:id>685-734</g:id>
@@ -6270,6 +6251,25 @@ Valmistettu Euroopassa.</g:description>
             <g:product_type>Herkut &gt; Herkut puruluut</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Herkut rasvaa alle 10 %</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>385-341</g:id>
+            <g:title>Riisi, ruskea 5 kg</g:title>
+            <g:description>Kypsennä pitkäjyväinen täysjyväriisi keittämällä tai uunissa hauduttamalla, laita mukaan jauheliha (valintasi mukaan kypsänä tai raakana) sekä monivitamiinivalmiste ja avot – koiran kotiruoka-annos on jäähdyttämistä vaille valmis! Pitkäjyväinen täysjyväriisi on gluteeniton ja GMO-vapaata. Parboiled-käsittelyn ansiosta riisin ravintoaineet imeytyvät jyvän ytimeen. Samalla tärkkelys kovettuu, jolloin riisi pysyy irtonaisempana eikä puuroudu ihan samaan tapaan kuten puuroriisi.
+Koostumus: pitkäjyväinen ruskea täysjyväriisi, parboiled.
+Ravintosisältö / 100 g: Proteiini 7,9 g, rasva 2,8 g, hiilihydraatti 71,7 g, ravintokuitu: 3,9 g, energia 1488 kJ / 352 kcal
+Käyttöohje: keittoaika noin 25 minuuttia.
+Säilytys: suljetussa säkissä tai astiassa, kuivassa ja viileässä paikassa valolta suojattuna.
+Alkuperämaa: Italia.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/569-riisi-ruskea-5-kg-385</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/385/image_1920?unique=b9956f9</g:image_link>
+            <g:price>19.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Kasvikset</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Puurotuotteet, Kasvikset</g:custom_label_1>
     </item>
     <item>
             <g:id>307-226</g:id>
@@ -6356,32 +6356,6 @@ Vahdithan lemmikkiä sen leikeissä.</g:description>
             <g:custom_label_1>Nauta, Herkut rasvaa alle 10 %</g:custom_label_1>
     </item>
     <item>
-            <g:id>886-1005</g:id>
-            <g:title>Silakka raaka 4,5 kg</g:title>
-            <g:description>Sesonkituotteena silakan saatavuus vaihtelee, ja sesonki painottuu syksylle ja keväälle. Ilmoitamme taas, kun silakkaa on saatavilla lisää.
-Vähärasvainen silakka on mainio lisäys lemmikin ruokakuppiin. Silakkaa voit tarjoilla turvallisin mielin raakana koiralle ja kissalle.
-Tavoitteenamme on saada silakkaa myyntiin jatkossakin kalastuksen sesonkiaikoina. Jos haluat silakkaa lemmikkisi ruokakuppiin, kannattaa toimia nyt. Näitä riittää niin kauan kuin sesonkia ja kalaonnea riittää.
-Tuoreena Suomenlahden rannikolta saapuvat silakat pakataan kokonaisina ja perkaamattomina sisuskaluineen, eli meille saapuvissa silakoissa on kaikki hyvä ja herkullinen tallessa - sekä monipuolinen ravintokoostumus. Perkaamaton kala säilyy jääkaapissa 1-2 vuorokautta, joten sulata kalaa vain kerralla syötettävän annoskoon verran.
-Huomioithan syöttömäärissä, että silakka sisältää tiaminaasia, joka suurissa määrin syötettynä sitoo B-vitamiinia. Silakkaa suositellaankin syötettäväksi enintään noin 1-2 kertaa viikossa.
-- Koostumus: Silakoita kokonaisena, perkaamattomana - sisältäen myös kalan sisälmykset - ja raakapakastettuna.
-- Pakkaus: n. 500 g vakuumipussi, jossa repäisykulma, pakattuna 4,5 kg laatikkoon.
-- Ravintoarvo / 100 g keskimäärin: proteiini 16,3 g, rasva 6,1 g, kosteus 77,6 g, 504 kJ / 120 kcal, rasvahapot 5,6 g.
-- Säilytys: Säilytetään pakkasessa -18 C. Raaka tuote.
-- Sulatus: Sulata tuote erillään elintarvikkeista. Tuote säilyy jääkaapissa 1-2 päivää sulatuksen jälkeen.
-- Käyttö: Tarjotaan lemmikille ensisijaisesti raakana, voi myös kypsentää.
-- Täydennysravinto. Tarjotaan osana monipuolista ruokavaliota.
-- Avainlipputuote - valmistettu Suomessa suomalaisista raaka-aineista.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/954-silakka-raaka-4-5-kg-886</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/886/image_1920?unique=5c93647</g:image_link>
-            <g:price>27.00 EUR</g:price>
-            <g:availability>out of stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Lihat &gt; Lihat erikoiserat</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Luulliset lihat, Palalihat ja pullat, Rasvaa alle 10 %, Kissoille, Muut kalat</g:custom_label_1>
-    </item>
-    <item>
             <g:id>337-269</g:id>
             <g:title>Sian luut 5 kg</g:title>
             <g:description>Suomalaisia sian luita. Laatikossa on pääasiassa sian selkärankaa sekä lisäksi yksittäisiä rintarangan paloja ja kylkiluupaloja. Selkärankapalojen pituus on noin 30 cm ja paino noin 450 grammaa, muiden luiden pituus noin 10 cm ja paino noin 300 grammaa. Luut on pakattu yksittäispusseihin.
@@ -6419,6 +6393,32 @@ Vahdithan lemmikkiä sen leikeissä.</g:description>
             <g:brand>Kennel-Rehu</g:brand>
             <g:product_type>Tarvikkeet &gt; Tarvikkeet tarvikkeet &gt; Tarvikkeet kissan lelut</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
+    </item>
+    <item>
+            <g:id>886-1005</g:id>
+            <g:title>Silakka raaka 4,5 kg</g:title>
+            <g:description>Sesonkituotteena silakan saatavuus vaihtelee, ja sesonki painottuu syksylle ja keväälle. Ilmoitamme taas, kun silakkaa on saatavilla lisää.
+Vähärasvainen silakka on mainio lisäys lemmikin ruokakuppiin. Silakkaa voit tarjoilla turvallisin mielin raakana koiralle ja kissalle.
+Tavoitteenamme on saada silakkaa myyntiin jatkossakin kalastuksen sesonkiaikoina. Jos haluat silakkaa lemmikkisi ruokakuppiin, kannattaa toimia nyt. Näitä riittää niin kauan kuin sesonkia ja kalaonnea riittää.
+Tuoreena Suomenlahden rannikolta saapuvat silakat pakataan kokonaisina ja perkaamattomina sisuskaluineen, eli meille saapuvissa silakoissa on kaikki hyvä ja herkullinen tallessa - sekä monipuolinen ravintokoostumus. Perkaamaton kala säilyy jääkaapissa 1-2 vuorokautta, joten sulata kalaa vain kerralla syötettävän annoskoon verran.
+Huomioithan syöttömäärissä, että silakka sisältää tiaminaasia, joka suurissa määrin syötettynä sitoo B-vitamiinia. Silakkaa suositellaankin syötettäväksi enintään noin 1-2 kertaa viikossa.
+- Koostumus: Silakoita kokonaisena, perkaamattomana - sisältäen myös kalan sisälmykset - ja raakapakastettuna.
+- Pakkaus: n. 500 g vakuumipussi, jossa repäisykulma, pakattuna 4,5 kg laatikkoon.
+- Ravintoarvo / 100 g keskimäärin: proteiini 16,3 g, rasva 6,1 g, kosteus 77,6 g, 504 kJ / 120 kcal, rasvahapot 5,6 g.
+- Säilytys: Säilytetään pakkasessa -18 C. Raaka tuote.
+- Sulatus: Sulata tuote erillään elintarvikkeista. Tuote säilyy jääkaapissa 1-2 päivää sulatuksen jälkeen.
+- Käyttö: Tarjotaan lemmikille ensisijaisesti raakana, voi myös kypsentää.
+- Täydennysravinto. Tarjotaan osana monipuolista ruokavaliota.
+- Avainlipputuote - valmistettu Suomessa suomalaisista raaka-aineista.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/954-silakka-raaka-4-5-kg-886</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/886/image_1920?unique=5c93647</g:image_link>
+            <g:price>27.00 EUR</g:price>
+            <g:availability>out of stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Lihat &gt; Lihat erikoiserat</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Luulliset lihat, Palalihat ja pullat, Rasvaa alle 10 %, Kissoille, Muut kalat</g:custom_label_1>
     </item>
     <item>
             <g:id>645-660</g:id>
@@ -6465,6 +6465,29 @@ Maahantuoja: Velj. Wahlstén Oy</g:description>
             <g:product_type>Lisaravinteet</g:product_type>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Senioreille</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>253-159</g:id>
+            <g:title>Sydänjauheliha nauta 5 kg</g:title>
+            <g:description>Sydän on tärkeässä osassa raakaruokintamallia, sillä se sisältää lemmikin sydänterveydelle tärkeää tauriinia (erityisesti kissat, huomio!). Jauhettu naudansydän on helppo annostella ja vaivatonta syödä.
+- Koostumus: Suomalaista naudan sydäntä jauhettuna ja raakapakastettuna.
+- Pakkaus: 500 g annos vakuumipakkauksessa, jossa repäisykulma, pakattuna 5 kg laatikkoon.
+- Ravintoarvo / 100 g: proteiini 18 g, rasva 12 g, kosteus 69 g, energia: 802 kJ / 193 kcal
+- Säilytys: Säilytetään pakkasessa -18 C. Raaka tuote.
+- Sulatus: Sulata tuote jääkaapissa kannellisessa astiassa. Tuote säilyy jääkaapissa 3-4 päivää sulatuksen jälkeen.
+- Käyttö: Tarjotaan lemmikille ensisijaisesti raakana, voidaan myös kypsentää. Mikäli tarvitset pienen määrän kerrallaan, voit kohmeisesta tuotteesta pilkkoa terävällä veitsellä sopivia paloja annospakkauksesta ja sulattaa vain tarvittavan määrän kerrallaan.
+- Täydennysravinto. Tarjotaan osana monipuolista ruokavaliota.
+- Avainlipputuote - valmistettu Suomessa suomalaisista raaka-aineista.
+- Laatikon mitat: pituus 20 cm, leveys 15 cm, korkeus 22 cm.</g:description>
+            <g:link>https://www.kennelrehu.fi/shop/112-sydanjauheliha-nauta-5-kg-253</g:link>
+            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/253/image_1920?unique=b9956f9</g:image_link>
+            <g:price>29.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kennel-Rehu</g:brand>
+            <g:product_type>Lihat &gt; Lihat sisaelimet</g:product_type>
+            <g:custom_label_0>fi</g:custom_label_0>
+            <g:custom_label_1>Luuttomat lihat, Pennuille, Kissoille, Sisäelimet, Nauta</g:custom_label_1>
     </item>
     <item>
             <g:id>861-962</g:id>
@@ -6535,29 +6558,6 @@ Maahantuoja: Velj. Wahlstén Oy</g:description>
             <g:item_group_id>861</g:item_group_id>
             <g:custom_label_0>fi</g:custom_label_0>
             <g:custom_label_1>Senioreille</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>253-159</g:id>
-            <g:title>Sydänjauheliha nauta 5 kg</g:title>
-            <g:description>Sydän on tärkeässä osassa raakaruokintamallia, sillä se sisältää lemmikin sydänterveydelle tärkeää tauriinia (erityisesti kissat, huomio!). Jauhettu naudansydän on helppo annostella ja vaivatonta syödä.
-- Koostumus: Suomalaista naudan sydäntä jauhettuna ja raakapakastettuna.
-- Pakkaus: 500 g annos vakuumipakkauksessa, jossa repäisykulma, pakattuna 5 kg laatikkoon.
-- Ravintoarvo / 100 g: proteiini 18 g, rasva 12 g, kosteus 69 g, energia: 802 kJ / 193 kcal
-- Säilytys: Säilytetään pakkasessa -18 C. Raaka tuote.
-- Sulatus: Sulata tuote jääkaapissa kannellisessa astiassa. Tuote säilyy jääkaapissa 3-4 päivää sulatuksen jälkeen.
-- Käyttö: Tarjotaan lemmikille ensisijaisesti raakana, voidaan myös kypsentää. Mikäli tarvitset pienen määrän kerrallaan, voit kohmeisesta tuotteesta pilkkoa terävällä veitsellä sopivia paloja annospakkauksesta ja sulattaa vain tarvittavan määrän kerrallaan.
-- Täydennysravinto. Tarjotaan osana monipuolista ruokavaliota.
-- Avainlipputuote - valmistettu Suomessa suomalaisista raaka-aineista.
-- Laatikon mitat: pituus 20 cm, leveys 15 cm, korkeus 22 cm.</g:description>
-            <g:link>https://www.kennelrehu.fi/shop/112-sydanjauheliha-nauta-5-kg-253</g:link>
-            <g:image_link>https://www.kennelrehu.fi/web/image/product.template/253/image_1920?unique=b9956f9</g:image_link>
-            <g:price>29.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kennel-Rehu</g:brand>
-            <g:product_type>Lihat &gt; Lihat sisaelimet</g:product_type>
-            <g:custom_label_0>fi</g:custom_label_0>
-            <g:custom_label_1>Luuttomat lihat, Pennuille, Kissoille, Sisäelimet, Nauta</g:custom_label_1>
     </item>
     <item>
             <g:id>358-302</g:id>
