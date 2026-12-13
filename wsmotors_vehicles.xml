@@ -1,204 +1,80 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <listings>
   <title>wsmotors vehicles</title>
-  <!-- Generated: 2026-12-12T11:48:18Z | 55 vehicles -->
+  <!-- Generated: 2026-12-13T09:32:09Z | 54 vehicles -->
   <listing>
-    <vehicle_id>JNJ-8</vehicle_id>
-    <title>Toyota Supra LHD TARGA 1JZ-GTE single turbo Garret GT35R ++/APEXI/TIAL/ARP/K-Sport**</title>
-    <url>https://www.wsmotors.fi/auto/jnj-8/</url>
-    <availability>AVAILABLE</availability>
+    <vehicle_id>LPH-627</vehicle_id>
+    <title>GMC Yukon XL *VARATTU* Denali Ultimate / 6,2L V8 / LED-valot / Nahkasisusta / Ilma-alusta / Sis ALV</title>
+    <url>https://www.wsmotors.fi/auto/lph-627/</url>
+    <availability>PENDING</availability>
     <state_of_vehicle>USED</state_of_vehicle>
-    <make>Toyota</make>
-    <model>Supra</model>
-    <trim>LHD TARGA 1JZ-GTE single turbo Garret GT35R ++</trim>
-    <year>1988</year>
+    <make>GMC</make>
+    <model>Yukon XL</model>
+    <trim>*VARATTU* Denali Ultimate</trim>
+    <year>2023</year>
     <mileage>
-      <value>0</value>
+      <value>51400</value>
       <unit>KM</unit>
     </mileage>
-    <price>34990 EUR</price>
-    <body_style>CONVERTIBLE</body_style>
+    <price>114780 EUR</price>
+    <body_style>SUV</body_style>
     <fuel_type>GASOLINE</fuel_type>
-    <transmission>MANUAL</transmission>
-    <drivetrain>RWD</drivetrain>
-    <exterior_color>Musta</exterior_color>
-    <vin>JT1LBMA7000109551</vin>
-    <description>NYT olisi poikkeuksellista herkkua tarjolla! jo harvinaiseksi käynyt MK3 SUPRA Sinkku turbo tekniikalla, LHD Targa versio ja vieläpä hitsaamattomalla korilla!
-
-Jotta homma ei ihan menisi museoautoiluksi, on autoon tehty kattava määrä parannuksia. Tämän auton kohdalla ei voida puhua mistään räpellyksistä muutosten osalta! Kaikki auton muutokset on tehty tarkkaan harkiten laatuosilla ja mikä parasta, ammattilaisen toimesta itse itselleen rakentaen.
-
-Tarvittaessa tämä raketti jättää suorituskyvyssä taakseen monet Ferrarit ja muut hevosmerkein varustetut luksusautot. Kolmosvaihde riittää 230km/h lukemiin ja jos se ei vielä saa hymyä korviin, niin autossa riittää vetoa yli 300km/h asti. Mistään pilatusta kiihdytys autosta ei kuitenkaan ole kyse vaan kokonaisuutta ajatellen kaikki on tehty toimimaan niin että autolla voi tarvittaessa ajaa maltillisesti muun liikenteen mukana tai kruisailla sivuteitä, katto auki maisemista nauttien.
-
-Autossa mm.
-Facelift nahkasisusta
-1JZ-GTE single turbo
-Apex power fc moottorin ohjaus + säätökapula
-Acl Race laakerit
-Uusi oem öljypumppu
-Uusi oem vesipumppu
-Uusi kevlar vahvistettu jakohihna + laakerit + kiristimet
-Arp pultit alakerrassa + kannessa
-Uudet männänrenkaat
-Tial hukkaportti 48mm
-Tial blow-off 52mm
-Garrett gt35R ahdin
-3.5" koko putkisto
-850cc suuttimet
-Aeromotive bensanpaineensäädin
-Tuplapumput
-Alu syyläri
-Iso välijäähdytin
-034 Motorsport suorasytytyspuolat
-Accel 8.8 johdot + uudet tulpat
-*
-Carbonetic 3 levy hiilikuitukytkin, on muuten aivan poikkeuksellisen hyvä (hinta sen mukainen). Autolla erittäin helppoa lähteä liikkeelle, kuin mummon corollalla ajaisi.
-*
-R154 vaihteisto
-Etujarrut K-Sport 356mm + race palat + 8 mäntä satulat
-Takajarrut eurospec 330mm
-Teräspunosletkut joka nurkassa
-Bc-racing alusta , säädettävä korkeus,paluu/puristus , vaimennus.
-Vanteet Tsw truxton 19" , 8.5" edessä ja 9.5" takana.
-2-way perä
-
-Automanian kuvaama esittelyvideo autosta: https://youtu.be/SDX9ed-K2jk?feature=shared
-
-Tälle kesää kattavasti huollettu mm.valvoline vr-1 + x1r moottoriin , redline mt-90 + x1r vaihteistoon , castrol LS + x1r perään
-
-Myydään asiakkaan lukuun, välitysmyyntikohde.
-
-Koeajot vain sopimuksesta!
-Vaihdot ja rahoitus.
-
-www.wsmotors.fi
-
-Hintaan lisätään toimistokulu 349 €.</description>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547798154316.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547793791704.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547789281164.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547788288602.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547790639881.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547792199209.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547795093028.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547796397711.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547801973788.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547797314775.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547799792468.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547793244733.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547806536774.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547788768650.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547791875047.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547800268430.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547805380927.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547803138563.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547789620170.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/172547792562487.jpg</url>
-    </image>
-    <dealer_name>WS Motors Oy</dealer_name>
-    <dealer_phone>+358447005911</dealer_phone>
-    <address format="simple">
-      <component name="addr1">Varikkotie 1</component>
-      <component name="city">Aura</component>
-      <component name="region">Varsinais-Suomi</component>
-      <component name="postal_code">21380</component>
-      <component name="country">FI</component>
-    </address>
-  </listing>
-  <listing>
-    <vehicle_id>OTL-134</vehicle_id>
-    <title>BMW 530 TwinPower Turbo A xDrive F11 Touring
-/ Penkinlämmittimet / Bluetooth / Vakkari /</title>
-    <url>https://www.wsmotors.fi/auto/otl-134/</url>
-    <availability>AVAILABLE</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <make>BMW</make>
-    <model>530</model>
-    <trim>TwinPower Turbo A xDrive F11 Touring</trim>
-    <year>2012</year>
-    <mileage>
-      <value>332000</value>
-      <unit>KM</unit>
-    </mileage>
-    <price>8770 EUR</price>
-    <body_style>WAGON</body_style>
-    <fuel_type>DIESEL</fuel_type>
     <transmission>AUTOMATIC</transmission>
     <drivetrain>AWD</drivetrain>
-    <exterior_color>Harmaa</exterior_color>
-    <vin>WBAMW91000DV07151</vin>
-    <description>Tyylikäs BMW 530d xDrive voimaa, mukavuutta ja nelivedon varmuutta samassa paketissa!
+    <exterior_color>Musta</exterior_color>
+    <vin>1GKS2KKL2PR322574</vin>
+    <description>GMC Yukon XL Denali Ultimate 2023 on täysikokoinen luksus-SUV, jossa yhdistyvät amerikkalainen voimantuotto, ensiluokkaiset mukavuudet sekä huipputeknologia samassa paketissa.
 
-Toimitettuna kaikkialle Suomeen.
+6.2-litrainen V8 tarjoaa vahvan suorituskyvyn, ilmajousitus sekä Magnetic Ride Control tekevät ajosta poikkeuksellisen pehmeää niin maantiellä kuin kuorman kanssa. Active Response 4WD tuo varmuuden kaikkiin olosuhteisiin.
 
-Varusteita mm.
-Sähköinen takaluukku
-Penkinlämmittimet
-Sähkösäätöiset penkit
-Lohkolämmitin
-Sisätilapistoke
-Pysäköintitutkat
-Vaalea nahkaverhoilu
-Sähköiset ikkunat
-Sähköiset koriinpäin taittuvat peilit
-Vakionopeudensäädin
-Kuolleenkulman varoitin
-Kaistalta poistumis varoitin
-Kaistanvaihto varoitin
-Bluetooth
-Radio
-Keskinäyttö
-Monitoimiratti
-AutoHold
-Sähköinen käsijarru
-Sadetutka
-Xenon ajovalot
-Tummennetut takalasit
-2x Renkaat
-2x Avaimet
+Jos haluat tilavan 7-paikkaisen SUV:n, joka tarjoaa luksussedanin mukavuudet, pick-upin vetokyvyn ja uusimman teknologian samassa autossa, Denali Ultimate on Yukon-malliston ehdoton huippuvalinta.
 
-Kysy myyjiltä esittelyvideo!
+Varusteita mm. :
+Ylellinen Alpine Umber täysnahkasisustus käsin ommelluilla kontrastitikkauksilla
+Aito avo-huokoinen Paldao puukoristelu sisäpinnoissa
+Laserleikattu Mt. Denali topografiakuviointi sisäpinnoissa
+16-suuntaisesti säädettävät etuistuimet hierontaominaisuuksilla
+18-kaiuttiminen Bose Performance Series äänentoistojärjestelmä
+Integroidut Bose-kaiuttimet etuistuinten niskatuissa
+Vader Chrome -ulkovärikoristeet ja tummennetut yksityiskohdat
+22" seitsemänpuolaiset ultra-bright koneistetut vanteet
+LED - ajo-, sumu- sekä takavalot
+Sähkötoiminen panoraamakatto
+10,2" kosketusnäyttö (Premium GMC infotainment)
+Toisen penkkirivin näytöt etupenkkien niskatuissa, sekä GMC -Over Ear-kuulokkeet
+Google Built-In, Amazon Alexa-valmius
+Langaton Apple CarPlay ja Android Auto
+12" kuljettajan digitaalinen keskusnäyttö
+Säädettävä 15" Head-Up Display
+Super Cruise3 aktiivinen kaistavahti
+13 kamerainen Surround Vision
+Active Response 4WD nelivetojärjestelmä
+Air Ride Adaptive ilmajousitus
+Magnetic Ride Control mukautuva vaimennus
+10-vaihteinen automaattivaihteisto
+Dual-zone automaattinen 3-alueinen ilmastointi
+Lämmitettävä ratti
+Lämmitettävät ja ilmastoidut etupenkit
+Lämmitettävät takapenkit
+Takaruudun lämmitin
+Kaukosäätöinen takaluukun avaus
+Bluetooth äänentoisto ja hands-free puhelinvarustelu
+12 V pistorasiat ja useita USB-portteja
+Power-ikkunat ja etäavaus
+Hälytin ja keskuslukitusjärjestelmä
+Takapuskuriin integroitu peruutuskameran pesuri
+Takaluukun Hands-Free Power Open
+Kolmannen penkkirivin sähköinen taitto
+Adaptiivinen vakionopeudensäädin
+ABS-jarrut ja ajonvakautusjärjestelmä
+Forward Collision Alert törmäyksien varoitus
+Lane Departure Warning kaistanpoistovaroitus
+Rear Cross Traffic Alert taka-alueen liikenteen varoitus
+Safety Alert Seat turvahälytys
+Ja paljon muuta! Kysy lisää myyjiltä!
 
-Näytöt sopimuksesta.
-Vaihdot ja rahoitus.
+Sovi näytöstä myyjämme kanssa.
+Vaihdot sekä rahoitus.
 
 Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
 
@@ -206,64 +82,64 @@ www.wsmotors.fi
 
 Hintaan lisätään toimistokulu 349 €.</description>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179699486950918.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179700110490279.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215271511352.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265509659670.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215272136316.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265588910728.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215272649232.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265591190826.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215274222989.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265595451968.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215276754312.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265550569272.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215278813950.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265513728697.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215278218771.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265577828805.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215280962295.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265520786242.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215288583304.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265516633419.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215280347455.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265518280252.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215281574914.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265522913686.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215276141954.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265560625735.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215289314470.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265524870840.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215282560231.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265526877064.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215283957676.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265528731598.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215284829213.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265529936501.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215285557705.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265531541117.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215286999801.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265564362304.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178215286265351.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/177265533327681.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
@@ -569,128 +445,227 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </address>
   </listing>
   <listing>
-    <vehicle_id>ZMR-476</vehicle_id>
-    <title>Skoda Octavia Combi 2,0 TSI 190 4×4 Style BusinessLine DSG Autom. Digimittaristo/ Webasto / ACC / BLIS / Lämmitettävä tuulilasi /</title>
-    <url>https://www.wsmotors.fi/auto/zmr-476/</url>
+    <vehicle_id>P80506</vehicle_id>
+    <title>Sea-Doo RXP-X 300 RS *Edullinen rahoitus, Traileri*</title>
+    <url>https://www.wsmotors.fi/auto/p80506/</url>
     <availability>AVAILABLE</availability>
     <state_of_vehicle>USED</state_of_vehicle>
-    <make>Skoda</make>
-    <model>Octavia</model>
-    <trim>Combi 2,0 TSI 190 4×4 Style BusinessLine DSG Autom. Digimittaristo</trim>
-    <year>2019</year>
+    <make>Sea-Doo</make>
+    <model>RXP-X 300 RS</model>
+    <trim>*Edullinen rahoitus, Traileri*</trim>
+    <year>2020</year>
     <mileage>
-      <value>210000</value>
+      <value>45</value>
       <unit>KM</unit>
     </mileage>
-    <price>18270 EUR</price>
-    <body_style>WAGON</body_style>
+    <price>15780 EUR</price>
+    <body_style>OTHER</body_style>
     <fuel_type>GASOLINE</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <drivetrain>AWD</drivetrain>
-    <exterior_color>Sininen</exterior_color>
-    <vin>TMBLS7NE4K0157697</vin>
-    <description>Tyylikäs ja luotettava Skoda Octavia, Erittäin poikkeuksellisen kattavilla varusteilla. Tilaa, mukavuutta ja taloudellisuutta samassa paketissa!
+    <exterior_color>Punainen</exterior_color>
+    <description>Tästä siisti ja vähän ajettu Jetti kesän rientoihin. Traileri sisältyy kauppaan! Valmis paketti! Pohja siistissä kunnossa, ei ajettu rannalle milloinkaan parkkiin.
 
-Toimitettuna kaikkialle Suomeen.
+Sea-Doo RXP-X 300 vie suorituskykyiset vesijetit uusiin sfääreihin henkeäsalpaavalla kiihtyvyydellä ja tinkimättömällä käsiteltävyydellä. Se yksinkertaisesti erottuu kaikista muista vesillä.
 
-Varusteita mm.
-Adaptiivinen vakionopeudensäädin
-Koukku
-Webasto kauko ohjattava
-Tuulilasin lämmitys
-Peruutuskamera
-Sähköinen takaluukku
-Tutkat edessä ja takana
-Sähköiset kääntyvät lämpeävät peilit
-Blis kuolleenkulman varoitin
-Penkinlämmittimet edessä ja takana
-USB
-Bluetooth
-Apple Carplay &amp; Android Auto
-Sadetunnistin
-LED-Ajovalot
-Digimittaristo
-Keskinäyttö
-Monitoimiratti
-Lane assist kaistallapitoavustin
-Front assist
-Liikennemerkkien tunnistus
-Läppävaihteet
-Ambient valaistus
-Isofix myös edessä
-12v ulostulo takaluukussa
-Suksiluukku
-2x Renkaat
+Lyömätöntä hallittavuutta
+T3-R-rungon syvä V-muotoilu nerokkaine yksityiskohtineen ja ainutlaatuinen muotoilu mahdollistavat luokkansa parhaan kiihtyvyyden ja täsmällisen ajettavuuden suurissa nopeuksissa kaikissa olosuhteissa.
 
-Kysy myyjiltä esittelyvideo!
+Rotax 1630 ACE -moottori
+Välijäähdyttimellä varustettu turboahdin ja ACE-teknologia tarjoavat huipputehon ja tyrmäävän kiihtyvyyden. Tämä vesiohjus kiihtyy 80 km/h:iin alle kolmessa sekunnissa.
+
+Ahdettu ulkoisella välijäähdyttimellä
+Jäähdytys
+Suljettu jäähdytysjärjestelmä (CLCS)
+Peruutusjärjestelmä
+Sähköinen iBR®*
+Pakokaasujärjestelmä
+D-Sea-BeI™ -järjestelmä
 
 Näytöt sopimuksesta.
 Vaihdot ja rahoitus.
 
-Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
+Toimitus kaikkialle Suomeen!
+
+Palvelua johon voit luottaa.
 
 www.wsmotors.fi
 
 Hintaan lisätään toimistokulu 349 €.</description>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179700007793819.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/174367089223076.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514117477737.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/174367049783406.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514120171448.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/174367054037770.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514121348096.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/174367057568555.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514118617282.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/174367097174770.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514130946057.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/174367072994026.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514129356268.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/174367074111171.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514128782001.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/174367106778139.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514124965038.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/174367100717848.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514125652983.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/174367109677400.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514126799583.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/174367112522233.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514127339500.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/174367120226796.jpg</url>
+    </image>
+    <dealer_name>WS Motors Oy</dealer_name>
+    <dealer_phone>+358447005911</dealer_phone>
+    <address format="simple">
+      <component name="addr1">Varikkotie 1</component>
+      <component name="city">Aura</component>
+      <component name="region">Varsinais-Suomi</component>
+      <component name="postal_code">21380</component>
+      <component name="country">FI</component>
+    </address>
+  </listing>
+  <listing>
+    <vehicle_id>JNJ-8</vehicle_id>
+    <title>Toyota Supra LHD TARGA 1JZ-GTE single turbo Garret GT35R ++/APEXI/TIAL/ARP/K-Sport**</title>
+    <url>https://www.wsmotors.fi/auto/jnj-8/</url>
+    <availability>AVAILABLE</availability>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <make>Toyota</make>
+    <model>Supra</model>
+    <trim>LHD TARGA 1JZ-GTE single turbo Garret GT35R ++</trim>
+    <year>1988</year>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <price>34990 EUR</price>
+    <body_style>CONVERTIBLE</body_style>
+    <fuel_type>GASOLINE</fuel_type>
+    <transmission>MANUAL</transmission>
+    <drivetrain>RWD</drivetrain>
+    <exterior_color>Musta</exterior_color>
+    <vin>JT1LBMA7000109551</vin>
+    <description>NYT olisi poikkeuksellista herkkua tarjolla! jo harvinaiseksi käynyt MK3 SUPRA Sinkku turbo tekniikalla, LHD Targa versio ja vieläpä hitsaamattomalla korilla!
+
+Jotta homma ei ihan menisi museoautoiluksi, on autoon tehty kattava määrä parannuksia. Tämän auton kohdalla ei voida puhua mistään räpellyksistä muutosten osalta! Kaikki auton muutokset on tehty tarkkaan harkiten laatuosilla ja mikä parasta, ammattilaisen toimesta itse itselleen rakentaen.
+
+Tarvittaessa tämä raketti jättää suorituskyvyssä taakseen monet Ferrarit ja muut hevosmerkein varustetut luksusautot. Kolmosvaihde riittää 230km/h lukemiin ja jos se ei vielä saa hymyä korviin, niin autossa riittää vetoa yli 300km/h asti. Mistään pilatusta kiihdytys autosta ei kuitenkaan ole kyse vaan kokonaisuutta ajatellen kaikki on tehty toimimaan niin että autolla voi tarvittaessa ajaa maltillisesti muun liikenteen mukana tai kruisailla sivuteitä, katto auki maisemista nauttien.
+
+Autossa mm.
+Facelift nahkasisusta
+1JZ-GTE single turbo
+Apex power fc moottorin ohjaus + säätökapula
+Acl Race laakerit
+Uusi oem öljypumppu
+Uusi oem vesipumppu
+Uusi kevlar vahvistettu jakohihna + laakerit + kiristimet
+Arp pultit alakerrassa + kannessa
+Uudet männänrenkaat
+Tial hukkaportti 48mm
+Tial blow-off 52mm
+Garrett gt35R ahdin
+3.5" koko putkisto
+850cc suuttimet
+Aeromotive bensanpaineensäädin
+Tuplapumput
+Alu syyläri
+Iso välijäähdytin
+034 Motorsport suorasytytyspuolat
+Accel 8.8 johdot + uudet tulpat
+*
+Carbonetic 3 levy hiilikuitukytkin, on muuten aivan poikkeuksellisen hyvä (hinta sen mukainen). Autolla erittäin helppoa lähteä liikkeelle, kuin mummon corollalla ajaisi.
+*
+R154 vaihteisto
+Etujarrut K-Sport 356mm + race palat + 8 mäntä satulat
+Takajarrut eurospec 330mm
+Teräspunosletkut joka nurkassa
+Bc-racing alusta , säädettävä korkeus,paluu/puristus , vaimennus.
+Vanteet Tsw truxton 19" , 8.5" edessä ja 9.5" takana.
+2-way perä
+
+Automanian kuvaama esittelyvideo autosta: https://youtu.be/SDX9ed-K2jk?feature=shared
+
+Tälle kesää kattavasti huollettu mm.valvoline vr-1 + x1r moottoriin , redline mt-90 + x1r vaihteistoon , castrol LS + x1r perään
+
+Myydään asiakkaan lukuun, välitysmyyntikohde.
+
+Koeajot vain sopimuksesta!
+Vaihdot ja rahoitus.
+
+www.wsmotors.fi
+
+Hintaan lisätään toimistokulu 349 €.</description>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710707362285.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514135464599.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547798154316.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514131535628.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547793791704.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514132129782.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547789281164.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514132894844.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547788288602.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514133510434.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547790639881.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514134139148.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547792199209.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514134771074.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547795093028.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178514136158024.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547796397711.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547801973788.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547797314775.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547799792468.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547793244733.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547806536774.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547788768650.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547791875047.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547800268430.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547805380927.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547803138563.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/172547789620170.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
@@ -843,6 +818,272 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </address>
   </listing>
   <listing>
+    <vehicle_id>OTL-134</vehicle_id>
+    <title>BMW 530 TwinPower Turbo A xDrive F11 Touring
+/ Penkinlämmittimet / Bluetooth / Vakkari /</title>
+    <url>https://www.wsmotors.fi/auto/otl-134/</url>
+    <availability>AVAILABLE</availability>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <make>BMW</make>
+    <model>530</model>
+    <trim>TwinPower Turbo A xDrive F11 Touring</trim>
+    <year>2012</year>
+    <mileage>
+      <value>332000</value>
+      <unit>KM</unit>
+    </mileage>
+    <price>8770 EUR</price>
+    <body_style>WAGON</body_style>
+    <fuel_type>DIESEL</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <drivetrain>AWD</drivetrain>
+    <exterior_color>Harmaa</exterior_color>
+    <vin>WBAMW91000DV07151</vin>
+    <description>Tyylikäs BMW 530d xDrive voimaa, mukavuutta ja nelivedon varmuutta samassa paketissa!
+
+Toimitettuna kaikkialle Suomeen.
+
+Varusteita mm.
+Sähköinen takaluukku
+Penkinlämmittimet
+Sähkösäätöiset penkit
+Lohkolämmitin
+Sisätilapistoke
+Pysäköintitutkat
+Vaalea nahkaverhoilu
+Sähköiset ikkunat
+Sähköiset koriinpäin taittuvat peilit
+Vakionopeudensäädin
+Kuolleenkulman varoitin
+Kaistalta poistumis varoitin
+Kaistanvaihto varoitin
+Bluetooth
+Radio
+Keskinäyttö
+Monitoimiratti
+AutoHold
+Sähköinen käsijarru
+Sadetutka
+Xenon ajovalot
+Tummennetut takalasit
+2x Renkaat
+2x Avaimet
+
+Kysy myyjiltä esittelyvideo!
+
+Näytöt sopimuksesta.
+Vaihdot ja rahoitus.
+
+Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
+
+www.wsmotors.fi
+
+Hintaan lisätään toimistokulu 349 €.</description>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179699486950918.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215271511352.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215272136316.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215272649232.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215274222989.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215276754312.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215278813950.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215278218771.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215280962295.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215288583304.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215280347455.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215281574914.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215276141954.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215289314470.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215282560231.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215283957676.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215284829213.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215285557705.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215286999801.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178215286265351.jpg</url>
+    </image>
+    <dealer_name>WS Motors Oy</dealer_name>
+    <dealer_phone>+358447005911</dealer_phone>
+    <address format="simple">
+      <component name="addr1">Varikkotie 1</component>
+      <component name="city">Aura</component>
+      <component name="region">Varsinais-Suomi</component>
+      <component name="postal_code">21380</component>
+      <component name="country">FI</component>
+    </address>
+  </listing>
+  <listing>
+    <vehicle_id>ZMR-476</vehicle_id>
+    <title>Skoda Octavia Combi 2,0 TSI 190 4×4 Style BusinessLine DSG Autom. Digimittaristo/ Webasto / ACC / BLIS / Lämmitettävä tuulilasi /</title>
+    <url>https://www.wsmotors.fi/auto/zmr-476/</url>
+    <availability>AVAILABLE</availability>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <make>Skoda</make>
+    <model>Octavia</model>
+    <trim>Combi 2,0 TSI 190 4×4 Style BusinessLine DSG Autom. Digimittaristo</trim>
+    <year>2019</year>
+    <mileage>
+      <value>210000</value>
+      <unit>KM</unit>
+    </mileage>
+    <price>18270 EUR</price>
+    <body_style>WAGON</body_style>
+    <fuel_type>GASOLINE</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <drivetrain>AWD</drivetrain>
+    <exterior_color>Sininen</exterior_color>
+    <vin>TMBLS7NE4K0157697</vin>
+    <description>Tyylikäs ja luotettava Skoda Octavia, Erittäin poikkeuksellisen kattavilla varusteilla. Tilaa, mukavuutta ja taloudellisuutta samassa paketissa!
+
+Toimitettuna kaikkialle Suomeen.
+
+Varusteita mm.
+Adaptiivinen vakionopeudensäädin
+Koukku
+Webasto kauko ohjattava
+Tuulilasin lämmitys
+Peruutuskamera
+Sähköinen takaluukku
+Tutkat edessä ja takana
+Sähköiset kääntyvät lämpeävät peilit
+Blis kuolleenkulman varoitin
+Penkinlämmittimet edessä ja takana
+USB
+Bluetooth
+Apple Carplay &amp; Android Auto
+Sadetunnistin
+LED-Ajovalot
+Digimittaristo
+Keskinäyttö
+Monitoimiratti
+Lane assist kaistallapitoavustin
+Front assist
+Liikennemerkkien tunnistus
+Läppävaihteet
+Ambient valaistus
+Isofix myös edessä
+12v ulostulo takaluukussa
+Suksiluukku
+2x Renkaat
+
+Kysy myyjiltä esittelyvideo!
+
+Näytöt sopimuksesta.
+Vaihdot ja rahoitus.
+
+Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
+
+www.wsmotors.fi
+
+Hintaan lisätään toimistokulu 349 €.</description>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179700007793819.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514117477737.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514120171448.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514121348096.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514118617282.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514130946057.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514129356268.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514128782001.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514124965038.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514125652983.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514126799583.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514127339500.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514135464599.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514131535628.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514132129782.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514132894844.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514133510434.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514134139148.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514134771074.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178514136158024.jpg</url>
+    </image>
+    <dealer_name>WS Motors Oy</dealer_name>
+    <dealer_phone>+358447005911</dealer_phone>
+    <address format="simple">
+      <component name="addr1">Varikkotie 1</component>
+      <component name="city">Aura</component>
+      <component name="region">Varsinais-Suomi</component>
+      <component name="postal_code">21380</component>
+      <component name="country">FI</component>
+    </address>
+  </listing>
+  <listing>
     <vehicle_id>NOO-275</vehicle_id>
     <title>Volvo V70 D2 R-Design / Webasto / Koukku / Lämmitetyt nahat / Bluetooth /</title>
     <url>https://www.wsmotors.fi/auto/noo-275/</url>
@@ -962,6 +1203,140 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </image>
     <image>
       <url>https://images.autosolution.fi/vehicle_images/491/178859770438041.jpg</url>
+    </image>
+    <dealer_name>WS Motors Oy</dealer_name>
+    <dealer_phone>+358447005911</dealer_phone>
+    <address format="simple">
+      <component name="addr1">Varikkotie 1</component>
+      <component name="city">Aura</component>
+      <component name="region">Varsinais-Suomi</component>
+      <component name="postal_code">21380</component>
+      <component name="country">FI</component>
+    </address>
+  </listing>
+  <listing>
+    <vehicle_id>NNT-683</vehicle_id>
+    <title>Ford Transit CarSport GLE V.I.P * 1+8 penkit / Webasto-ilp / ACC / Invahissi / Sisä&amp;Liikennekamera /</title>
+    <url>https://www.wsmotors.fi/auto/nnt-683/</url>
+    <availability>AVAILABLE</availability>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <make>Ford</make>
+    <model>Transit</model>
+    <trim>CarSport GLE V.I.P * 1+8 penkit</trim>
+    <year>2024</year>
+    <mileage>
+      <value>200000</value>
+      <unit>KM</unit>
+    </mileage>
+    <price>51900 EUR</price>
+    <body_style>MINIVAN</body_style>
+    <fuel_type>DIESEL</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <drivetrain>FWD</drivetrain>
+    <exterior_color>Beige</exterior_color>
+    <vin>WF0EXXTTRERB61199</vin>
+    <description>Todella huolellisesti rakennettu ja varusteltu Transit 1+8 penkeillä, sekä sähköisellä invahissillä! Carsportin GLE V.I.P varustelu. Laadukkaat materiaalit, laadukkaat valinnat, tämän parempaa laitetta on vaikea enää löytää.
+
+Varusteita mm.
+CarSportin 1+8 sisustus, GLE V.I.P
+Ylläpitolaturi
+Tuplakalvot takalaseissa
+LED-lisävalot (Purelux Panther)
+Webasto kauko-ohjattava ilmalämpöpumppu, jolla koko auton voi lämmittää tai jäähdyttää juuri siten kuin haluaa. Ulkoyksikkö maalattu korinväriseksi
+Korin väriset puskurit
+Adapt. vakkari
+Peruutuskamera
+Taustapeilikamera
+Kaistavahti
+Säädettävät tunnelmavalot koko autossa
+Sähköinen sivuovi
+Sähköinen invahissi
+Invertteri
+TravelCold kylmälaatikko
+Puhelin-integraatio
+Navigointi
+Bluetooth puhelintoiminnoilla
+Lämmitettävä tuulilasi
+Sähköpeilit, myös sähköisesti taittuvat
+Autom. päiväajovalot
+Peruutustutkat
+Tallentava sisäkamera + liikennekamera
+2x renkaat ja vanteet
+Talvirenkaat lähes uudet!
+Ja paljon lisää! Kysy lisää myyjiltä!
+
+Jakopää tehty 2kk sitten.
+112 000km kohdalla takuuna uusittu laatikko.
+
+Myyntitilikohde.
+
+Näytöt sopimuksesta.
+Vaihdot ja rahoitus.
+
+Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
+
+www.wsmotors.fi
+
+Hintaan lisätään toimistokulu 349 €.</description>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179700104963551.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178833781674794.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178833754798543.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178833755522743.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178833758030553.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/173874637844644.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/173874718966599.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/173874680478339.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178833754252645.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/173874684025013.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/173874687297579.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/173874653356202.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/173874665811071.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/173874693043561.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/173874690360471.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/173874695155773.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178833762010850.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178833760012877.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178833761054068.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/178833758798981.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
@@ -1226,86 +1601,134 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </address>
   </listing>
   <listing>
-    <vehicle_id>P80506</vehicle_id>
-    <title>Sea-Doo RXP-X 300 RS *Edullinen rahoitus, Traileri*</title>
-    <url>https://www.wsmotors.fi/auto/p80506/</url>
+    <vehicle_id>CNY-637</vehicle_id>
+    <title>Volvo XC40 T3 Momentum aut / Koukku / Ratinlämmitin / Sähköinen luukku /</title>
+    <url>https://www.wsmotors.fi/auto/cny-637/</url>
     <availability>AVAILABLE</availability>
     <state_of_vehicle>USED</state_of_vehicle>
-    <make>Sea-Doo</make>
-    <model>RXP-X 300 RS</model>
-    <trim>*Edullinen rahoitus, Traileri*</trim>
-    <year>2020</year>
+    <make>Volvo</make>
+    <model>XC40</model>
+    <trim>T3 Momentum aut</trim>
+    <year>2019</year>
     <mileage>
-      <value>45</value>
+      <value>119000</value>
       <unit>KM</unit>
     </mileage>
-    <price>15780 EUR</price>
-    <body_style>OTHER</body_style>
+    <price>25990 EUR</price>
+    <body_style>SUV</body_style>
     <fuel_type>GASOLINE</fuel_type>
-    <exterior_color>Punainen</exterior_color>
-    <description>Tästä siisti ja vähän ajettu Jetti kesän rientoihin. Traileri sisältyy kauppaan! Valmis paketti! Pohja siistissä kunnossa, ei ajettu rannalle milloinkaan parkkiin.
+    <transmission>AUTOMATIC</transmission>
+    <drivetrain>FWD</drivetrain>
+    <exterior_color>Musta</exterior_color>
+    <vin>YV1XZ15VDL2244268</vin>
+    <description>Näyttävä kaksivärinen Volvo XC40, jossa yhdistyvät moderni tyyli, erinomainen ajomukavuus ja käytännölliset tilat. Kompakti SUV, joka tarjoaa varmuutta jokaiseen ajoon!
 
-Sea-Doo RXP-X 300 vie suorituskykyiset vesijetit uusiin sfääreihin henkeäsalpaavalla kiihtyvyydellä ja tinkimättömällä käsiteltävyydellä. Se yksinkertaisesti erottuu kaikista muista vesillä.
+Toimitettuna kaikkialle Suomeen.
 
-Lyömätöntä hallittavuutta
-T3-R-rungon syvä V-muotoilu nerokkaine yksityiskohtineen ja ainutlaatuinen muotoilu mahdollistavat luokkansa parhaan kiihtyvyyden ja täsmällisen ajettavuuden suurissa nopeuksissa kaikissa olosuhteissa.
+Varusteita mm.
+Koukku
+Vakionopeudensäädin
+Puoli nahkaverhoilu
+Penkinlämmittimet edessä ja takana
+Ratinlämmitin
+Ristiselän säätö
+Sähköinen takaluukku hands free toiminnolla
+Ohjausvoiman säätö
+Kiihtyvyyden säätö
+Kaistallapitoavustin
+Pysäköintitutkat
+Liikennemerkkien tunnistus
+Törmäyksen esto
+AutoHold
+Ajoprofiilit Comfort, Individual, Dynamic, Eco, Off road
+Ajastettava pysäköinti ilmastointi
+Avaimeton käyttö
+Bluetooth
+Radio
+USB
+12v ulostulo edessä ja kontissa
+USB-C keskipenkeillä
+Spotify
+Digitaalinen mittaristo
+Keskinäyttö
+Sadetunnistin
+Sähköiset ikkunat
+Sähköiset peilit
+Autom tummeneva taustapeili
+LED-Ajovalot
+Isofix
+2x Renkaat vanteineen
+3x Avain
 
-Rotax 1630 ACE -moottori
-Välijäähdyttimellä varustettu turboahdin ja ACE-teknologia tarjoavat huipputehon ja tyrmäävän kiihtyvyyden. Tämä vesiohjus kiihtyy 80 km/h:iin alle kolmessa sekunnissa.
-
-Ahdettu ulkoisella välijäähdyttimellä
-Jäähdytys
-Suljettu jäähdytysjärjestelmä (CLCS)
-Peruutusjärjestelmä
-Sähköinen iBR®*
-Pakokaasujärjestelmä
-D-Sea-BeI™ -järjestelmä
+Kysy myyjiltä esittelyvideo!
 
 Näytöt sopimuksesta.
 Vaihdot ja rahoitus.
 
-Toimitus kaikkialle Suomeen!
-
-Palvelua johon voit luottaa.
+Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
 
 www.wsmotors.fi
 
 Hintaan lisätään toimistokulu 349 €.</description>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/174367089223076.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179700060043468.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/174367049783406.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034133711512.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/174367054037770.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034134257732.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/174367057568555.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034134826836.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/174367097174770.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034137797631.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/174367072994026.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034136727378.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/174367074111171.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034150665643.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/174367106778139.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034143054897.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/174367100717848.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034141683741.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/174367109677400.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034138457127.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/174367112522233.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034139299191.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/174367120226796.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034140012851.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034143816299.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034144461626.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034145127966.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034145978052.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034146545736.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034147267560.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034148623523.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179034149997578.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
@@ -1444,155 +1867,6 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </address>
   </listing>
   <listing>
-    <vehicle_id>LPH-627</vehicle_id>
-    <title>GMC Yukon XL *VARATTU* Denali Ultimate / 6,2L V8 / LED-valot / Nahkasisusta / Ilma-alusta / Sis ALV</title>
-    <url>https://www.wsmotors.fi/auto/lph-627/</url>
-    <availability>PENDING</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <make>GMC</make>
-    <model>Yukon XL</model>
-    <trim>*VARATTU* Denali Ultimate</trim>
-    <year>2023</year>
-    <mileage>
-      <value>51400</value>
-      <unit>KM</unit>
-    </mileage>
-    <price>114780 EUR</price>
-    <body_style>SUV</body_style>
-    <fuel_type>GASOLINE</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <drivetrain>AWD</drivetrain>
-    <exterior_color>Musta</exterior_color>
-    <vin>1GKS2KKL2PR322574</vin>
-    <description>GMC Yukon XL Denali Ultimate 2023 on täysikokoinen luksus-SUV, jossa yhdistyvät amerikkalainen voimantuotto, ensiluokkaiset mukavuudet sekä huipputeknologia samassa paketissa.
-
-6.2-litrainen V8 tarjoaa vahvan suorituskyvyn, ilmajousitus sekä Magnetic Ride Control tekevät ajosta poikkeuksellisen pehmeää niin maantiellä kuin kuorman kanssa. Active Response 4WD tuo varmuuden kaikkiin olosuhteisiin.
-
-Jos haluat tilavan 7-paikkaisen SUV:n, joka tarjoaa luksussedanin mukavuudet, pick-upin vetokyvyn ja uusimman teknologian samassa autossa, Denali Ultimate on Yukon-malliston ehdoton huippuvalinta.
-
-Varusteita mm. :
-Ylellinen Alpine Umber täysnahkasisustus käsin ommelluilla kontrastitikkauksilla
-Aito avo-huokoinen Paldao puukoristelu sisäpinnoissa
-Laserleikattu Mt. Denali topografiakuviointi sisäpinnoissa
-16-suuntaisesti säädettävät etuistuimet hierontaominaisuuksilla
-18-kaiuttiminen Bose Performance Series äänentoistojärjestelmä
-Integroidut Bose-kaiuttimet etuistuinten niskatuissa
-Vader Chrome -ulkovärikoristeet ja tummennetut yksityiskohdat
-22" seitsemänpuolaiset ultra-bright koneistetut vanteet
-LED - ajo-, sumu- sekä takavalot
-Sähkötoiminen panoraamakatto
-10,2" kosketusnäyttö (Premium GMC infotainment)
-Toisen penkkirivin näytöt etupenkkien niskatuissa, sekä GMC -Over Ear-kuulokkeet
-Google Built-In, Amazon Alexa-valmius
-Langaton Apple CarPlay ja Android Auto
-12" kuljettajan digitaalinen keskusnäyttö
-Säädettävä 15" Head-Up Display
-Super Cruise3 aktiivinen kaistavahti
-13 kamerainen Surround Vision
-Active Response 4WD nelivetojärjestelmä
-Air Ride Adaptive ilmajousitus
-Magnetic Ride Control mukautuva vaimennus
-10-vaihteinen automaattivaihteisto
-Dual-zone automaattinen 3-alueinen ilmastointi
-Lämmitettävä ratti
-Lämmitettävät ja ilmastoidut etupenkit
-Lämmitettävät takapenkit
-Takaruudun lämmitin
-Kaukosäätöinen takaluukun avaus
-Bluetooth äänentoisto ja hands-free puhelinvarustelu
-12 V pistorasiat ja useita USB-portteja
-Power-ikkunat ja etäavaus
-Hälytin ja keskuslukitusjärjestelmä
-Takapuskuriin integroitu peruutuskameran pesuri
-Takaluukun Hands-Free Power Open
-Kolmannen penkkirivin sähköinen taitto
-Adaptiivinen vakionopeudensäädin
-ABS-jarrut ja ajonvakautusjärjestelmä
-Forward Collision Alert törmäyksien varoitus
-Lane Departure Warning kaistanpoistovaroitus
-Rear Cross Traffic Alert taka-alueen liikenteen varoitus
-Safety Alert Seat turvahälytys
-Ja paljon muuta! Kysy lisää myyjiltä!
-
-Sovi näytöstä myyjämme kanssa.
-Vaihdot sekä rahoitus.
-
-Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
-
-www.wsmotors.fi
-
-Hintaan lisätään toimistokulu 349 €.</description>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179700110490279.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265509659670.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265588910728.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265591190826.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265595451968.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265550569272.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265513728697.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265577828805.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265520786242.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265516633419.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265518280252.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265522913686.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265560625735.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265524870840.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265526877064.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265528731598.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265529936501.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265531541117.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265564362304.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/177265533327681.jpg</url>
-    </image>
-    <dealer_name>WS Motors Oy</dealer_name>
-    <dealer_phone>+358447005911</dealer_phone>
-    <address format="simple">
-      <component name="addr1">Varikkotie 1</component>
-      <component name="city">Aura</component>
-      <component name="region">Varsinais-Suomi</component>
-      <component name="postal_code">21380</component>
-      <component name="country">FI</component>
-    </address>
-  </listing>
-  <listing>
     <vehicle_id>NOF-989</vehicle_id>
     <title>Audi S1 231hv Quattro 2,0 / Vakkari / Penkinlämmittimet / Loistava huoltohistoria! /</title>
     <url>https://www.wsmotors.fi/auto/nof-989/</url>
@@ -1710,157 +1984,6 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </image>
     <image>
       <url>https://images.autosolution.fi/vehicle_images/491/179232773636012.jpg</url>
-    </image>
-    <dealer_name>WS Motors Oy</dealer_name>
-    <dealer_phone>+358447005911</dealer_phone>
-    <address format="simple">
-      <component name="addr1">Varikkotie 1</component>
-      <component name="city">Aura</component>
-      <component name="region">Varsinais-Suomi</component>
-      <component name="postal_code">21380</component>
-      <component name="country">FI</component>
-    </address>
-  </listing>
-  <listing>
-    <vehicle_id>491114AF1</vehicle_id>
-    <title>Tesla Model Y *VARATTU* Long Range AWD / 2x Renkaat vanteineen / Koukku / Panorama / Autopilot / ILP /</title>
-    <url>https://www.wsmotors.fi/auto/491114af1/</url>
-    <availability>PENDING</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <make>Tesla</make>
-    <model>Model Y</model>
-    <trim>*VARATTU* Long Range AWD</trim>
-    <year>2023</year>
-    <mileage>
-      <value>42000</value>
-      <unit>KM</unit>
-    </mileage>
-    <price>39450 EUR</price>
-    <body_style>SUV</body_style>
-    <fuel_type>ELECTRIC</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <drivetrain>AWD</drivetrain>
-    <exterior_color>Valkoinen</exterior_color>
-    <vin>XP7YGCEK1PB055366</vin>
-    <description>Tesla Model Y Long Range, sähköauto täynnä asennetta! Ripeä suorituskyky, pitkä toimintamatka ja näyttävä kokonaisuus tässä on auto, joka tekee vaikutuksen heti ensimmäisestä kilometristä. Siisti peli suoraan ensimmäiseltä omistajalta!
-
-Toimitettuna kaikkialle Suomeen.
-
-Varusteita mm.
-Irroitettava koukku
-Autopilot
-Adaptiivinen vakionopeudensäädin (ACC)
-Kaistavahti
-Kuolleenkulman vahti
-Lämpöpumppu
-Panoraamalasikatto
-HD-peruutuskamera ja sivukamerat
-Kojelautakamera
-Sähkösäätöiset etuistuimet
-Kuskin penkki mustilla
-Lämmitettävä monitoimiohjauspyörä
-Lämmitettävät etu ja takaistuimet
-Sähköisesti lämmitettävät ja taittuvat sivupeilit
-Sähköinen takaluukku
-LED-ajovalot
-LED-päiväajovalot
-LED-sumuvalot
-Sadetunnistin
-Rengaspainevalvonta
-Liikennemerkkien tunnistus
-Kiihdytystilan säätö
-Ohjauksen painon säätö
-Etutörmäysvaroitin
-Esteen huomioiva kiihdytys
-Automaattinen hätäjarrutus
-Keyless Entry &amp; Start
-Premium Sound -äänentoisto
-14 kaiutinta + subwoofer
-15 kosketusnäyttö
-Navigointi
-Bluetooth
-USB-C latauspiuhapaikat
-Langaton latausalusta
-DAB+ digitaaliradio
-Wi-Fi
-Pelitoiminnot
-Dog ja Camp mode
-Ääniohjaus
-Lämmitettävät tuulilasinpesusuuttimet
-Type 2 + Schuko latauskaapelit
-1-omistaja
-2x Renkaat vanteineen
-2x Avain
-
-Kysy myyjiltämme esittelyvideo!
-
-Näytöt sopimuksesta.
-Vaihdot ja rahoitus.
-
-Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
-
-www.wsmotors.fi
-
-Hintaan lisätään toimistokulu 349 €.</description>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179700027456964.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269779087442.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269799569528.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269799043261.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269798168567.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269781562560.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269779861851.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269782316262.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269780739543.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269795755774.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269793827174.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269783087520.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269784824739.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269784087856.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269785362153.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269793382335.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269790446008.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269785950730.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269786577230.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179269787483476.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
@@ -2128,198 +2251,73 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </address>
   </listing>
   <listing>
-    <vehicle_id>NNT-683</vehicle_id>
-    <title>Ford Transit CarSport GLE V.I.P * 1+8 penkit / Webasto-ilp / ACC / Invahissi / Sisä&amp;Liikennekamera /</title>
-    <url>https://www.wsmotors.fi/auto/nnt-683/</url>
+    <vehicle_id>GEN-6</vehicle_id>
+    <title>BMW X5 F15 M50d
+ACC / Panorama / Koukku / Webasto / B&amp;O äänentoisto  / Näytöt takapenkeille</title>
+    <url>https://www.wsmotors.fi/auto/gen-6/</url>
     <availability>AVAILABLE</availability>
     <state_of_vehicle>USED</state_of_vehicle>
-    <make>Ford</make>
-    <model>Transit</model>
-    <trim>CarSport GLE V.I.P * 1+8 penkit</trim>
-    <year>2024</year>
+    <make>BMW</make>
+    <model>X5</model>
+    <trim>F15 M50d
+ACC</trim>
+    <year>2014</year>
     <mileage>
-      <value>200000</value>
+      <value>266000</value>
       <unit>KM</unit>
     </mileage>
-    <price>51900 EUR</price>
-    <body_style>MINIVAN</body_style>
+    <price>26890 EUR</price>
+    <body_style>SUV</body_style>
     <fuel_type>DIESEL</fuel_type>
     <transmission>AUTOMATIC</transmission>
-    <drivetrain>FWD</drivetrain>
-    <exterior_color>Beige</exterior_color>
-    <vin>WF0EXXTTRERB61199</vin>
-    <description>Todella huolellisesti rakennettu ja varusteltu Transit 1+8 penkeillä, sekä sähköisellä invahissillä! Carsportin GLE V.I.P varustelu. Laadukkaat materiaalit, laadukkaat valinnat, tämän parempaa laitetta on vaikea enää löytää.
-
-Varusteita mm.
-CarSportin 1+8 sisustus, GLE V.I.P
-Ylläpitolaturi
-Tuplakalvot takalaseissa
-LED-lisävalot (Purelux Panther)
-Webasto kauko-ohjattava ilmalämpöpumppu, jolla koko auton voi lämmittää tai jäähdyttää juuri siten kuin haluaa. Ulkoyksikkö maalattu korinväriseksi
-Korin väriset puskurit
-Adapt. vakkari
-Peruutuskamera
-Taustapeilikamera
-Kaistavahti
-Säädettävät tunnelmavalot koko autossa
-Sähköinen sivuovi
-Sähköinen invahissi
-Invertteri
-TravelCold kylmälaatikko
-Puhelin-integraatio
-Navigointi
-Bluetooth puhelintoiminnoilla
-Lämmitettävä tuulilasi
-Sähköpeilit, myös sähköisesti taittuvat
-Autom. päiväajovalot
-Peruutustutkat
-Tallentava sisäkamera + liikennekamera
-2x renkaat ja vanteet
-Talvirenkaat lähes uudet!
-Ja paljon lisää! Kysy lisää myyjiltä!
-
-Jakopää tehty 2kk sitten.
-112 000km kohdalla takuuna uusittu laatikko.
-
-Myyntitilikohde.
-
-Näytöt sopimuksesta.
-Vaihdot ja rahoitus.
-
-Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
-
-www.wsmotors.fi
-
-Hintaan lisätään toimistokulu 349 €.</description>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179700104963551.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178833781674794.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178833754798543.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178833755522743.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178833758030553.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/173874637844644.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/173874718966599.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/173874680478339.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178833754252645.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/173874684025013.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/173874687297579.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/173874653356202.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/173874665811071.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/173874693043561.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/173874690360471.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/173874695155773.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178833762010850.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178833760012877.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178833761054068.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178833758798981.jpg</url>
-    </image>
-    <dealer_name>WS Motors Oy</dealer_name>
-    <dealer_phone>+358447005911</dealer_phone>
-    <address format="simple">
-      <component name="addr1">Varikkotie 1</component>
-      <component name="city">Aura</component>
-      <component name="region">Varsinais-Suomi</component>
-      <component name="postal_code">21380</component>
-      <component name="country">FI</component>
-    </address>
-  </listing>
-  <listing>
-    <vehicle_id>CNY-637</vehicle_id>
-    <title>Volvo XC40 T3 Momentum aut / Koukku / Ratinlämmitin / Sähköinen luukku /</title>
-    <url>https://www.wsmotors.fi/auto/cny-637/</url>
-    <availability>AVAILABLE</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <make>Volvo</make>
-    <model>XC40</model>
-    <trim>T3 Momentum aut</trim>
-    <year>2019</year>
-    <mileage>
-      <value>119000</value>
-      <unit>KM</unit>
-    </mileage>
-    <price>25990 EUR</price>
-    <body_style>SUV</body_style>
-    <fuel_type>GASOLINE</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <drivetrain>FWD</drivetrain>
+    <drivetrain>AWD</drivetrain>
     <exterior_color>Musta</exterior_color>
-    <vin>YV1XZ15VDL2244268</vin>
-    <description>Näyttävä kaksivärinen Volvo XC40, jossa yhdistyvät moderni tyyli, erinomainen ajomukavuus ja käytännölliset tilat. Kompakti SUV, joka tarjoaa varmuutta jokaiseen ajoon!
+    <vin>WBAKS810500H89469</vin>
+    <description>Tyylikäs BMW X5 M50d aivan poikkeuksellisella varustuksella! Nelivedon vääntöä, BMW laatua ja mukavuutta, matkat sujuu tällä pelillä rattoisasti!
+
+Mallisarjan Diesel moottorinen lippulaiva sinulle joka haluat vain parasta!
 
 Toimitettuna kaikkialle Suomeen.
 
+Tästä yksilöstä Turbot huollettu edellisen omistajan toimesta ennakoivasti!
+
 Varusteita mm.
 Koukku
-Vakionopeudensäädin
-Puoli nahkaverhoilu
-Penkinlämmittimet edessä ja takana
-Ratinlämmitin
-Ristiselän säätö
-Sähköinen takaluukku hands free toiminnolla
-Ohjausvoiman säätö
-Kiihtyvyyden säätö
-Kaistallapitoavustin
-Pysäköintitutkat
-Liikennemerkkien tunnistus
-Törmäyksen esto
-AutoHold
-Ajoprofiilit Comfort, Individual, Dynamic, Eco, Off road
-Ajastettava pysäköinti ilmastointi
-Avaimeton käyttö
+Kattoikkuna panoraama
+HUD
+ACC Adaptiivinen vakionopeuden säädin
+Kaukosäädettävä seisontalämmitys
+Sähköinen takaluukku
+Adaptiiviset LED-ajovalot
+360 kamerat
+Night vision kamera
+Tutkat
+Bang &amp; Olufsen äänentoistojärjestelmä
 Bluetooth
-Radio
-USB
-12v ulostulo edessä ja kontissa
-USB-C keskipenkeillä
-Spotify
-Digitaalinen mittaristo
-Keskinäyttö
-Sadetunnistin
+Kuolleen kulman varoitin
+Kaistavahti
+Penkinlämmittimet edessä ja takana
+Ilmastoidut istuimet edessä
+Sähkösäätöiset muistipenkit edessä
+Vaalea nahkasisusta
+Ovet Soft Close toiminnolla
+Aurinkoverhot takana
+Takamatkustajien näytöt
 Sähköiset ikkunat
-Sähköiset peilit
+Keyless
+Monitoimiohjauspyörä
+Rattivaihteet
+Adaptiivinen alusta
+Navi
+Liikennemerkkien tunnistin
+Etu törmäys varoitin jarrutuksella
+Traffic jam assist
+Driving Assistant Plus
 Autom tummeneva taustapeili
-LED-Ajovalot
-Isofix
+USB
+Suksiluukku
+2x Avaimet
 2x Renkaat vanteineen
-3x Avain
 
 Kysy myyjiltä esittelyvideo!
 
@@ -2332,64 +2330,203 @@ www.wsmotors.fi
 
 Hintaan lisätään toimistokulu 349 €.</description>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179700060043468.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179699459180454.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034133711512.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178146543032509.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034134257732.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178146544341684.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034134826836.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178146543560372.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034137797631.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178146545498599.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034136727378.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178591014479176.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034150665643.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178298132994154.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034143054897.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178298140292882.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034141683741.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178298143031786.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034138457127.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178298132176540.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034139299191.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178298147748155.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034140012851.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178298144787864.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034143816299.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178298148847231.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034144461626.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178298145451823.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034145127966.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178298146056038.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034145978052.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178591013963097.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034146545736.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178298139750215.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034147267560.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178298137031501.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034148623523.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178298137737786.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179034149997578.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/178298138428849.jpg</url>
+    </image>
+    <dealer_name>WS Motors Oy</dealer_name>
+    <dealer_phone>+358447005911</dealer_phone>
+    <address format="simple">
+      <component name="addr1">Varikkotie 1</component>
+      <component name="city">Aura</component>
+      <component name="region">Varsinais-Suomi</component>
+      <component name="postal_code">21380</component>
+      <component name="country">FI</component>
+    </address>
+  </listing>
+  <listing>
+    <vehicle_id>FOA-400</vehicle_id>
+    <title>Volvo V60 D4 AWD Momentum aut. / Koukku / ACC / Ratinlämmitys /</title>
+    <url>https://www.wsmotors.fi/auto/foa-400/</url>
+    <availability>AVAILABLE</availability>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <make>Volvo</make>
+    <model>V60</model>
+    <trim>D4 AWD Momentum aut.</trim>
+    <year>2019</year>
+    <mileage>
+      <value>131000</value>
+      <unit>KM</unit>
+    </mileage>
+    <price>25430 EUR</price>
+    <body_style>WAGON</body_style>
+    <fuel_type>DIESEL</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <drivetrain>AWD</drivetrain>
+    <exterior_color>Musta</exterior_color>
+    <vin>YV1ZWA8VCL2368686</vin>
+    <description>Nelivetoinen tilava Volvo V60 kuljettaa tyylikkäästi, turvallisesti ja varmasti perille ympäri vuoden!
+
+Toimitettuna kaikkialle Suomeen.
+
+Varusteita mm.
+Sähköisesti vapautuva koukku
+Pilot assist
+ACC Adaptiivinen vakionopeudensäädin
+Kaistavahti
+Liikennemerkkien tunnistus
+Törmäyksenesto
+Pysäköintitutkat
+AutoHold
+Sadetunnistin
+Aktiiviset kaukovalot
+LED-Ajovalot
+Ambient valaistus
+Avaimeton käyttö
+Radio
+Bluetooth
+Apple Carplay &amp; Android Auto
+Spotify
+USB
+Sensus audio High Performance
+12v ulostulot
+Puolinahkaverhoilu
+Puolisähkösäätöiset penkit
+Penkinlämmittimet edessä ja takana
+Ratinlämmitys
+Pysäköinti-ilmastointi
+Volvo On Call
+Sähköinen takaluukku hands free toiminnolla
+Digitaalinen mittaristo
+Sähköiset ikkunat
+Sähköiset peilit
+2x Renkaat
+2x Avaimet
+
+Kysy myyjiltä esittelyvideo!
+
+Näytöt sopimuksesta.
+Vaihdot ja rahoitus.
+
+Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
+
+www.wsmotors.fi
+
+Hintaan lisätään toimistokulu 349 €.</description>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179700066829301.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223364193355.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223364778710.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223365253666.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223366770648.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223373588487.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223372736997.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223375198486.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223387472583.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223383381652.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223385978279.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223377160600.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223389554371.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223404428336.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223391693584.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223393746884.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223395744441.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223397784146.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223402139606.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179223399971476.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
@@ -3574,6 +3711,166 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </address>
   </listing>
   <listing>
+    <vehicle_id>491807195</vehicle_id>
+    <title>Polestar 2 Long Range Dual Motor 300kW 78kWh **Plus- ja Pilot-pkt. / 360° / Ilmalämpöpumppu / H&amp;K / Lasikatto / Pixel LED**</title>
+    <url>https://www.wsmotors.fi/auto/491807195/</url>
+    <availability>AVAILABLE</availability>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <make>Polestar</make>
+    <model>2</model>
+    <trim>Long Range Dual Motor 300kW 78kWh **Plus- ja Pilot-pkt.</trim>
+    <year>2022</year>
+    <mileage>
+      <value>96000</value>
+      <unit>KM</unit>
+    </mileage>
+    <price>32280 EUR</price>
+    <body_style>SEDAN</body_style>
+    <fuel_type>ELECTRIC</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <drivetrain>AWD</drivetrain>
+    <exterior_color>Valkoinen</exterior_color>
+    <vin>LPSVSEDEENL061145</vin>
+    <description>Todella kattavasti varusteltu nelivetoinen Polestar 2 halutuilla Plus- ja Pilot-paketeilla! Tehokas 408 hv voimalinja, lämpöpumppu, panoraamakatto, Harman Kardon -äänentoisto ja kahdet renkaat alumiinivanteilla tekevät tästä erinomaisen kokonaisuuden.
+
+Varusteita mm.
+Plus-paketti
+Pilot-paketti
+Lämpöpumppu
+Mukautuva vakionopeudensäädin ACC
+Pixel LED -ajovalot
+360° kamerajärjestelmä
+Peruutuskamera
+Pysäköintitutkat edessä ja takana
+Katveavustin BLIS
+Aktiivinen kaistanpitoavustin
+Yhden polkimen ajo
+Ohjaustuntuman säätö
+Risteävän liikenteen varoitusjärjestelmä
+Törmäysvaroitin ja automaattinen hätäjarrutus
+Liikennemerkkien tunnistus
+Panoraamalasikatto
+Harman Kardon -premiumäänentoisto
+Subwoofer
+Sähkösäätöiset etuistuimet
+Etuistuinten muistitoiminnot
+Säädettävät reisituet edessä
+Sähkösäätöinen ristiseläntuki
+Lämmitettävät etuistuimet
+Lämmitettävät takaistuimet
+Lämmitettävä ohjauspyörä
+2-alueinen automaatti-ilmastointi
+Clean Zone -ilmanlaatujärjestelmä
+Tummennetut takalasit
+Sähkötoiminen takaluukku
+Avaimeton kulku ja käynnistys
+Digital Key -digitaalinen avain
+Langaton puhelimen lataus
+Apple CarPlay ja Android Auto
+Bluetooth
+Radio
+Navi
+Langaton latausalusta
+Usb-c liitännät
+Google-infotainmentjärjestelmä
+11,15 kosketusnäyttö
+12,3 digitaalinen mittaristo
+Automaattisesti himmentyvät peilit
+Sähköisesti taittuvat sivupeilit
+Sadetunnistin
+LED-sumuvalot kulmavalotoiminnolla
+Sisätilan tunnelmavalaistus
+Black Ash -puusisälistat
+Musta sisäkatto
+ISOFIX-kiinnikkeet
+11 kW kolmivaiheinen AC-lataus
+Type 2 -latauskaapeli
+Schuko-latauskaapeli
+2x renkaat ja vanteet, molemmat vanteet alkuperäiset Polestar
+2x avaimet
+1-omistaja
+
+Kysy myyjiltämme esittelyvideo!
+
+Näytöt sopimuksesta.
+Vaihdot ja rahoitus.
+
+Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
+
+www.wsmotors.fi
+
+Hintaan lisätään toimistokulu 349 €.</description>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179699981845211.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632836322747.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632841285236.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632840512579.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632835692190.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632839762630.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632843097129.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632847257665.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632868420403.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632846317459.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632845453110.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632844218911.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632835061050.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632890157210.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632849751844.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632849162891.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632851131199.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632872590132.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632852056963.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179632852871079.jpg</url>
+    </image>
+    <dealer_name>WS Motors Oy</dealer_name>
+    <dealer_phone>+358447005911</dealer_phone>
+    <address format="simple">
+      <component name="addr1">Varikkotie 1</component>
+      <component name="city">Aura</component>
+      <component name="region">Varsinais-Suomi</component>
+      <component name="postal_code">21380</component>
+      <component name="country">FI</component>
+    </address>
+  </listing>
+  <listing>
     <vehicle_id>CIP-487</vehicle_id>
     <title>Toyota Avensis 1,8 Valvematic Linea Sol Wagon / P-Kamera / Lohko&amp;Pistoke / Vakkari /</title>
     <url>https://www.wsmotors.fi/auto/cip-487/</url>
@@ -3994,315 +4291,6 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </address>
   </listing>
   <listing>
-    <vehicle_id>491807195</vehicle_id>
-    <title>Polestar 2 Long Range Dual Motor 300kW 78kWh **Plus- ja Pilot-pkt. / 360° / Ilmalämpöpumppu / H&amp;K / Lasikatto / Pixel LED**</title>
-    <url>https://www.wsmotors.fi/auto/491807195/</url>
-    <availability>AVAILABLE</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <make>Polestar</make>
-    <model>2</model>
-    <trim>Long Range Dual Motor 300kW 78kWh **Plus- ja Pilot-pkt.</trim>
-    <year>2022</year>
-    <mileage>
-      <value>96000</value>
-      <unit>KM</unit>
-    </mileage>
-    <price>32280 EUR</price>
-    <body_style>SEDAN</body_style>
-    <fuel_type>ELECTRIC</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <drivetrain>AWD</drivetrain>
-    <exterior_color>Valkoinen</exterior_color>
-    <vin>LPSVSEDEENL061145</vin>
-    <description>Todella kattavasti varusteltu nelivetoinen Polestar 2 halutuilla Plus- ja Pilot-paketeilla! Tehokas 408 hv voimalinja, lämpöpumppu, panoraamakatto, Harman Kardon -äänentoisto ja kahdet renkaat alumiinivanteilla tekevät tästä erinomaisen kokonaisuuden.
-
-Varusteita mm.
-Plus-paketti
-Pilot-paketti
-Lämpöpumppu
-Mukautuva vakionopeudensäädin ACC
-Pixel LED -ajovalot
-360° kamerajärjestelmä
-Peruutuskamera
-Pysäköintitutkat edessä ja takana
-Katveavustin BLIS
-Aktiivinen kaistanpitoavustin
-Yhden polkimen ajo
-Ohjaustuntuman säätö
-Risteävän liikenteen varoitusjärjestelmä
-Törmäysvaroitin ja automaattinen hätäjarrutus
-Liikennemerkkien tunnistus
-Panoraamalasikatto
-Harman Kardon -premiumäänentoisto
-Subwoofer
-Sähkösäätöiset etuistuimet
-Etuistuinten muistitoiminnot
-Säädettävät reisituet edessä
-Sähkösäätöinen ristiseläntuki
-Lämmitettävät etuistuimet
-Lämmitettävät takaistuimet
-Lämmitettävä ohjauspyörä
-2-alueinen automaatti-ilmastointi
-Clean Zone -ilmanlaatujärjestelmä
-Tummennetut takalasit
-Sähkötoiminen takaluukku
-Avaimeton kulku ja käynnistys
-Digital Key -digitaalinen avain
-Langaton puhelimen lataus
-Apple CarPlay ja Android Auto
-Bluetooth
-Radio
-Navi
-Langaton latausalusta
-Usb-c liitännät
-Google-infotainmentjärjestelmä
-11,15 kosketusnäyttö
-12,3 digitaalinen mittaristo
-Automaattisesti himmentyvät peilit
-Sähköisesti taittuvat sivupeilit
-Sadetunnistin
-LED-sumuvalot kulmavalotoiminnolla
-Sisätilan tunnelmavalaistus
-Black Ash -puusisälistat
-Musta sisäkatto
-ISOFIX-kiinnikkeet
-11 kW kolmivaiheinen AC-lataus
-Type 2 -latauskaapeli
-Schuko-latauskaapeli
-2x renkaat ja vanteet, molemmat vanteet alkuperäiset Polestar
-2x avaimet
-1-omistaja
-
-Kysy myyjiltämme esittelyvideo!
-
-Näytöt sopimuksesta.
-Vaihdot ja rahoitus.
-
-Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
-
-www.wsmotors.fi
-
-Hintaan lisätään toimistokulu 349 €.</description>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179699981845211.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632836322747.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632841285236.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632840512579.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632835692190.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632839762630.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632843097129.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632847257665.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632868420403.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632846317459.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632845453110.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632844218911.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632835061050.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632890157210.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632849751844.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632849162891.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632851131199.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632872590132.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632852056963.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179632852871079.jpg</url>
-    </image>
-    <dealer_name>WS Motors Oy</dealer_name>
-    <dealer_phone>+358447005911</dealer_phone>
-    <address format="simple">
-      <component name="addr1">Varikkotie 1</component>
-      <component name="city">Aura</component>
-      <component name="region">Varsinais-Suomi</component>
-      <component name="postal_code">21380</component>
-      <component name="country">FI</component>
-    </address>
-  </listing>
-  <listing>
-    <vehicle_id>GEN-6</vehicle_id>
-    <title>BMW X5 F15 M50d
-ACC / Panorama / Koukku / Webasto / B&amp;O äänentoisto  / Näytöt takapenkeille</title>
-    <url>https://www.wsmotors.fi/auto/gen-6/</url>
-    <availability>AVAILABLE</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <make>BMW</make>
-    <model>X5</model>
-    <trim>F15 M50d
-ACC</trim>
-    <year>2014</year>
-    <mileage>
-      <value>266000</value>
-      <unit>KM</unit>
-    </mileage>
-    <price>26890 EUR</price>
-    <body_style>SUV</body_style>
-    <fuel_type>DIESEL</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <drivetrain>AWD</drivetrain>
-    <exterior_color>Musta</exterior_color>
-    <vin>WBAKS810500H89469</vin>
-    <description>Tyylikäs BMW X5 M50d aivan poikkeuksellisella varustuksella! Nelivedon vääntöä, BMW laatua ja mukavuutta, matkat sujuu tällä pelillä rattoisasti!
-
-Mallisarjan Diesel moottorinen lippulaiva sinulle joka haluat vain parasta!
-
-Toimitettuna kaikkialle Suomeen.
-
-Tästä yksilöstä Turbot huollettu edellisen omistajan toimesta ennakoivasti!
-
-Varusteita mm.
-Koukku
-Kattoikkuna panoraama
-HUD
-ACC Adaptiivinen vakionopeuden säädin
-Kaukosäädettävä seisontalämmitys
-Sähköinen takaluukku
-Adaptiiviset LED-ajovalot
-360 kamerat
-Night vision kamera
-Tutkat
-Bang &amp; Olufsen äänentoistojärjestelmä
-Bluetooth
-Kuolleen kulman varoitin
-Kaistavahti
-Penkinlämmittimet edessä ja takana
-Ilmastoidut istuimet edessä
-Sähkösäätöiset muistipenkit edessä
-Vaalea nahkasisusta
-Ovet Soft Close toiminnolla
-Aurinkoverhot takana
-Takamatkustajien näytöt
-Sähköiset ikkunat
-Keyless
-Monitoimiohjauspyörä
-Rattivaihteet
-Adaptiivinen alusta
-Navi
-Liikennemerkkien tunnistin
-Etu törmäys varoitin jarrutuksella
-Traffic jam assist
-Driving Assistant Plus
-Autom tummeneva taustapeili
-USB
-Suksiluukku
-2x Avaimet
-2x Renkaat vanteineen
-
-Kysy myyjiltä esittelyvideo!
-
-Näytöt sopimuksesta.
-Vaihdot ja rahoitus.
-
-Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
-
-www.wsmotors.fi
-
-Hintaan lisätään toimistokulu 349 €.</description>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179699459180454.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178146543032509.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178146544341684.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178146543560372.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178146545498599.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178591014479176.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178298132994154.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178298140292882.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178298143031786.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178298132176540.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178298147748155.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178298144787864.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178298148847231.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178298145451823.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178298146056038.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178591013963097.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178298139750215.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178298137031501.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178298137737786.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/178298138428849.jpg</url>
-    </image>
-    <dealer_name>WS Motors Oy</dealer_name>
-    <dealer_phone>+358447005911</dealer_phone>
-    <address format="simple">
-      <component name="addr1">Varikkotie 1</component>
-      <component name="city">Aura</component>
-      <component name="region">Varsinais-Suomi</component>
-      <component name="postal_code">21380</component>
-      <component name="country">FI</component>
-    </address>
-  </listing>
-  <listing>
     <vehicle_id>4911BB1FB</vehicle_id>
     <title>Polestar 3 Long Range Dual motor 111kWh  **Pilot- &amp; Plus-pkt. / Panorama / Koukku / B&amp;W / 360° / HUD / 2 x Vanteet&amp;Renkaat**</title>
     <url>https://www.wsmotors.fi/auto/4911bb1fb/</url>
@@ -4603,6 +4591,117 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </image>
     <image>
       <url>https://images.autosolution.fi/vehicle_images/491/179577460359384.jpg</url>
+    </image>
+    <dealer_name>WS Motors Oy</dealer_name>
+    <dealer_phone>+358447005911</dealer_phone>
+    <address format="simple">
+      <component name="addr1">Varikkotie 1</component>
+      <component name="city">Aura</component>
+      <component name="region">Varsinais-Suomi</component>
+      <component name="postal_code">21380</component>
+      <component name="country">FI</component>
+    </address>
+  </listing>
+  <listing>
+    <vehicle_id>4916CAF44</vehicle_id>
+    <title>Kia Niro Business Luxury 64 kWh 204 hv / ACC / Kattoluukku / Muistipenkit / JBL /</title>
+    <url>https://www.wsmotors.fi/auto/4916caf44/</url>
+    <availability>AVAILABLE</availability>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <make>Kia</make>
+    <model>Niro</model>
+    <trim>Business Luxury 64 kWh 204 hv</trim>
+    <year>2022</year>
+    <mileage>
+      <value>108000</value>
+      <unit>KM</unit>
+    </mileage>
+    <price>23880 EUR</price>
+    <body_style>SUV</body_style>
+    <fuel_type>ELECTRIC</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <drivetrain>FWD</drivetrain>
+    <exterior_color>Valkoinen</exterior_color>
+    <vin>KNACC81GFN5137592</vin>
+    <description>Todella kattavasti varusteltu isompiakkuinen e-Niro, jossa myös kolmivaihelataus, kattoluukku ja ilmastoidut nahkaistuimet!
+
+Toimitettuna kaikkialle Suomeen.
+
+Varusteita mm.
+Spirit-varustetaso
+Leather Package Plus
+Technology Package
+Eco Package
+LED Package
+Lämpöpumppu
+11 kW kolmivaihelataus
+Nahkasisusta
+Sähkötoiminen lasikattoluukku
+Sähkösäätöiset etuistuimet
+Kuskin penkin muistitoiminto
+Sähkösäätöiset ristiseläntuet
+Ilmastoidut etuistuimet
+Lämmitettävät etu- ja takaistuimet
+Lämmitettävä ohjauspyörä
+Adaptiivinen vakionopeudensäädin Stop &amp; Go
+JBL Premium Sound System
+Subwoofer
+10,25 navigointijärjestelmä
+Apple CarPlay &amp; Android Auto
+Usb liitännät
+Bi-LED-ajovalot
+LED-takavalot
+Automaattiset kaukovalot
+Avaimeton kulku ja käynnistys
+Peruutuskamera
+Pysäköintitutkat edessä ja takana
+Aktiivinen kaistavahti
+Kaistanvaihtoavustin
+Kuolleenkulman valvonta
+Risteävän liikenteen varoitusjärjestelmä
+Ruuhka-avustin
+Liikennemerkkien tunnistus
+Törmäyksenestoavustin
+Ajoprofiilit Eco, Normal, Sport, Eco+
+Langaton puhelimen lataus
+Automaattinen ilmastointi
+Tunnelmavalaistus
+Automaattisesti himmentyvä taustapeili
+Sähköisesti taittuvat ja lämmitettävät sivupeilit
+Tummennetut takalasit
+230 V pistorasia
+Sadetunnistin
+Kattokaiteet
+ISOFIX
+Etutavaratila jälkiasennettuna
+2x renkaat JA vanteet
+2 avainta
+Type 2- ja Schuko-latauskaapelit
+
+Pyydä myyjiltämme esittelyvideo!
+
+Näytöt sopimuksesta.
+Vaihdot ja rahoitus.
+
+Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
+
+www.wsmotors.fi
+
+Hintaan lisätään toimistokulu 349 €.</description>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179603367651925.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179603399318592.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179603368326341.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179603369096734.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179603398894857.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
@@ -5031,176 +5130,83 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </address>
   </listing>
   <listing>
-    <vehicle_id>4916CAF44</vehicle_id>
-    <title>Kia Niro Business Luxury 64 kWh 204 hv / ACC / Kattoluukku / Muistipenkit / JBL /</title>
-    <url>https://www.wsmotors.fi/auto/4916caf44/</url>
+    <vehicle_id>RXH-761</vehicle_id>
+    <title>Kia ProCeed 1,5 T-GDI 140hv GT-Line DCT **ACC / Peruutuskamera / Puolinahat / Navi / Apple&amp;Android Auto**</title>
+    <url>https://www.wsmotors.fi/auto/rxh-761/</url>
     <availability>AVAILABLE</availability>
     <state_of_vehicle>USED</state_of_vehicle>
     <make>Kia</make>
-    <model>Niro</model>
-    <trim>Business Luxury 64 kWh 204 hv</trim>
-    <year>2022</year>
+    <model>ProCeed</model>
+    <trim>1,5 T-GDI 140hv GT-Line DCT **ACC</trim>
+    <year>2025</year>
     <mileage>
-      <value>108000</value>
+      <value>43000</value>
       <unit>KM</unit>
     </mileage>
-    <price>23880 EUR</price>
-    <body_style>SUV</body_style>
-    <fuel_type>ELECTRIC</fuel_type>
+    <price>28970 EUR</price>
+    <body_style>WAGON</body_style>
+    <fuel_type>GASOLINE</fuel_type>
     <transmission>AUTOMATIC</transmission>
     <drivetrain>FWD</drivetrain>
-    <exterior_color>Valkoinen</exterior_color>
-    <vin>KNACC81GFN5137592</vin>
-    <description>Todella kattavasti varusteltu isompiakkuinen e-Niro, jossa myös kolmivaihelataus, kattoluukku ja ilmastoidut nahkaistuimet!
+    <exterior_color>Harmaa</exterior_color>
+    <vin>U5YH2G15GSL090214</vin>
+    <description>Upea 2025-mallinen Kia ProCeed GT-Line yhdistää urheilullisen Shooting Brake -muotoilun, modernin teknologian ja farmariauton käytännöllisyyden. Taloudellinen ja pirteä 140-hevosvoimainen turbobensiinimoottori tarjoaa miellyttävää suorituskykyä niin kaupunkiajoon kuin pidemmillekin matkoille.
 
-Toimitettuna kaikkialle Suomeen.
+7-Vuoden tehdastakuu voimassa!
 
-Varusteita mm.
-Spirit-varustetaso
-Leather Package Plus
-Technology Package
-Eco Package
-LED Package
-Lämpöpumppu
-11 kW kolmivaihelataus
-Nahkasisusta
-Sähkötoiminen lasikattoluukku
-Sähkösäätöiset etuistuimet
-Kuskin penkin muistitoiminto
-Sähkösäätöiset ristiseläntuet
-Ilmastoidut etuistuimet
-Lämmitettävät etu- ja takaistuimet
-Lämmitettävä ohjauspyörä
-Adaptiivinen vakionopeudensäädin Stop &amp; Go
-JBL Premium Sound System
-Subwoofer
-10,25 navigointijärjestelmä
-Apple CarPlay &amp; Android Auto
-Usb liitännät
-Bi-LED-ajovalot
-LED-takavalot
-Automaattiset kaukovalot
-Avaimeton kulku ja käynnistys
-Peruutuskamera
-Pysäköintitutkat edessä ja takana
-Aktiivinen kaistavahti
-Kaistanvaihtoavustin
-Kuolleenkulman valvonta
-Risteävän liikenteen varoitusjärjestelmä
-Ruuhka-avustin
-Liikennemerkkien tunnistus
-Törmäyksenestoavustin
-Ajoprofiilit Eco, Normal, Sport, Eco+
-Langaton puhelimen lataus
-Automaattinen ilmastointi
-Tunnelmavalaistus
-Automaattisesti himmentyvä taustapeili
-Sähköisesti taittuvat ja lämmitettävät sivupeilit
-Tummennetut takalasit
-230 V pistorasia
-Sadetunnistin
-Kattokaiteet
-ISOFIX
-Etutavaratila jälkiasennettuna
-2x renkaat JA vanteet
-2 avainta
-Type 2- ja Schuko-latauskaapelit
+Varusteet mm:
 
-Pyydä myyjiltämme esittelyvideo!
-
-Näytöt sopimuksesta.
-Vaihdot ja rahoitus.
-
-Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
-
-www.wsmotors.fi
-
-Hintaan lisätään toimistokulu 349 €.</description>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179603367651925.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179603399318592.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179603368326341.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179603369096734.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179603398894857.jpg</url>
-    </image>
-    <dealer_name>WS Motors Oy</dealer_name>
-    <dealer_phone>+358447005911</dealer_phone>
-    <address format="simple">
-      <component name="addr1">Varikkotie 1</component>
-      <component name="city">Aura</component>
-      <component name="region">Varsinais-Suomi</component>
-      <component name="postal_code">21380</component>
-      <component name="country">FI</component>
-    </address>
-  </listing>
-  <listing>
-    <vehicle_id>FOA-400</vehicle_id>
-    <title>Volvo V60 D4 AWD Momentum aut. / Koukku / ACC / Ratinlämmitys /</title>
-    <url>https://www.wsmotors.fi/auto/foa-400/</url>
-    <availability>AVAILABLE</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <make>Volvo</make>
-    <model>V60</model>
-    <trim>D4 AWD Momentum aut.</trim>
-    <year>2019</year>
-    <mileage>
-      <value>131000</value>
-      <unit>KM</unit>
-    </mileage>
-    <price>25430 EUR</price>
-    <body_style>WAGON</body_style>
-    <fuel_type>DIESEL</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <drivetrain>AWD</drivetrain>
-    <exterior_color>Musta</exterior_color>
-    <vin>YV1ZWA8VCL2368686</vin>
-    <description>Nelivetoinen tilava Volvo V60 kuljettaa tyylikkäästi, turvallisesti ja varmasti perille ympäri vuoden!
-
-Toimitettuna kaikkialle Suomeen.
-
-Varusteita mm.
-Sähköisesti vapautuva koukku
-Pilot assist
-ACC Adaptiivinen vakionopeudensäädin
-Kaistavahti
-Liikennemerkkien tunnistus
-Törmäyksenesto
-Pysäköintitutkat
-AutoHold
-Sadetunnistin
-Aktiiviset kaukovalot
-LED-Ajovalot
-Ambient valaistus
-Avaimeton käyttö
+Facelift
+Metalliväri
+GT-Line
+Smart Cruise Control (Adaptiivinen vakionopeudensäädin)
+Lane Keeping Assist (Kaistanpitoavustin)
+Forward Collision Warning (Etutörmäysvaroitus)
+Speed Sign Assist (Nopeusrajoitusavustus)
+Speed Limit Warning (Nopeusrajoitusvaroitus)
+Automatic Emergency Braking (Automaattinen hätäjarrutus)
+Driver Attention Warning (Kuljettajan vireystilaa koskeva varoitus)
+Navigointijärjestelmä
+Kia Connect
+AppleCarPlay
+AndroidAuto
 Radio
-Bluetooth
-Apple Carplay &amp; Android Auto
-Spotify
-USB
-Sensus audio High Performance
-12v ulostulot
-Puolinahkaverhoilu
-Puolisähkösäätöiset penkit
+Bluetooth handsfree ja mediatoisto
+Audio sisääntuloliitäntä (usb-in)
+Peruutuskamera
+Pysäköintitutkat takana
+Ajotapavalitsin: Normal / Sport
+Start-Stop järjestelmä
+Rengaspainevalvonta järjestelmä
+Electric Parking Brake - sähkötoiminen seisontajarru
+Autohold - paikallaanpitoavustin
+AJOVALOT:
+LED - päiväajovalot
+Kaukovaloautomatiikka
+Sumuvalot
+Nahkaverhoiltu monitoimiohjauspyörä vaihteenvalitsimilla
+Musta sisäkattoverhoilu
+Puolinahkasisusta
+Sähkösäätöinen ristiseläntuki kuljettajalla
+Automaattinen ilmastointi
+Ajotietokone
+Sadetunnistin
+Sähkökäyttöiset ikkunat
+Tummennetut takasivulasit ja takalasi
+Automaattisesti himmenevä taustapeili
+Sähköisesti säädettävät ja koria vasten taittuvat sivupeilit
 Penkinlämmittimet edessä ja takana
-Ratinlämmitys
-Pysäköinti-ilmastointi
-Volvo On Call
-Sähköinen takaluukku hands free toiminnolla
-Digitaalinen mittaristo
-Sähköiset ikkunat
-Sähköiset peilit
-2x Renkaat
-2x Avaimet
+Lämmitettävä ohjauspyörä
+Keskuslukitus: Kaukosäätöinen
+2 x Avain
+Turvatyynyt
+Isofix-valmius
+Luistonestojärjestelmä
+Lukkiutumattomat jarrut (ABS)
+Kahdet renkaat
+Aluvanteet kesä- ja talvirenkaissa
 
-Kysy myyjiltä esittelyvideo!
+Kysy myyjiltämme esittelyvideo!
 
 Näytöt sopimuksesta.
 Vaihdot ja rahoitus.
@@ -5211,64 +5217,64 @@ www.wsmotors.fi
 
 Hintaan lisätään toimistokulu 349 €.</description>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179700066829301.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179699522937338.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223364193355.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646647020240.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223364778710.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646647770718.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223365253666.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646648350004.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223366770648.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179516727484173.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223373588487.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646649569910.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223372736997.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646719098016.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223375198486.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646674243540.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223387472583.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646701065734.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223383381652.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646666158331.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223385978279.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646711723979.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223377160600.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646651367930.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223389554371.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646653939883.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223404428336.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646652325433.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223391693584.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646652920670.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223393746884.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646710338157.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223395744441.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179516726775759.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223397784146.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646661718557.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223402139606.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646654653087.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179223399971476.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179646655351464.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
@@ -5402,6 +5408,114 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </image>
     <image>
       <url>https://images.autosolution.fi/vehicle_images/491/179139501391078.jpg</url>
+    </image>
+    <dealer_name>WS Motors Oy</dealer_name>
+    <dealer_phone>+358447005911</dealer_phone>
+    <address format="simple">
+      <component name="addr1">Varikkotie 1</component>
+      <component name="city">Aura</component>
+      <component name="region">Varsinais-Suomi</component>
+      <component name="postal_code">21380</component>
+      <component name="country">FI</component>
+    </address>
+  </listing>
+  <listing>
+    <vehicle_id>49173E403</vehicle_id>
+    <title>Volkswagen ID.3 Pro S Tour 150kW, akku 82kWh **Ergo Active -istuimet, HUD, 2x Renkaat, IQ-Light, Lämpöpumppu, ACC**</title>
+    <url>https://www.wsmotors.fi/auto/49173e403/</url>
+    <availability>AVAILABLE</availability>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <make>Volkswagen</make>
+    <model>ID.3</model>
+    <trim>Pro S Tour 150kW, akku 82kWh **Ergo Active -istuimet, HUD, 2x Renkaat, IQ-Light, Lämpöpumppu, ACC**</trim>
+    <year>2022</year>
+    <mileage>
+      <value>88000</value>
+      <unit>KM</unit>
+    </mileage>
+    <price>25980 EUR</price>
+    <body_style>HATCHBACK</body_style>
+    <fuel_type>ELECTRIC</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <drivetrain>RWD</drivetrain>
+    <exterior_color>Harmaa</exterior_color>
+    <vin>WVWZZZE1ZNP003184</vin>
+    <description>Erittäin kattavasti varusteltu isompiakkuinen ID.3 Pro S Tour, jossa yhdistyvät pitkä toimintamatka, erinomainen ajomukavuus ja huippuluokan varustelu. Lämpöpumppu, Matrix LED -ajovalot, lisätyn todellisuuden Head-Up Display sekä sähkösäätöiset hierovat ErgoActive-istuimet tekevät tästä yksilöstä erinomaisen kumppanin niin päivittäiseen ajoon kuin pidemmillekin matkoille.
+
+Varusteita mm.
+Tour-huippuvarustelu
+Lämpöpumppu
+IQ.Light Matrix LED -ajovalot
+Dynamic Light Assist -kaukovaloautomatiikka
+Augmented Reality Head-Up Display
+Adaptiivinen vakionopeudensäädin ACC Stop &amp; Go
+Travel Assist
+Lane Assist -kaistanpitoavustin
+Side Assist -katveavustin
+Emergency Assist
+Front Assist -hätäjarrutusavustin
+Liikennemerkkien tunnistus
+Kuljettajan vireystilan valvonta
+Sähkösäätöiset ErgoActive-etuistuimet
+Hierontatoiminto etuistuimissa
+Säädettävät reisituet
+Kyynärnojat etuistuimissa
+Sähkösäätöiset ristiseläntuet
+Penkinlämmittimet edessä
+Lämmitettävä nahkainen monitoimiohjauspyörä
+Discover Pro -navigointijärjestelmä
+Langaton Apple CarPlay
+Langaton Android Auto
+Langaton puhelimen lataus
+Keyless Access -avaimeton kulku ja käynnistys
+Peruutuskamera
+Pysäköintitutkat edessä ja takana
+30-värinen tunnelmavalaistus
+2-alueinen automaatti-ilmastointi
+LED-takavalot dynaamisilla vilkuilla
+Valaistut ovenkahvat
+Kontrastivärinen katto
+Tummennetut takalasit
+Sähköisesti taittuvat ja lämmitettävät sivupeilit
+Automaattisesti himmenevä taustapeili
+Ajotapavalitsin
+Sadetunnistin
+Lämmitettävät tuulilasinpesusuuttimet
+DAB+ digitaalinen radio
+Pelitoiminnot
+Bluetooth
+USB-C-liitännät edessä ja takana
+Car2X-järjestelmä
+Varashälytin
+Isofix myös etumatkustajan istuimella
+Rengaspainevalvonta
+2x Renkaat vanteineen
+2x Avain
+
+Kysy myyjiltämme esittelyvideo!
+
+Näytöt sopimuksesta.
+Vaihdot ja rahoitus.
+
+Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
+
+www.wsmotors.fi
+
+Hintaan lisätään toimistokulu 349 €.</description>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179681739226392.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179518592755973.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179681740564833.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179681741281522.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179518593134356.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
@@ -5697,114 +5811,6 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </image>
     <image>
       <url>https://images.autosolution.fi/vehicle_images/491/179525262263318.jpg</url>
-    </image>
-    <dealer_name>WS Motors Oy</dealer_name>
-    <dealer_phone>+358447005911</dealer_phone>
-    <address format="simple">
-      <component name="addr1">Varikkotie 1</component>
-      <component name="city">Aura</component>
-      <component name="region">Varsinais-Suomi</component>
-      <component name="postal_code">21380</component>
-      <component name="country">FI</component>
-    </address>
-  </listing>
-  <listing>
-    <vehicle_id>49173E403</vehicle_id>
-    <title>Volkswagen ID.3 Pro S Tour 150kW, akku 82kWh **Ergo Active -istuimet, HUD, 2x Renkaat, IQ-Light, Lämpöpumppu, ACC**</title>
-    <url>https://www.wsmotors.fi/auto/49173e403/</url>
-    <availability>AVAILABLE</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <make>Volkswagen</make>
-    <model>ID.3</model>
-    <trim>Pro S Tour 150kW, akku 82kWh **Ergo Active -istuimet, HUD, 2x Renkaat, IQ-Light, Lämpöpumppu, ACC**</trim>
-    <year>2022</year>
-    <mileage>
-      <value>88000</value>
-      <unit>KM</unit>
-    </mileage>
-    <price>25980 EUR</price>
-    <body_style>HATCHBACK</body_style>
-    <fuel_type>ELECTRIC</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <drivetrain>RWD</drivetrain>
-    <exterior_color>Harmaa</exterior_color>
-    <vin>WVWZZZE1ZNP003184</vin>
-    <description>Erittäin kattavasti varusteltu isompiakkuinen ID.3 Pro S Tour, jossa yhdistyvät pitkä toimintamatka, erinomainen ajomukavuus ja huippuluokan varustelu. Lämpöpumppu, Matrix LED -ajovalot, lisätyn todellisuuden Head-Up Display sekä sähkösäätöiset hierovat ErgoActive-istuimet tekevät tästä yksilöstä erinomaisen kumppanin niin päivittäiseen ajoon kuin pidemmillekin matkoille.
-
-Varusteita mm.
-Tour-huippuvarustelu
-Lämpöpumppu
-IQ.Light Matrix LED -ajovalot
-Dynamic Light Assist -kaukovaloautomatiikka
-Augmented Reality Head-Up Display
-Adaptiivinen vakionopeudensäädin ACC Stop &amp; Go
-Travel Assist
-Lane Assist -kaistanpitoavustin
-Side Assist -katveavustin
-Emergency Assist
-Front Assist -hätäjarrutusavustin
-Liikennemerkkien tunnistus
-Kuljettajan vireystilan valvonta
-Sähkösäätöiset ErgoActive-etuistuimet
-Hierontatoiminto etuistuimissa
-Säädettävät reisituet
-Kyynärnojat etuistuimissa
-Sähkösäätöiset ristiseläntuet
-Penkinlämmittimet edessä
-Lämmitettävä nahkainen monitoimiohjauspyörä
-Discover Pro -navigointijärjestelmä
-Langaton Apple CarPlay
-Langaton Android Auto
-Langaton puhelimen lataus
-Keyless Access -avaimeton kulku ja käynnistys
-Peruutuskamera
-Pysäköintitutkat edessä ja takana
-30-värinen tunnelmavalaistus
-2-alueinen automaatti-ilmastointi
-LED-takavalot dynaamisilla vilkuilla
-Valaistut ovenkahvat
-Kontrastivärinen katto
-Tummennetut takalasit
-Sähköisesti taittuvat ja lämmitettävät sivupeilit
-Automaattisesti himmenevä taustapeili
-Ajotapavalitsin
-Sadetunnistin
-Lämmitettävät tuulilasinpesusuuttimet
-DAB+ digitaalinen radio
-Pelitoiminnot
-Bluetooth
-USB-C-liitännät edessä ja takana
-Car2X-järjestelmä
-Varashälytin
-Isofix myös etumatkustajan istuimella
-Rengaspainevalvonta
-2x Renkaat vanteineen
-2x Avain
-
-Kysy myyjiltämme esittelyvideo!
-
-Näytöt sopimuksesta.
-Vaihdot ja rahoitus.
-
-Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
-
-www.wsmotors.fi
-
-Hintaan lisätään toimistokulu 349 €.</description>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179681739226392.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179518592755973.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179681740564833.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179681741281522.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179518593134356.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
@@ -6215,6 +6221,102 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </image>
     <image>
       <url>https://images.autosolution.fi/vehicle_images/491/179676409165968.jpg</url>
+    </image>
+    <dealer_name>WS Motors Oy</dealer_name>
+    <dealer_phone>+358447005911</dealer_phone>
+    <address format="simple">
+      <component name="addr1">Varikkotie 1</component>
+      <component name="city">Aura</component>
+      <component name="region">Varsinais-Suomi</component>
+      <component name="postal_code">21380</component>
+      <component name="country">FI</component>
+    </address>
+  </listing>
+  <listing>
+    <vehicle_id>ISK-661</vehicle_id>
+    <title>Kia EV6 GT-Line RWD 77 kWh 229 hv / Koukku / 360 / HUD / Muistipenkki /</title>
+    <url>https://www.wsmotors.fi/auto/isk-661/</url>
+    <availability>AVAILABLE</availability>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <make>Kia</make>
+    <model>EV6</model>
+    <trim>GT-Line RWD 77 kWh 229 hv</trim>
+    <year>2022</year>
+    <mileage>
+      <value>45000</value>
+      <unit>KM</unit>
+    </mileage>
+    <price>33840 EUR</price>
+    <body_style>SUV</body_style>
+    <fuel_type>ELECTRIC</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <drivetrain>RWD</drivetrain>
+    <exterior_color>Musta</exterior_color>
+    <vin>KNAC481AFN5058006</vin>
+    <description>Näyttävää muotoilua, sähköistä suorituskykyä ja sporttista GT-Line-ilmettä. Kia EV6 tarjoaa modernia ajomukavuutta ja sähköautoilua parhaimmillaan!
+
+Toimitettuna kaikkialle Suomeen.
+
+Varusteita mm.
+Irroitettava vetokoukku
+360 kamerat
+HUD
+ACC Adaptiivinen vakionopeudensäädin
+HDA II Moottoritieavustin
+Kaistavahti
+Kuolleenkulman varoitin
+Risteävän liikenteen varoitus/avustin edessä ja takana
+Puolinahkaverhoilu
+Sähkösäätöiset penkit
+Kuskin penkin muistitoiminto
+Tuuletetut penkit
+Lämmitetyt penkit edessä ja takana reunapaikat
+Lämmitettävä monitoimi ohjauspyörä
+Ajoprofiilit Eco, Normal, Sport , Snow
+Ambient valaistus
+Adaptiiviset ajovalot
+Apple Carplay &amp; Android Auto
+Langaton latausalusta
+Usb ja Usb-c liitännät
+Radio
+Navi
+Bluetooth
+AutoHold
+Sadetunnistin
+Etäohjattava pysäköinti
+Sähköiset peilit
+Sähköiset ikkunat
+Sähköinen takaluukku
+250v pistorasia
+12v ulostulot
+Isofix
+2x Renkaat vanteineen
+2x Avaimet
+
+Kysy myyjiltä esittelyvideo!
+
+Näytöt sopimuksesta.
+Vaihdot ja rahoitus.
+
+Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
+
+www.wsmotors.fi
+
+Hintaan lisätään toimistokulu 349 €.</description>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179629694886623.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179630126977440.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179629696115048.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179629695456009.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179630126471156.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
@@ -6639,67 +6741,87 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </address>
   </listing>
   <listing>
-    <vehicle_id>ISK-661</vehicle_id>
-    <title>Kia EV6 GT-Line RWD 77 kWh 229 hv / Koukku / 360 / HUD / Muistipenkki /</title>
-    <url>https://www.wsmotors.fi/auto/isk-661/</url>
+    <vehicle_id>49160DF7</vehicle_id>
+    <title>Polestar 4 Long Range Single Motor *Pilot &amp; Plus*/ HUD / Pixel LED  Takanäyttö / Panorama /</title>
+    <url>https://www.wsmotors.fi/auto/49160df7/</url>
     <availability>AVAILABLE</availability>
     <state_of_vehicle>USED</state_of_vehicle>
-    <make>Kia</make>
-    <model>EV6</model>
-    <trim>GT-Line RWD 77 kWh 229 hv</trim>
-    <year>2022</year>
+    <make>Polestar</make>
+    <model>4</model>
+    <trim>Long Range Single Motor *Pilot &amp; Plus*</trim>
+    <year>2025</year>
     <mileage>
-      <value>45000</value>
+      <value>40000</value>
       <unit>KM</unit>
     </mileage>
-    <price>33840 EUR</price>
+    <price>45760 EUR</price>
     <body_style>SUV</body_style>
     <fuel_type>ELECTRIC</fuel_type>
     <transmission>AUTOMATIC</transmission>
     <drivetrain>RWD</drivetrain>
-    <exterior_color>Musta</exterior_color>
-    <vin>KNAC481AFN5058006</vin>
-    <description>Näyttävää muotoilua, sähköistä suorituskykyä ja sporttista GT-Line-ilmettä. Kia EV6 tarjoaa modernia ajomukavuutta ja sähköautoilua parhaimmillaan!
+    <exterior_color>Valkoinen</exterior_color>
+    <vin>YSM4ZPBA4SF412805</vin>
+    <description>Todella hieno ja kattavasti varusteltu Polestar 4 isolla akulla sekä halutuilla Pilot &amp; Plus -varustepaketeilla!
 
+Matkalla myyntiriviin.
 Toimitettuna kaikkialle Suomeen.
 
 Varusteita mm.
-Irroitettava vetokoukku
-360 kamerat
-HUD
-ACC Adaptiivinen vakionopeudensäädin
-HDA II Moottoritieavustin
-Kaistavahti
-Kuolleenkulman varoitin
-Risteävän liikenteen varoitus/avustin edessä ja takana
-Puolinahkaverhoilu
-Sähkösäätöiset penkit
-Kuskin penkin muistitoiminto
-Tuuletetut penkit
-Lämmitetyt penkit edessä ja takana reunapaikat
-Lämmitettävä monitoimi ohjauspyörä
-Ajoprofiilit Eco, Normal, Sport , Snow
-Ambient valaistus
-Adaptiiviset ajovalot
-Apple Carplay &amp; Android Auto
-Langaton latausalusta
-Usb ja Usb-c liitännät
-Radio
-Navi
-Bluetooth
-AutoHold
+Magnesium Metallic väri
+Pilot &amp; Plus -varustepaketit
+Harman Kardon Premium Sound System
+Pixel LED -ajovalot
+Head-Up Display
+Panoraamalasikatto
+Pilot Assist -ajoavustin
+Adaptiivinen vakionopeudensäädin ACC Stop&amp;Go
+360° Surround View -kamerajärjestelmä
+Digitaalinen taustapeili kameralla
+Sähkösäätöiset etuistuimet
+Kuljettajan istuimen muistitoiminto
+Mist Tailored Knit -sisusta
+Zinc-sisustan koristelistat
+Lämpöpumppu
+Lämmitettävät etu- ja takaistuimet
+Lämmitettävä monitoimiohjauspyörä
+3-alueinen automaatti-ilmastointi
+Takamatkustajien viihde- ja hallintanäyttö
+15,4 infotainment-kosketusnäyttö
+Google Services
+Langaton Apple CarPlay
+Android Auto
+Langaton puhelimen lataus
+Digitaalinen avain
+NFC-avainkortti
+Avaimeton kulku ja käynnistys
+Sähköisesti esiin nousevat ovenkahvat
+Sähkötoiminen takaluukku jalka-anturilla
+Sähköisesti taittuvat takaistuimien selkänojat
+Integroitu kojelautakamera
+BLIS-kuolleen kulman varoitin
+Risteävän liikenteen varoitin
+Aktiivinen kaistallapitoavustin
+Automaattinen hätäjarrutus
+Törmäysvaroitin
+Liikennemerkkien tunnistus
+Kuljettajan vireystilan tunnistus
+CleanZone-ilmanlaatujärjestelmä
+Sisätilojen esilämmitys
+Automaattisesti himmentyvät sivupeilit
+Sähköisesti taittuvat ja lämmitettävät sivupeilit
+One Pedal Drive
+LED-takavalot
 Sadetunnistin
-Etäohjattava pysäköinti
-Sähköiset peilit
-Sähköiset ikkunat
-Sähköinen takaluukku
-250v pistorasia
-12v ulostulot
-Isofix
-2x Renkaat vanteineen
-2x Avaimet
-
-Kysy myyjiltä esittelyvideo!
+DAB+ radio
+USB-C-liitännät edessä ja takana
+Alumiiniset kynnyslistat
+ISOFIX
+Frunk-etutavaratila
+Säädettävä tavaratilan välipohja
+Type 2 -latauskaapeli
+1-omisteinen
+Kahdet renkaat, kaksilla alumiinivanteilla
+2 avainta
 
 Näytöt sopimuksesta.
 Vaihdot ja rahoitus.
@@ -6710,19 +6832,64 @@ www.wsmotors.fi
 
 Hintaan lisätään toimistokulu 349 €.</description>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179629694886623.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710341260472.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179630126977440.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710339849080.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179629696115048.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710342630663.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179629695456009.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710343017285.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179630126471156.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710345694420.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179709700334796.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710356929877.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710375584856.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710376222784.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710380954218.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710358271883.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710354483502.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710378571413.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710363134747.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710360835360.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710359669327.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710362331392.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710361539890.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179710363853114.jpg</url>
+    </image>
+    <image>
+      <url>https://images.autosolution.fi/vehicle_images/491/179709699934467.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
@@ -6863,122 +7030,72 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </address>
   </listing>
   <listing>
-    <vehicle_id>49160DF7</vehicle_id>
-    <title>Polestar 4 Long Range Single Motor *Pilot &amp; Plus*/ HUD / Pixel LED  Takanäyttö / Panorama /</title>
-    <url>https://www.wsmotors.fi/auto/49160df7/</url>
+    <vehicle_id>MYX-235</vehicle_id>
+    <title>BMW 318 F31 Touring 318d TwinPower Turbo A / Tutkat / Koukku / Xenon /</title>
+    <url>https://www.wsmotors.fi/auto/myx-235/</url>
     <availability>AVAILABLE</availability>
     <state_of_vehicle>USED</state_of_vehicle>
-    <make>Polestar</make>
-    <model>4</model>
-    <trim>Long Range Single Motor *Pilot &amp; Plus*</trim>
-    <year>2025</year>
+    <make>BMW</make>
+    <model>318</model>
+    <trim>F31 Touring 318d TwinPower Turbo A</trim>
+    <year>2012</year>
     <mileage>
-      <value>40000</value>
+      <value>323000</value>
       <unit>KM</unit>
     </mileage>
-    <price>45760 EUR</price>
-    <body_style>SUV</body_style>
-    <fuel_type>ELECTRIC</fuel_type>
+    <price>5980 EUR</price>
+    <body_style>WAGON</body_style>
+    <fuel_type>DIESEL</fuel_type>
     <transmission>AUTOMATIC</transmission>
     <drivetrain>RWD</drivetrain>
-    <exterior_color>Valkoinen</exterior_color>
-    <vin>YSM4ZPBA4SF412805</vin>
-    <description>Todella hieno ja kattavasti varusteltu Polestar 4 isolla akulla sekä halutuilla Pilot &amp; Plus -varustepaketeilla!
-
-Matkalla myyntiriviin.
-Toimitettuna kaikkialle Suomeen.
+    <exterior_color>Punainen</exterior_color>
+    <vin>WBA3K11020F847317</vin>
+    <description>Tyylikäs ja taloudellinen BMW 318d, mahtava matkakumppani niin arkeen kuin pidemmillekkin matkoille!
 
 Varusteita mm.
-Magnesium Metallic väri
-Pilot &amp; Plus -varustepaketit
-Harman Kardon Premium Sound System
-Pixel LED -ajovalot
-Head-Up Display
-Panoraamalasikatto
-Pilot Assist -ajoavustin
-Adaptiivinen vakionopeudensäädin ACC Stop&amp;Go
-360° Surround View -kamerajärjestelmä
-Digitaalinen taustapeili kameralla
-Sähkösäätöiset etuistuimet
-Kuljettajan istuimen muistitoiminto
-Mist Tailored Knit -sisusta
-Zinc-sisustan koristelistat
-Lämpöpumppu
-Lämmitettävät etu- ja takaistuimet
-Lämmitettävä monitoimiohjauspyörä
-3-alueinen automaatti-ilmastointi
-Takamatkustajien viihde- ja hallintanäyttö
-15,4 infotainment-kosketusnäyttö
-Google Services
-Langaton Apple CarPlay
-Android Auto
-Langaton puhelimen lataus
-Digitaalinen avain
-NFC-avainkortti
-Avaimeton kulku ja käynnistys
-Sähköisesti esiin nousevat ovenkahvat
-Sähkötoiminen takaluukku jalka-anturilla
-Sähköisesti taittuvat takaistuimien selkänojat
-Integroitu kojelautakamera
-BLIS-kuolleen kulman varoitin
-Risteävän liikenteen varoitin
-Aktiivinen kaistallapitoavustin
-Automaattinen hätäjarrutus
-Törmäysvaroitin
-Liikennemerkkien tunnistus
-Kuljettajan vireystilan tunnistus
-CleanZone-ilmanlaatujärjestelmä
-Sisätilojen esilämmitys
-Automaattisesti himmentyvät sivupeilit
-Sähköisesti taittuvat ja lämmitettävät sivupeilit
-One Pedal Drive
-LED-takavalot
-Sadetunnistin
-DAB+ radio
-USB-C-liitännät edessä ja takana
-Alumiiniset kynnyslistat
-ISOFIX
-Frunk-etutavaratila
-Säädettävä tavaratilan välipohja
-Type 2 -latauskaapeli
-1-omisteinen
-Kahdet renkaat, kaksilla alumiinivanteilla
-2 avainta
+Vetokoukku
+Vakionopeudensäädin
+Penkinlämmittimet
+Urheilupenkit
+Säädettävä reisituki
+Punaiset tikkaukset
+Pysäköintitutkat edessä ja takana
+Radio
+12v ulostulo
+Sähköinen takaluukku
+Takaluukku avaus korkeuden säädöllä
+Avaimeton käynnistys
+Ajastettava ilmastointi
+Autom ilmastointi
+Sähköiset peilit
+Sähköiset ikkunat
+Xenon-ajovalot
+2x Renkaat vanteineen
+
+Kysy myyjiltä esittelyvideo!
 
 Näytöt sopimuksesta.
 Vaihdot ja rahoitus.
 
-Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
+Palvelua johon voit luottaa.
 
 www.wsmotors.fi
 
 Hintaan lisätään toimistokulu 349 €.</description>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179638834853314.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179690495461397.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179638838649801.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179690510176262.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179638837376665.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179690496029992.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179638836989274.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179690496826500.jpg</url>
     </image>
     <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179638836419871.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179638835772547.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179638838255107.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179638837727183.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179638835373393.jpg</url>
+      <url>https://images.autosolution.fi/vehicle_images/491/179690509697993.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
@@ -7225,241 +7342,6 @@ Hintaan lisätään toimistokulu 349 €.</description>
     </image>
     <image>
       <url>https://images.autosolution.fi/vehicle_images/491/179286471849449.jpg</url>
-    </image>
-    <dealer_name>WS Motors Oy</dealer_name>
-    <dealer_phone>+358447005911</dealer_phone>
-    <address format="simple">
-      <component name="addr1">Varikkotie 1</component>
-      <component name="city">Aura</component>
-      <component name="region">Varsinais-Suomi</component>
-      <component name="postal_code">21380</component>
-      <component name="country">FI</component>
-    </address>
-  </listing>
-  <listing>
-    <vehicle_id>RXH-761</vehicle_id>
-    <title>Kia ProCeed 1,5 T-GDI 140hv GT-Line DCT **ACC / Peruutuskamera / Puolinahat / Navi / Apple&amp;Android Auto**</title>
-    <url>https://www.wsmotors.fi/auto/rxh-761/</url>
-    <availability>AVAILABLE</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <make>Kia</make>
-    <model>ProCeed</model>
-    <trim>1,5 T-GDI 140hv GT-Line DCT **ACC</trim>
-    <year>2025</year>
-    <mileage>
-      <value>43000</value>
-      <unit>KM</unit>
-    </mileage>
-    <price>28970 EUR</price>
-    <body_style>WAGON</body_style>
-    <fuel_type>GASOLINE</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <drivetrain>FWD</drivetrain>
-    <exterior_color>Harmaa</exterior_color>
-    <vin>U5YH2G15GSL090214</vin>
-    <description>Upea 2025-mallinen Kia ProCeed GT-Line yhdistää urheilullisen Shooting Brake -muotoilun, modernin teknologian ja farmariauton käytännöllisyyden. Taloudellinen ja pirteä 140-hevosvoimainen turbobensiinimoottori tarjoaa miellyttävää suorituskykyä niin kaupunkiajoon kuin pidemmillekin matkoille.
-
-7-Vuoden tehdastakuu voimassa!
-
-Varusteet mm:
-
-Facelift
-Metalliväri
-GT-Line
-Smart Cruise Control (Adaptiivinen vakionopeudensäädin)
-Lane Keeping Assist (Kaistanpitoavustin)
-Forward Collision Warning (Etutörmäysvaroitus)
-Speed Sign Assist (Nopeusrajoitusavustus)
-Speed Limit Warning (Nopeusrajoitusvaroitus)
-Automatic Emergency Braking (Automaattinen hätäjarrutus)
-Driver Attention Warning (Kuljettajan vireystilaa koskeva varoitus)
-Navigointijärjestelmä
-Kia Connect
-AppleCarPlay
-AndroidAuto
-Radio
-Bluetooth handsfree ja mediatoisto
-Audio sisääntuloliitäntä (usb-in)
-Peruutuskamera
-Pysäköintitutkat takana
-Ajotapavalitsin: Normal / Sport
-Start-Stop järjestelmä
-Rengaspainevalvonta järjestelmä
-Electric Parking Brake - sähkötoiminen seisontajarru
-Autohold - paikallaanpitoavustin
-AJOVALOT:
-LED - päiväajovalot
-Kaukovaloautomatiikka
-Sumuvalot
-Nahkaverhoiltu monitoimiohjauspyörä vaihteenvalitsimilla
-Musta sisäkattoverhoilu
-Puolinahkasisusta
-Sähkösäätöinen ristiseläntuki kuljettajalla
-Automaattinen ilmastointi
-Ajotietokone
-Sadetunnistin
-Sähkökäyttöiset ikkunat
-Tummennetut takasivulasit ja takalasi
-Automaattisesti himmenevä taustapeili
-Sähköisesti säädettävät ja koria vasten taittuvat sivupeilit
-Penkinlämmittimet edessä ja takana
-Lämmitettävä ohjauspyörä
-Keskuslukitus: Kaukosäätöinen
-2 x Avain
-Turvatyynyt
-Isofix-valmius
-Luistonestojärjestelmä
-Lukkiutumattomat jarrut (ABS)
-Kahdet renkaat
-Aluvanteet kesä- ja talvirenkaissa
-
-Kysy myyjiltämme esittelyvideo!
-
-Näytöt sopimuksesta.
-Vaihdot ja rahoitus.
-
-Toimitus kaikkialle Suomeen! Jo yli 40% autoistamme toimitetaan suoraan asiakkaalle. Kysy lisätiedot myyjiltä! Vaihtoajoneuvo ei ole etäkaupan este! Palvelua johon voit luottaa.
-
-www.wsmotors.fi
-
-Hintaan lisätään toimistokulu 349 €.</description>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179699522937338.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646647020240.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646647770718.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646648350004.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179516727484173.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646649569910.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646719098016.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646674243540.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646701065734.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646666158331.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646711723979.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646651367930.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646653939883.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646652325433.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646652920670.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646710338157.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179516726775759.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646661718557.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646654653087.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179646655351464.jpg</url>
-    </image>
-    <dealer_name>WS Motors Oy</dealer_name>
-    <dealer_phone>+358447005911</dealer_phone>
-    <address format="simple">
-      <component name="addr1">Varikkotie 1</component>
-      <component name="city">Aura</component>
-      <component name="region">Varsinais-Suomi</component>
-      <component name="postal_code">21380</component>
-      <component name="country">FI</component>
-    </address>
-  </listing>
-  <listing>
-    <vehicle_id>MYX-235</vehicle_id>
-    <title>BMW 318 F31 Touring 318d TwinPower Turbo A / Tutkat / Koukku / Xenon /</title>
-    <url>https://www.wsmotors.fi/auto/myx-235/</url>
-    <availability>AVAILABLE</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <make>BMW</make>
-    <model>318</model>
-    <trim>F31 Touring 318d TwinPower Turbo A</trim>
-    <year>2012</year>
-    <mileage>
-      <value>323000</value>
-      <unit>KM</unit>
-    </mileage>
-    <price>5980 EUR</price>
-    <body_style>WAGON</body_style>
-    <fuel_type>DIESEL</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <drivetrain>RWD</drivetrain>
-    <exterior_color>Punainen</exterior_color>
-    <vin>WBA3K11020F847317</vin>
-    <description>Tyylikäs ja taloudellinen BMW 318d, mahtava matkakumppani niin arkeen kuin pidemmillekkin matkoille!
-
-Varusteita mm.
-Vetokoukku
-Vakionopeudensäädin
-Penkinlämmittimet
-Urheilupenkit
-Säädettävä reisituki
-Punaiset tikkaukset
-Pysäköintitutkat edessä ja takana
-Radio
-12v ulostulo
-Sähköinen takaluukku
-Takaluukku avaus korkeuden säädöllä
-Avaimeton käynnistys
-Ajastettava ilmastointi
-Autom ilmastointi
-Sähköiset peilit
-Sähköiset ikkunat
-Xenon-ajovalot
-2x Renkaat vanteineen
-
-Kysy myyjiltä esittelyvideo!
-
-Näytöt sopimuksesta.
-Vaihdot ja rahoitus.
-
-Palvelua johon voit luottaa.
-
-www.wsmotors.fi
-
-Hintaan lisätään toimistokulu 349 €.</description>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179690495461397.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179690510176262.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179690496029992.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179690496826500.jpg</url>
-    </image>
-    <image>
-      <url>https://images.autosolution.fi/vehicle_images/491/179690509697993.jpg</url>
     </image>
     <dealer_name>WS Motors Oy</dealer_name>
     <dealer_phone>+358447005911</dealer_phone>
