@@ -4,21 +4,66 @@
     <title>helsinkicaravan</title>
     <link>https://www.helsinkicaravan.fi/</link>
     <description>Product feed – helsinkicaravan</description>
-    <lastBuildDate>Sun, 20 Dec 2026 00:23:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:57:06 +0000</lastBuildDate>
     <item>
-            <g:id>4aa8e082d456</g:id>
-            <g:title>LMC Cas Familia</g:title>
+            <g:id>d7e5d81970ee</g:id>
+            <g:title>Adria Classica</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/lmc-cas-familia/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-LMC-Cas-Familia-3592634387-179672615364779.jpg?m=1796730154</g:image_link>
-            <g:price>13880.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-classica-6/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Classica-1271106835-179672403554109.jpg?m=1796724539</g:image_link>
+            <g:price>9980.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>LMC</g:brand>
-            <g:mpn>WTL-364</g:mpn>
+            <g:brand>Adria</g:brand>
+            <g:mpn>WRR-471</g:mpn>
             <g:product_type>Matkailuvaunu</g:product_type>
             <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2007</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>7fce77d284b4</g:id>
+            <g:title>Fendt Platin</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/fendt-platin-7/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Fendt-Platin-1023826815-179672510927952.jpg?m=1796730252</g:image_link>
+            <g:price>11480.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Fendt</g:brand>
+            <g:mpn>WKM-854</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2005</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>5f6b497e04ba</g:id>
+            <g:title>Bürstner Flipper</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/burstner-flipper/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Burstner-Flipper-1801256185-179672412138693.jpg?m=1796730232</g:image_link>
+            <g:price>11850.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Bürstner</g:brand>
+            <g:mpn>WRO-365</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Vantaa</g:custom_label_0>
             <g:custom_label_1>2008</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>868367152260</g:id>
+            <g:title>Hobby 650</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/hobby-650-33/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-650-2448309178-179672513924549.jpg?m=1796729958</g:image_link>
+            <g:price>19450.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Hobby</g:brand>
+            <g:mpn>DFA-851</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Vantaa</g:custom_label_0>
+            <g:custom_label_1>2013</g:custom_label_1>
     </item>
     <item>
             <g:id>72535736d608</g:id>
@@ -36,141 +81,34 @@
             <g:custom_label_1>2012</g:custom_label_1>
     </item>
     <item>
-            <g:id>b0b92ef96225</g:id>
-            <g:title>Bürstner Active T600</g:title>
+            <g:id>7b7f76a2bac4</g:id>
+            <g:title>Poksi N126NT</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/burstner-active-t600/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Burstner-Active-T600-2748864824-179672412016141.jpg?m=1796729978</g:image_link>
-            <g:price>18980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Bürstner</g:brand>
-            <g:mpn>RBY-174</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2001</g:custom_label_1>
-            <g:custom_label_2>148000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>f2d0fb2ae72e</g:id>
-            <g:title>Adria Adiva</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-adiva-9/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Matkailuperavaunu-SE-Adria-Adiva-3995547161-179672374078952.jpg?m=1796724512</g:image_link>
-            <g:price>19980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Adria</g:brand>
-            <g:mpn>DJP-859</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2018</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>e10e6933bccf</g:id>
-            <g:title>Solifer Artic</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/solifer-artic-43/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Solifer-Artic-3841104572-179672665942166.jpg?m=1796730193</g:image_link>
-            <g:price>12980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Solifer</g:brand>
-            <g:mpn>WLX-697</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2005</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>7cf8d72890e1</g:id>
-            <g:title>Knaus Eifelland</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/knaus-eifelland-13/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Knaus-Eifelland-3064370528-179672606645817.jpg?m=1796730310</g:image_link>
-            <g:price>9990.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Knaus</g:brand>
-            <g:mpn>WGN-266</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2002</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>667b663538d8</g:id>
-            <g:title>BMW Z4</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/bmw-z4-3/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Henkiloauto-Avoauto-BMW-Z4-2520344647-179672412137507.jpg?m=1796730271</g:image_link>
-            <g:price>10490.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>BMW</g:brand>
-            <g:mpn>EPS-268</g:mpn>
-            <g:product_type>Henkilöauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2005</g:custom_label_1>
-            <g:custom_label_2>184000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>4a4a843c7227</g:id>
-            <g:title>Adria Adiva</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-adiva-11/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Adiva-3153709372-179672412194007.jpg?m=1796730118</g:image_link>
-            <g:price>14980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Adria</g:brand>
-            <g:mpn>WSP-774</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2008</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>e158842ff80d</g:id>
-            <g:title>Hobby 560</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-90/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-971983624-179672545473734.jpg?m=1796730056</g:image_link>
-            <g:price>16980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Hobby</g:brand>
-            <g:mpn>WZJ-524</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2012</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>6fb3be89e455</g:id>
-            <g:title>Kabe Ametist</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-ametist-113/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Ametist-4086810484-179672587246876.jpg?m=1796730331</g:image_link>
+            <g:link>https://www.helsinkicaravan.fi/autot/poksi-n126nt-31/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Poksi-N126NT-2781700338-179672622448962.jpg?m=1796730351</g:image_link>
             <g:price>9980.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>Kabe</g:brand>
-            <g:mpn>WBN-178</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2000</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>8441328a22a7</g:id>
-            <g:title>Kabe Smaragd</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-smaragd-70/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Smaragd-713342618-179672567082954.jpg?m=1796730017</g:image_link>
-            <g:price>16980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kabe</g:brand>
-            <g:mpn>DON-117</g:mpn>
+            <g:brand>Poksi</g:brand>
+            <g:mpn>WPF-135</g:mpn>
             <g:product_type>Matkailuvaunu</g:product_type>
             <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2008</g:custom_label_1>
+            <g:custom_label_1>2007</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>5c5f50f24ba5</g:id>
+            <g:title>Hobby 460</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/hobby-460-33/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-460-2820681685-179674061932595.jpg?m=1796742214</g:image_link>
+            <g:price>17980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Hobby</g:brand>
+            <g:mpn>DDH-982</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2014</g:custom_label_1>
     </item>
     <item>
             <g:id>60e3f45ec78e</g:id>
@@ -189,36 +127,6 @@
             <g:custom_label_2>176000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>d7e5d81970ee</g:id>
-            <g:title>Adria Classica</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-classica-6/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Classica-1271106835-179672403554109.jpg?m=1796724539</g:image_link>
-            <g:price>9980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Adria</g:brand>
-            <g:mpn>WRR-471</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2007</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>5ec45ef5698c</g:id>
-            <g:title>Hobby 560</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-88/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-3676386182-179672513923713.jpg?m=1796729896</g:image_link>
-            <g:price>19950.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Hobby</g:brand>
-            <g:mpn>DFE-899</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2016</g:custom_label_1>
-    </item>
-    <item>
             <g:id>f7a41190ce3d</g:id>
             <g:title>Adria Twin</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -235,94 +143,20 @@
             <g:custom_label_2>210000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>5c5f50f24ba5</g:id>
-            <g:title>Hobby 460</g:title>
+            <g:id>667b663538d8</g:id>
+            <g:title>BMW Z4</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/hobby-460-33/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-460-2820681685-179674061932595.jpg?m=1796742214</g:image_link>
-            <g:price>17980.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/bmw-z4-3/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Henkiloauto-Avoauto-BMW-Z4-2520344647-179672412137507.jpg?m=1796730271</g:image_link>
+            <g:price>10490.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>Hobby</g:brand>
-            <g:mpn>DDH-982</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2014</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>a8dbcb4ea723</g:id>
-            <g:title>Cabby 620</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/cabby-620-17/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Keskiakseliperavaunu-DC-Cabby-620-2331109428-179672449649532.jpg?m=1796729815</g:image_link>
-            <g:price>21450.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Cabby</g:brand>
-            <g:mpn>DAI-435</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:brand>BMW</g:brand>
+            <g:mpn>EPS-268</g:mpn>
+            <g:product_type>Henkilöauto</g:product_type>
             <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2013</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>cb2c4137e280</g:id>
-            <g:title>Dethleffs C'Joy</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-cjoy-9/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Dethleffs-CJoy-2006219914-179672471165905.jpg?m=1796729856</g:image_link>
-            <g:price>20780.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Dethleffs</g:brand>
-            <g:mpn>DPB-302</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2022</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>7b7f76a2bac4</g:id>
-            <g:title>Poksi N126NT</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/poksi-n126nt-31/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Poksi-N126NT-2781700338-179672622448962.jpg?m=1796730351</g:image_link>
-            <g:price>9980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Poksi</g:brand>
-            <g:mpn>WPF-135</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2007</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>51b276ca66dc</g:id>
-            <g:title>Hobby 560</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-106/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-996507054-179758886810392.jpg?m=1797591742</g:image_link>
-            <g:price>19980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Hobby</g:brand>
-            <g:mpn>DDN-644</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2015</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>5f6b497e04ba</g:id>
-            <g:title>Bürstner Flipper</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/burstner-flipper/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Burstner-Flipper-1801256185-179672412138693.jpg?m=1796730232</g:image_link>
-            <g:price>11850.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Bürstner</g:brand>
-            <g:mpn>WRO-365</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2008</g:custom_label_1>
+            <g:custom_label_1>2005</g:custom_label_1>
+            <g:custom_label_2>184000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>fd61397571af</g:id>
@@ -341,6 +175,37 @@
             <g:custom_label_2>301000 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>df6f2d13924a</g:id>
+            <g:title>Hymer B544</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/hymer-b544-3/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Integroitu-Hymer-B544-1874193550-179672545439810.jpg?m=1796730036</g:image_link>
+            <g:price>16980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Hymer</g:brand>
+            <g:mpn>EIE-965</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>1997</g:custom_label_1>
+            <g:custom_label_2>179000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>4aa8e082d456</g:id>
+            <g:title>LMC Cas Familia</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/lmc-cas-familia/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-LMC-Cas-Familia-3592634387-179672615364779.jpg?m=1796730154</g:image_link>
+            <g:price>13880.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>LMC</g:brand>
+            <g:mpn>WTL-364</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2008</g:custom_label_1>
+    </item>
+    <item>
             <g:id>0c7f1361e29a</g:id>
             <g:title>Hobby 390</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -356,50 +221,124 @@
             <g:custom_label_1>2020</g:custom_label_1>
     </item>
     <item>
-            <g:id>7fce77d284b4</g:id>
-            <g:title>Fendt Platin</g:title>
+            <g:id>ff34ac91975b</g:id>
+            <g:title>Dethleffs Beduin</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/fendt-platin-7/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Fendt-Platin-1023826815-179672510927952.jpg?m=1796730252</g:image_link>
-            <g:price>11480.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-beduin-25/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Dethleffs-Beduin-198781322-179672510953520.jpg?m=1796730076</g:image_link>
+            <g:price>16950.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>Fendt</g:brand>
-            <g:mpn>WKM-854</g:mpn>
+            <g:brand>Dethleffs</g:brand>
+            <g:mpn>WYC-735</g:mpn>
             <g:product_type>Matkailuvaunu</g:product_type>
             <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2005</g:custom_label_1>
+            <g:custom_label_1>2011</g:custom_label_1>
     </item>
     <item>
-            <g:id>b14b070fac0b</g:id>
-            <g:title>Skoda Superb</g:title>
+            <g:id>8441328a22a7</g:id>
+            <g:title>Kabe Smaragd</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/skoda-superb-3/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Henkiloauto-Farmari-Skoda-Superb-1876000843-179672644023470.jpg?m=1796730432</g:image_link>
-            <g:price>8590.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Skoda</g:brand>
-            <g:mpn>LZT-168</g:mpn>
-            <g:product_type>Henkilöauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2012</g:custom_label_1>
-            <g:custom_label_2>187000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>28ee714e8e70</g:id>
-            <g:title>Kabe Royal</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-royal-98/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Royal-1232348417-179672595783180.jpg?m=1796729795</g:image_link>
-            <g:price>21480.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-smaragd-70/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Smaragd-713342618-179672567082954.jpg?m=1796730017</g:image_link>
+            <g:price>16980.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Kabe</g:brand>
-            <g:mpn>WTO-384</g:mpn>
+            <g:mpn>DON-117</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2008</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>f2d0fb2ae72e</g:id>
+            <g:title>Adria Adiva</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-adiva-9/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Matkailuperavaunu-SE-Adria-Adiva-3995547161-179672374078952.jpg?m=1796724512</g:image_link>
+            <g:price>19980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Adria</g:brand>
+            <g:mpn>DJP-859</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2018</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>e158842ff80d</g:id>
+            <g:title>Hobby 560</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-90/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-971983624-179672545473734.jpg?m=1796730056</g:image_link>
+            <g:price>16980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Hobby</g:brand>
+            <g:mpn>WZJ-524</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Vantaa</g:custom_label_0>
+            <g:custom_label_1>2012</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>fdb7db9ff0b0</g:id>
+            <g:title>Dethleffs Camper</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-camper-59/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Dethleffs-Camper-1168252424-179672470911972.jpg?m=1796729876</g:image_link>
+            <g:price>19980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Dethleffs</g:brand>
+            <g:mpn>DCN-749</g:mpn>
             <g:product_type>Matkailuvaunu</g:product_type>
             <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2008</g:custom_label_1>
+            <g:custom_label_1>2014</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>51b276ca66dc</g:id>
+            <g:title>Hobby 560</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-106/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-996507054-179758886810392.jpg?m=1797591742</g:image_link>
+            <g:price>19980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Hobby</g:brand>
+            <g:mpn>DDN-644</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2015</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>7cf8d72890e1</g:id>
+            <g:title>Knaus Eifelland</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/knaus-eifelland-13/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Knaus-Eifelland-3064370528-179672606645817.jpg?m=1796730310</g:image_link>
+            <g:price>9990.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Knaus</g:brand>
+            <g:mpn>WGN-266</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2002</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>e10e6933bccf</g:id>
+            <g:title>Solifer Artic</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/solifer-artic-43/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Solifer-Artic-3841104572-179672665942166.jpg?m=1796730193</g:image_link>
+            <g:price>12980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Solifer</g:brand>
+            <g:mpn>WLX-697</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2005</g:custom_label_1>
     </item>
     <item>
             <g:id>7316d75aa8c9</g:id>
@@ -418,34 +357,80 @@
             <g:custom_label_2>192000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>168a321abe10</g:id>
-            <g:title>Cabby 650</g:title>
+            <g:id>6fb3be89e455</g:id>
+            <g:title>Kabe Ametist</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/cabby-650-12/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Cabby-650-3623291023-179672449733620.jpg?m=1796729775</g:image_link>
-            <g:price>23550.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Cabby</g:brand>
-            <g:mpn>DBI-389</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2013</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>126f6916cbf1</g:id>
-            <g:title>Kabe Safir</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-safir-27/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Safir-3672332721-179672595767659.jpg?m=1796729996</g:image_link>
-            <g:price>18840.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-ametist-113/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Ametist-4086810484-179672587246876.jpg?m=1796730331</g:image_link>
+            <g:price>9980.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Kabe</g:brand>
-            <g:mpn>WNN-903</g:mpn>
+            <g:mpn>WBN-178</g:mpn>
             <g:product_type>Matkailuvaunu</g:product_type>
             <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2006</g:custom_label_1>
+            <g:custom_label_1>2000</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>cb2c4137e280</g:id>
+            <g:title>Dethleffs C'Joy</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-cjoy-9/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Dethleffs-CJoy-2006219914-179672471165905.jpg?m=1796729856</g:image_link>
+            <g:price>20780.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Dethleffs</g:brand>
+            <g:mpn>DPB-302</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2022</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>fad69cba97ec</g:id>
+            <g:title>Cabby 52</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/cabby-52-3/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Cabby-52-1698554671-179672449673691.jpg?m=1796729917</g:image_link>
+            <g:price>19850.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Cabby</g:brand>
+            <g:mpn>DSB-529</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2014</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>4a4a843c7227</g:id>
+            <g:title>Adria Adiva</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-adiva-11/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Adiva-3153709372-179672412194007.jpg?m=1796730118</g:image_link>
+            <g:price>14980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Adria</g:brand>
+            <g:mpn>WSP-774</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2008</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>b14b070fac0b</g:id>
+            <g:title>Skoda Superb</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/skoda-superb-3/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Henkiloauto-Farmari-Skoda-Superb-1876000843-179672644023470.jpg?m=1796730432</g:image_link>
+            <g:price>8590.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Skoda</g:brand>
+            <g:mpn>LZT-168</g:mpn>
+            <g:product_type>Henkilöauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2012</g:custom_label_1>
+            <g:custom_label_2>187000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>35e30f469fee</g:id>
@@ -464,65 +449,64 @@
             <g:custom_label_2>220000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>fdb7db9ff0b0</g:id>
-            <g:title>Dethleffs Camper</g:title>
+            <g:id>126f6916cbf1</g:id>
+            <g:title>Kabe Safir</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-camper-59/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Dethleffs-Camper-1168252424-179672470911972.jpg?m=1796729876</g:image_link>
-            <g:price>19980.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-safir-27/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Safir-3672332721-179672595767659.jpg?m=1796729996</g:image_link>
+            <g:price>18840.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>Dethleffs</g:brand>
-            <g:mpn>DCN-749</g:mpn>
+            <g:brand>Kabe</g:brand>
+            <g:mpn>WNN-903</g:mpn>
             <g:product_type>Matkailuvaunu</g:product_type>
             <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2014</g:custom_label_1>
+            <g:custom_label_1>2006</g:custom_label_1>
     </item>
     <item>
-            <g:id>ff34ac91975b</g:id>
-            <g:title>Dethleffs Beduin</g:title>
+            <g:id>a8dbcb4ea723</g:id>
+            <g:title>Cabby 620</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-beduin-25/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Dethleffs-Beduin-198781322-179672510953520.jpg?m=1796730076</g:image_link>
-            <g:price>16950.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Dethleffs</g:brand>
-            <g:mpn>WYC-735</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2011</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>fad69cba97ec</g:id>
-            <g:title>Cabby 52</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/cabby-52-3/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Cabby-52-1698554671-179672449673691.jpg?m=1796729917</g:image_link>
-            <g:price>19850.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/cabby-620-17/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Keskiakseliperavaunu-DC-Cabby-620-2331109428-179672449649532.jpg?m=1796729815</g:image_link>
+            <g:price>21450.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Cabby</g:brand>
-            <g:mpn>DSB-529</g:mpn>
+            <g:mpn>DAI-435</g:mpn>
             <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2014</g:custom_label_1>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2013</g:custom_label_1>
     </item>
     <item>
-            <g:id>df6f2d13924a</g:id>
-            <g:title>Hymer B544</g:title>
+            <g:id>5ec45ef5698c</g:id>
+            <g:title>Hobby 560</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/hymer-b544-3/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Integroitu-Hymer-B544-1874193550-179672545439810.jpg?m=1796730036</g:image_link>
-            <g:price>16980.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-88/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-3676386182-179672513923713.jpg?m=1796729896</g:image_link>
+            <g:price>19950.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>Hymer</g:brand>
-            <g:mpn>EIE-965</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
+            <g:brand>Hobby</g:brand>
+            <g:mpn>DFE-899</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
             <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>1997</g:custom_label_1>
-            <g:custom_label_2>179000 km</g:custom_label_2>
+            <g:custom_label_1>2016</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>168a321abe10</g:id>
+            <g:title>Cabby 650</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/cabby-650-12/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Cabby-650-3623291023-179672449733620.jpg?m=1796729775</g:image_link>
+            <g:price>23550.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Cabby</g:brand>
+            <g:mpn>DBI-389</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2013</g:custom_label_1>
     </item>
     <item>
             <g:id>3c0eb360cd64</g:id>
@@ -541,21 +525,6 @@
             <g:custom_label_2>186000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>868367152260</g:id>
-            <g:title>Hobby 650</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/hobby-650-33/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-650-2448309178-179672513924549.jpg?m=1796729958</g:image_link>
-            <g:price>19450.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Hobby</g:brand>
-            <g:mpn>DFA-851</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2013</g:custom_label_1>
-    </item>
-    <item>
             <g:id>236b7bfd8562</g:id>
             <g:title>Adria Adora</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -571,19 +540,35 @@
             <g:custom_label_1>2014</g:custom_label_1>
     </item>
     <item>
-            <g:id>5744dcf5b6bf</g:id>
-            <g:title>Kabe Ametist</g:title>
+            <g:id>28ee714e8e70</g:id>
+            <g:title>Kabe Royal</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-ametist-89/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Ametist-771708968-179672560956721.jpg?m=1796729732</g:image_link>
-            <g:price>24480.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-royal-98/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Royal-1232348417-179672595783180.jpg?m=1796729795</g:image_link>
+            <g:price>21480.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Kabe</g:brand>
-            <g:mpn>DAM-135</g:mpn>
+            <g:mpn>WTO-384</g:mpn>
             <g:product_type>Matkailuvaunu</g:product_type>
             <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2013</g:custom_label_1>
+            <g:custom_label_1>2008</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>b0b92ef96225</g:id>
+            <g:title>Bürstner Active T600</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/burstner-active-t600/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Burstner-Active-T600-2748864824-179672412016141.jpg?m=1796729978</g:image_link>
+            <g:price>18980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Bürstner</g:brand>
+            <g:mpn>RBY-174</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2001</g:custom_label_1>
+            <g:custom_label_2>148000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>c9da9d750b08</g:id>
@@ -601,21 +586,6 @@
             <g:custom_label_1>2017</g:custom_label_1>
     </item>
     <item>
-            <g:id>4a5a5c99bda2</g:id>
-            <g:title>Kabe Royal</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-royal-104/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Royal-4056374150-179672595780433.jpg?m=1796729710</g:image_link>
-            <g:price>24780.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kabe</g:brand>
-            <g:mpn>WXG-145</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2011</g:custom_label_1>
-    </item>
-    <item>
             <g:id>af417eae43f1</g:id>
             <g:title>Adria Aviva</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -631,6 +601,21 @@
             <g:custom_label_1>2025</g:custom_label_1>
     </item>
     <item>
+            <g:id>5744dcf5b6bf</g:id>
+            <g:title>Kabe Ametist</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-ametist-89/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Ametist-771708968-179672560956721.jpg?m=1796729732</g:image_link>
+            <g:price>24480.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kabe</g:brand>
+            <g:mpn>DAM-135</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2013</g:custom_label_1>
+    </item>
+    <item>
             <g:id>eaa3d3b6febd</g:id>
             <g:title>Adria Action</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -644,6 +629,21 @@
             <g:product_type>Matkailuvaunu</g:product_type>
             <g:custom_label_0>Turku</g:custom_label_0>
             <g:custom_label_1>2024</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>4a5a5c99bda2</g:id>
+            <g:title>Kabe Royal</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-royal-104/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Royal-4056374150-179672595780433.jpg?m=1796729710</g:image_link>
+            <g:price>24780.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kabe</g:brand>
+            <g:mpn>WXG-145</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2011</g:custom_label_1>
     </item>
     <item>
             <g:id>c1ff1b9ec11d</g:id>
@@ -678,6 +678,21 @@
             <g:custom_label_2>184000 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>33e79ff02460</g:id>
+            <g:title>Adria Action</g:title>
+            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/adria-action-13/ Muotovalio Action vaikkapa sähköauton tai hybridin perään Action vakiovarusteet: Truma 3004 + Trumavent.</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-action-15/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Action-4026872241-179672682358830.jpg?m=1796729610</g:image_link>
+            <g:price>26530.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Adria</g:brand>
+            <g:mpn>DVC-418</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2023</g:custom_label_1>
+    </item>
+    <item>
             <g:id>4862ff3a093b</g:id>
             <g:title>Hymer B544</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -709,21 +724,6 @@
             <g:custom_label_1>2021</g:custom_label_1>
     </item>
     <item>
-            <g:id>33e79ff02460</g:id>
-            <g:title>Adria Action</g:title>
-            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/adria-action-13/ Muotovalio Action vaikkapa sähköauton tai hybridin perään Action vakiovarusteet: Truma 3004 + Trumavent.</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-action-15/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Action-4026872241-179672682358830.jpg?m=1796729610</g:image_link>
-            <g:price>26530.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Adria</g:brand>
-            <g:mpn>DVC-418</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2023</g:custom_label_1>
-    </item>
-    <item>
             <g:id>ca6ea85875fc</g:id>
             <g:title>Adria Adora</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -739,68 +739,34 @@
             <g:custom_label_1>2020</g:custom_label_1>
     </item>
     <item>
-            <g:id>bb32c9f52db8</g:id>
-            <g:title>Knaus 650 Sky TI</g:title>
+            <g:id>683e4db336f4</g:id>
+            <g:title>Hobby 560</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/knaus-650-sky-ti/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Knaus-650-Sky-TI-4142449417-179672601819590.jpg?m=1796729549</g:image_link>
-            <g:price>29980.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-68/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-2563961485-179672528953212.jpg?m=1796729301</g:image_link>
+            <g:price>32980.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>Knaus</g:brand>
-            <g:mpn>SPZ-815</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2010</g:custom_label_1>
-            <g:custom_label_2>120000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>2da4afb518c0</g:id>
-            <g:title>Mc Louis SLOOP 1</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/mc-louis-sloop-1/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Mc-Louis-SLOOP-1-823908100-179674050859500.jpg?m=1796979730</g:image_link>
-            <g:price>29400.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Mc</g:brand>
-            <g:mpn>YGU-531</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2008</g:custom_label_1>
-            <g:custom_label_2>204000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>77c7e6d4ab5a</g:id>
-            <g:title>Giottiline Ilusion 690 SRL</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/giottiline-ilusion-690-srl/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Alkovi-Giottiline-Ilusion-690-SRL-2273794077-179734185817667.jpg?m=1797343337</g:image_link>
-            <g:price>29980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Giottiline</g:brand>
-            <g:mpn>YVP-420</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
+            <g:brand>Hobby</g:brand>
+            <g:mpn>DSI-109</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
             <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2010</g:custom_label_1>
-            <g:custom_label_2>150000 km</g:custom_label_2>
+            <g:custom_label_1>2023</g:custom_label_1>
     </item>
     <item>
-            <g:id>1a554621dac8</g:id>
-            <g:title>Dethleffs Fortero</g:title>
+            <g:id>4b25a8fbab8b</g:id>
+            <g:title>Hobby 560</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-fortero-13/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Alkovi-Dethleffs-Fortero-3618984985-179672471147523.jpg?m=1796729528</g:image_link>
-            <g:price>29980.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-102/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-1966877450-179672528853545.jpg?m=1796729507</g:image_link>
+            <g:price>29990.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>Dethleffs</g:brand>
-            <g:mpn>JIE-649</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2009</g:custom_label_1>
-            <g:custom_label_2>160000 km</g:custom_label_2>
+            <g:brand>Hobby</g:brand>
+            <g:mpn>DPZ-396</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Vantaa</g:custom_label_0>
+            <g:custom_label_1>2022</g:custom_label_1>
     </item>
     <item>
             <g:id>26d8389bf07d</g:id>
@@ -819,19 +785,51 @@
             <g:custom_label_2>120000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>d1b85b526b7c</g:id>
+            <g:id>1a554621dac8</g:id>
+            <g:title>Dethleffs Fortero</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-fortero-13/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Alkovi-Dethleffs-Fortero-3618984985-179672471147523.jpg?m=1796729528</g:image_link>
+            <g:price>29980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Dethleffs</g:brand>
+            <g:mpn>JIE-649</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2009</g:custom_label_1>
+            <g:custom_label_2>160000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>bb32c9f52db8</g:id>
+            <g:title>Knaus 650 Sky TI</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/knaus-650-sky-ti/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Knaus-650-Sky-TI-4142449417-179672601819590.jpg?m=1796729549</g:image_link>
+            <g:price>29980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Knaus</g:brand>
+            <g:mpn>SPZ-815</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2010</g:custom_label_1>
+            <g:custom_label_2>120000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>e0d2f2b67980</g:id>
             <g:title>Hobby 560</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-94/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-3372362047-179672528822112.jpg?m=1796729382</g:image_link>
-            <g:price>31980.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-98/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-3173263740-179672528883055.jpg?m=1796729339</g:image_link>
+            <g:price>32480.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Hobby</g:brand>
-            <g:mpn>DPN-354</g:mpn>
+            <g:mpn>DRP-611</g:mpn>
             <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2022</g:custom_label_1>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2021</g:custom_label_1>
     </item>
     <item>
             <g:id>b9fb4d091ee4</g:id>
@@ -850,19 +848,81 @@
             <g:custom_label_2>111000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>683e4db336f4</g:id>
+            <g:id>2da4afb518c0</g:id>
+            <g:title>Mc Louis SLOOP 1</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/mc-louis-sloop-1/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Mc-Louis-SLOOP-1-823908100-179674050859500.jpg?m=1796979730</g:image_link>
+            <g:price>29400.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Mc</g:brand>
+            <g:mpn>YGU-531</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2008</g:custom_label_1>
+            <g:custom_label_2>204000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>53d09cff3e2e</g:id>
+            <g:title>Kabe Smaragd</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-smaragd-72/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Smaragd-3722682521-179672573622958.jpg?m=1796729320</g:image_link>
+            <g:price>32780.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kabe</g:brand>
+            <g:mpn>DUZ-367</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2019</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>eede697f677d</g:id>
+            <g:title>Adria Adora</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-adora-123/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Adora-3950939898-179672403532918.jpg?m=1796729359</g:image_link>
+            <g:price>32450.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Adria</g:brand>
+            <g:mpn>DPJ-338</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2022</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>77c7e6d4ab5a</g:id>
+            <g:title>Giottiline Ilusion 690 SRL</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/giottiline-ilusion-690-srl/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Alkovi-Giottiline-Ilusion-690-SRL-2273794077-179734185817667.jpg?m=1797343337</g:image_link>
+            <g:price>29980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Giottiline</g:brand>
+            <g:mpn>YVP-420</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2010</g:custom_label_1>
+            <g:custom_label_2>150000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>d1b85b526b7c</g:id>
             <g:title>Hobby 560</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-68/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-2563961485-179672528953212.jpg?m=1796729301</g:image_link>
-            <g:price>32980.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-94/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-3372362047-179672528822112.jpg?m=1796729382</g:image_link>
+            <g:price>31980.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Hobby</g:brand>
-            <g:mpn>DSI-109</g:mpn>
+            <g:mpn>DPN-354</g:mpn>
             <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2023</g:custom_label_1>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2022</g:custom_label_1>
     </item>
     <item>
             <g:id>9ca620e34e4a</g:id>
@@ -881,36 +941,6 @@
             <g:custom_label_2>135000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>4b25a8fbab8b</g:id>
-            <g:title>Hobby 560</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-102/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-1966877450-179672528853545.jpg?m=1796729507</g:image_link>
-            <g:price>29990.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Hobby</g:brand>
-            <g:mpn>DPZ-396</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2022</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>e0d2f2b67980</g:id>
-            <g:title>Hobby 560</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/hobby-560-98/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Hobby-560-3173263740-179672528883055.jpg?m=1796729339</g:image_link>
-            <g:price>32480.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Hobby</g:brand>
-            <g:mpn>DRP-611</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2021</g:custom_label_1>
-    </item>
-    <item>
             <g:id>cba24db37739</g:id>
             <g:title>Adria Coral</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -927,19 +957,34 @@
             <g:custom_label_2>184500 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>eede697f677d</g:id>
+            <g:id>520e55385a74</g:id>
+            <g:title>Kabe Royal</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-royal-100/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Matkailuperavaunu-SE-Kabe-Royal-1372132018-179672595725570.jpg?m=1796729281</g:image_link>
+            <g:price>33450.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kabe</g:brand>
+            <g:mpn>WVL-504</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2017</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>09a422290e62</g:id>
             <g:title>Adria Adora</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-adora-123/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Adora-3950939898-179672403532918.jpg?m=1796729359</g:image_link>
-            <g:price>32450.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-adora-117/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Adora-1282392436-179672403563097.jpg?m=1796724383</g:image_link>
+            <g:price>32980.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Adria</g:brand>
-            <g:mpn>DPJ-338</g:mpn>
+            <g:mpn>DNJ-713</g:mpn>
             <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2022</g:custom_label_1>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2021</g:custom_label_1>
     </item>
     <item>
             <g:id>29eb2cda6068</g:id>
@@ -958,36 +1003,6 @@
             <g:custom_label_2>244000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>53d09cff3e2e</g:id>
-            <g:title>Kabe Smaragd</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-smaragd-72/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Smaragd-3722682521-179672573622958.jpg?m=1796729320</g:image_link>
-            <g:price>32780.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kabe</g:brand>
-            <g:mpn>DUZ-367</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2019</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>09a422290e62</g:id>
-            <g:title>Adria Adora</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-adora-117/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Adora-1282392436-179672403563097.jpg?m=1796724383</g:image_link>
-            <g:price>32980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Adria</g:brand>
-            <g:mpn>DNJ-713</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2021</g:custom_label_1>
-    </item>
-    <item>
             <g:id>b7641fbaf23f</g:id>
             <g:title>Kabe Smaragd</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1003,21 +1018,6 @@
             <g:custom_label_1>2020</g:custom_label_1>
     </item>
     <item>
-            <g:id>520e55385a74</g:id>
-            <g:title>Kabe Royal</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-royal-100/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Matkailuperavaunu-SE-Kabe-Royal-1372132018-179672595725570.jpg?m=1796729281</g:image_link>
-            <g:price>33450.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kabe</g:brand>
-            <g:mpn>WVL-504</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2017</g:custom_label_1>
-    </item>
-    <item>
             <g:id>7a752fae1558</g:id>
             <g:title>Kabe Royal</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1031,22 +1031,6 @@
             <g:product_type>Matkailuvaunu</g:product_type>
             <g:custom_label_0>Turenki</g:custom_label_0>
             <g:custom_label_1>2018</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>9654e8886e91</g:id>
-            <g:title>LMC Tourer 59</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/lmc-tourer-59-5/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-LMC-Tourer-59-612932733-179672615379180.jpg?m=1796729180</g:image_link>
-            <g:price>35950.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>LMC</g:brand>
-            <g:mpn>USG-306</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2011</g:custom_label_1>
-            <g:custom_label_2>135000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>268572c0ce37</g:id>
@@ -1065,6 +1049,22 @@
             <g:custom_label_2>159000 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>9654e8886e91</g:id>
+            <g:title>LMC Tourer 59</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/lmc-tourer-59-5/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-LMC-Tourer-59-612932733-179672615379180.jpg?m=1796729180</g:image_link>
+            <g:price>35950.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>LMC</g:brand>
+            <g:mpn>USG-306</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2011</g:custom_label_1>
+            <g:custom_label_2>135000 km</g:custom_label_2>
+    </item>
+    <item>
             <g:id>a56b8a9ae8c1</g:id>
             <g:title>Mc Louis 575</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1081,22 +1081,6 @@
             <g:custom_label_2>154000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>4bba91f4fd8a</g:id>
-            <g:title>Adria Twin 600 SP</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-twin-600-sp-13/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Adria-Twin-600-SP-812193243-179672403570358.jpg?m=1796729122</g:image_link>
-            <g:price>36980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Adria</g:brand>
-            <g:mpn>MLH-142</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2013</g:custom_label_1>
-            <g:custom_label_2>151000 km</g:custom_label_2>
-    </item>
-    <item>
             <g:id>8c9bb271c9ea</g:id>
             <g:title>Hymer VAN 562</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1111,6 +1095,38 @@
             <g:custom_label_0>Turku</g:custom_label_0>
             <g:custom_label_1>2008</g:custom_label_1>
             <g:custom_label_2>120000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>e18fb03ab66d</g:id>
+            <g:title>Dethleffs Advantage I6501</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-advantage-i6501/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Integroitu-Dethleffs-Advantage-I6501-4282049511-179672471150448.jpg?m=1796729141</g:image_link>
+            <g:price>36450.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Dethleffs</g:brand>
+            <g:mpn>HJI-752</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2007</g:custom_label_1>
+            <g:custom_label_2>102000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>4bba91f4fd8a</g:id>
+            <g:title>Adria Twin 600 SP</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-twin-600-sp-13/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Adria-Twin-600-SP-812193243-179672403570358.jpg?m=1796729122</g:image_link>
+            <g:price>36980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Adria</g:brand>
+            <g:mpn>MLH-142</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2013</g:custom_label_1>
+            <g:custom_label_2>151000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>a032a3bf27f4</g:id>
@@ -1144,22 +1160,6 @@
             <g:custom_label_2>147100 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>e18fb03ab66d</g:id>
-            <g:title>Dethleffs Advantage I6501</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-advantage-i6501/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Integroitu-Dethleffs-Advantage-I6501-4282049511-179672471150448.jpg?m=1796729141</g:image_link>
-            <g:price>36450.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Dethleffs</g:brand>
-            <g:mpn>HJI-752</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2007</g:custom_label_1>
-            <g:custom_label_2>102000 km</g:custom_label_2>
-    </item>
-    <item>
             <g:id>a96b0f85d5ff</g:id>
             <g:title>Hobby Maxia</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1175,20 +1175,19 @@
             <g:custom_label_1>2025</g:custom_label_1>
     </item>
     <item>
-            <g:id>de5c582ca216</g:id>
-            <g:title>Casa Car Ducato</g:title>
+            <g:id>a661e556472f</g:id>
+            <g:title>Kabe Classic</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/casa-car-ducato-11/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Casa-Car-Ducato-284616956-179672449717987.jpg?m=1796729043</g:image_link>
-            <g:price>38980.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-classic-31/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Classic-187628314-179672567016924.jpg?m=1796728983</g:image_link>
+            <g:price>39980.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>Casa</g:brand>
-            <g:mpn>BPZ-991</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2013</g:custom_label_1>
-            <g:custom_label_2>157000 km</g:custom_label_2>
+            <g:brand>Kabe</g:brand>
+            <g:mpn>DND-799</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2019</g:custom_label_1>
     </item>
     <item>
             <g:id>7edab9e869bf</g:id>
@@ -1204,21 +1203,6 @@
             <g:product_type>Matkailuvaunu</g:product_type>
             <g:custom_label_0>Turenki</g:custom_label_0>
             <g:custom_label_1>2025</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>ee29e652626b</g:id>
-            <g:title>Kabe Ametist</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-ametist-109/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Ametist-1873118771-179672573658490.jpg?m=1796728924</g:image_link>
-            <g:price>40890.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kabe</g:brand>
-            <g:mpn>DRL-998</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2022</g:custom_label_1>
     </item>
     <item>
             <g:id>93967e533c54</g:id>
@@ -1237,19 +1221,19 @@
             <g:custom_label_2>96000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>a661e556472f</g:id>
-            <g:title>Kabe Classic</g:title>
+            <g:id>f657ac3560b0</g:id>
+            <g:title>Adria Adora</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-classic-31/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Classic-187628314-179672567016924.jpg?m=1796728983</g:image_link>
-            <g:price>39980.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-adora-103/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Adora-838831388-179672374083630.jpg?m=1796724334</g:image_link>
+            <g:price>41700.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>Kabe</g:brand>
-            <g:mpn>DND-799</g:mpn>
+            <g:brand>Adria</g:brand>
+            <g:mpn>A26-607</g:mpn>
             <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2019</g:custom_label_1>
+            <g:custom_label_0>Vantaa</g:custom_label_0>
+            <g:custom_label_1>2026</g:custom_label_1>
     </item>
     <item>
             <g:id>9588d34843eb</g:id>
@@ -1267,6 +1251,52 @@
             <g:custom_label_1>2021</g:custom_label_1>
     </item>
     <item>
+            <g:id>ee29e652626b</g:id>
+            <g:title>Kabe Ametist</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-ametist-109/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Ametist-1873118771-179672573658490.jpg?m=1796728924</g:image_link>
+            <g:price>40890.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kabe</g:brand>
+            <g:mpn>DRL-998</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2022</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>de5c582ca216</g:id>
+            <g:title>Casa Car Ducato</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/casa-car-ducato-11/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Casa-Car-Ducato-284616956-179672449717987.jpg?m=1796729043</g:image_link>
+            <g:price>38980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Casa</g:brand>
+            <g:mpn>BPZ-991</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2013</g:custom_label_1>
+            <g:custom_label_2>157000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>ec46919e316d</g:id>
+            <g:title>Adria Alpina 663 HT</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-alpina-663-ht/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Alpina-663-HT-2491942030-179672403552609.jpg?m=1796728884</g:image_link>
+            <g:price>42990.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Adria</g:brand>
+            <g:mpn>DTS-170</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Vantaa</g:custom_label_0>
+            <g:custom_label_1>2024</g:custom_label_1>
+    </item>
+    <item>
             <g:id>8858f8f9e273</g:id>
             <g:title>Kabe Royal</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1280,6 +1310,36 @@
             <g:product_type>Matkailuvaunu</g:product_type>
             <g:custom_label_0>Turenki</g:custom_label_0>
             <g:custom_label_1>2019</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>611860fe06bb</g:id>
+            <g:title>Adria Adora</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-adora-109/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Matkailuperavaunu-SE-Adria-Adora-1959714568-179672390962525.jpg?m=1796724315</g:image_link>
+            <g:price>41990.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Adria</g:brand>
+            <g:mpn>DME-912</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2025</g:custom_label_1>
+    </item>
+    <item>
+            <g:id>82dab08e5736</g:id>
+            <g:title>Adria Adora</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-adora-76/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Adora-416693264-179672359369477.jpg?m=1796724259</g:image_link>
+            <g:price>43090.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Adria</g:brand>
+            <g:mpn>A25-151</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Vantaa</g:custom_label_0>
+            <g:custom_label_1>2025</g:custom_label_1>
     </item>
     <item>
             <g:id>921470378804</g:id>
@@ -1298,52 +1358,6 @@
             <g:custom_label_2>140000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>3c8fcbea4c81</g:id>
-            <g:title>Adria Coral 670 SL</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-coral-670-sl-5/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Adria-Coral-670-SL-3126805251-179672390921492.jpg?m=1796724276</g:image_link>
-            <g:price>42980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Adria</g:brand>
-            <g:mpn>JJG-504</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2013</g:custom_label_1>
-            <g:custom_label_2>189000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>611860fe06bb</g:id>
-            <g:title>Adria Adora</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-adora-109/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Matkailuperavaunu-SE-Adria-Adora-1959714568-179672390962525.jpg?m=1796724315</g:image_link>
-            <g:price>41990.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Adria</g:brand>
-            <g:mpn>DME-912</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2025</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>f657ac3560b0</g:id>
-            <g:title>Adria Adora</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-adora-103/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Adora-838831388-179672374083630.jpg?m=1796724334</g:image_link>
-            <g:price>41700.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Adria</g:brand>
-            <g:mpn>A26-607</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2026</g:custom_label_1>
-    </item>
-    <item>
             <g:id>106ff91c4142</g:id>
             <g:title>Dethleffs Globe4 - T6401</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1358,6 +1372,22 @@
             <g:custom_label_0>Turenki</g:custom_label_0>
             <g:custom_label_1>2012</g:custom_label_1>
             <g:custom_label_2>131000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>3c8fcbea4c81</g:id>
+            <g:title>Adria Coral 670 SL</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-coral-670-sl-5/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Adria-Coral-670-SL-3126805251-179672390921492.jpg?m=1796724276</g:image_link>
+            <g:price>42980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Adria</g:brand>
+            <g:mpn>JJG-504</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2013</g:custom_label_1>
+            <g:custom_label_2>189000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>2cc35de362f7</g:id>
@@ -1376,36 +1406,6 @@
             <g:custom_label_2>56000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>82dab08e5736</g:id>
-            <g:title>Adria Adora</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-adora-76/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Adora-416693264-179672359369477.jpg?m=1796724259</g:image_link>
-            <g:price>43090.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Adria</g:brand>
-            <g:mpn>A25-151</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2025</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>ec46919e316d</g:id>
-            <g:title>Adria Alpina 663 HT</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-alpina-663-ht/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Adria-Alpina-663-HT-2491942030-179672403552609.jpg?m=1796728884</g:image_link>
-            <g:price>42990.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Adria</g:brand>
-            <g:mpn>DTS-170</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2024</g:custom_label_1>
-    </item>
-    <item>
             <g:id>1d5ba72d86c9</g:id>
             <g:title>Dethleffs T 6501</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1420,38 +1420,6 @@
             <g:custom_label_0>Turku</g:custom_label_0>
             <g:custom_label_1>2011</g:custom_label_1>
             <g:custom_label_2>86000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>0aa5b77792e3</g:id>
-            <g:title>Hymer S</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/hymer-s/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Hymer-S-3512659639-179672553655658.jpg?m=1796728842</g:image_link>
-            <g:price>43500.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Hymer</g:brand>
-            <g:mpn>SPK-483</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2011</g:custom_label_1>
-            <g:custom_label_2>76000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>ddae6feb96d7</g:id>
-            <g:title>Pössl 2 WIN</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/possl-2-win-14/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Possl-2-WIN-2265205041-179672631895646.jpg?m=1796728822</g:image_link>
-            <g:price>43500.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Pössl</g:brand>
-            <g:mpn>MMT-669</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2016</g:custom_label_1>
-            <g:custom_label_2>39500 km</g:custom_label_2>
     </item>
     <item>
             <g:id>152e10dfc669</g:id>
@@ -1470,6 +1438,22 @@
             <g:custom_label_2>122000 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>ddae6feb96d7</g:id>
+            <g:title>Pössl 2 WIN</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/possl-2-win-14/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Possl-2-WIN-2265205041-179672631895646.jpg?m=1796728822</g:image_link>
+            <g:price>43500.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Pössl</g:brand>
+            <g:mpn>MMT-669</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2016</g:custom_label_1>
+            <g:custom_label_2>39500 km</g:custom_label_2>
+    </item>
+    <item>
             <g:id>e3891090c7fc</g:id>
             <g:title>Hymer T 614</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1484,21 +1468,6 @@
             <g:custom_label_0>Turenki</g:custom_label_0>
             <g:custom_label_1>2012</g:custom_label_1>
             <g:custom_label_2>105000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>e8a33b020d6a</g:id>
-            <g:title>Kabe Royal</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-royal-86/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Royal-1124857904-179672567030466.jpg?m=1796728741</g:image_link>
-            <g:price>45950.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kabe</g:brand>
-            <g:mpn>DON-847</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2021</g:custom_label_1>
     </item>
     <item>
             <g:id>fcf848d5cfed</g:id>
@@ -1517,20 +1486,35 @@
             <g:custom_label_2>97000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>f832495a0319</g:id>
-            <g:title>LMC H 577</g:title>
+            <g:id>0aa5b77792e3</g:id>
+            <g:title>Hymer S</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/lmc-h-577/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-LMC-H-577-661077300-179672615332208.jpg?m=1796728701</g:image_link>
-            <g:price>45980.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/hymer-s/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Hymer-S-3512659639-179672553655658.jpg?m=1796728842</g:image_link>
+            <g:price>43500.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>LMC</g:brand>
-            <g:mpn>FLE-804</g:mpn>
+            <g:brand>Hymer</g:brand>
+            <g:mpn>SPK-483</g:mpn>
             <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2014</g:custom_label_1>
-            <g:custom_label_2>86000 km</g:custom_label_2>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2011</g:custom_label_1>
+            <g:custom_label_2>76000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>e8a33b020d6a</g:id>
+            <g:title>Kabe Royal</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-royal-86/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Royal-1124857904-179672567030466.jpg?m=1796728741</g:image_link>
+            <g:price>45950.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kabe</g:brand>
+            <g:mpn>DON-847</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Vantaa</g:custom_label_0>
+            <g:custom_label_1>2021</g:custom_label_1>
     </item>
     <item>
             <g:id>f24e1b6fcab5</g:id>
@@ -1549,6 +1533,22 @@
             <g:custom_label_2>74000 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>f832495a0319</g:id>
+            <g:title>LMC H 577</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/lmc-h-577/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-LMC-H-577-661077300-179672615332208.jpg?m=1796728701</g:image_link>
+            <g:price>45980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>LMC</g:brand>
+            <g:mpn>FLE-804</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2014</g:custom_label_1>
+            <g:custom_label_2>86000 km</g:custom_label_2>
+    </item>
+    <item>
             <g:id>43d29de58497</g:id>
             <g:title>Dethleffs T 6701</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1563,38 +1563,6 @@
             <g:custom_label_0>Turku</g:custom_label_0>
             <g:custom_label_1>2014</g:custom_label_1>
             <g:custom_label_2>86000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>7a699168ed3d</g:id>
-            <g:title>Pössl 2WIN 600</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/possl-2win-600/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Possl-2WIN-600-456078143-179672631829961.jpg?m=1796728593</g:image_link>
-            <g:price>48980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Pössl</g:brand>
-            <g:mpn>NLL-341</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2019</g:custom_label_1>
-            <g:custom_label_2>76000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>b42927f7a3e5</g:id>
-            <g:title>Rapido V56 Adventure</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/rapido-v56-adventure/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Rapido-V56-Adventure-1980891709-179672631826727.jpg?m=1796728538</g:image_link>
-            <g:price>48980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Rapido</g:brand>
-            <g:mpn>CJV-755</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2015</g:custom_label_1>
-            <g:custom_label_2>92000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>b1e9f16de84e</g:id>
@@ -1613,22 +1581,6 @@
             <g:custom_label_2>225000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>1576bdf09f67</g:id>
-            <g:title>Dethleffs I 5871</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-i-5871/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Integroitu-Dethleffs-I-5871-3817235948-179672498359327.jpg?m=1796728633</g:image_link>
-            <g:price>47980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Dethleffs</g:brand>
-            <g:mpn>KRX-158</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2013</g:custom_label_1>
-            <g:custom_label_2>131000 km</g:custom_label_2>
-    </item>
-    <item>
             <g:id>261297895073</g:id>
             <g:title>Sunlight V60</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1643,6 +1595,22 @@
             <g:custom_label_0>Turku</g:custom_label_0>
             <g:custom_label_1>2019</g:custom_label_1>
             <g:custom_label_2>37000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>1576bdf09f67</g:id>
+            <g:title>Dethleffs I 5871</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-i-5871/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Integroitu-Dethleffs-I-5871-3817235948-179672498359327.jpg?m=1796728633</g:image_link>
+            <g:price>47980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Dethleffs</g:brand>
+            <g:mpn>KRX-158</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2013</g:custom_label_1>
+            <g:custom_label_2>131000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>df4a1a2cf048</g:id>
@@ -1661,6 +1629,37 @@
             <g:custom_label_2>43000 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>7a699168ed3d</g:id>
+            <g:title>Pössl 2WIN 600</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/possl-2win-600/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Possl-2WIN-600-456078143-179672631829961.jpg?m=1796728593</g:image_link>
+            <g:price>48980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Pössl</g:brand>
+            <g:mpn>NLL-341</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2019</g:custom_label_1>
+            <g:custom_label_2>76000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>1058ffaba5d7</g:id>
+            <g:title>Kabe Estate</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-estate-17/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Estate-562745228-179672587313779.jpg?m=1796728458</g:image_link>
+            <g:price>49900.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kabe</g:brand>
+            <g:mpn>K26-019</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Vantaa</g:custom_label_0>
+            <g:custom_label_1>2026</g:custom_label_1>
+    </item>
+    <item>
             <g:id>69df8cc082e4</g:id>
             <g:title>Dethleffs Globebus GT-T 001</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1675,6 +1674,22 @@
             <g:custom_label_0>Turenki</g:custom_label_0>
             <g:custom_label_1>2018</g:custom_label_1>
             <g:custom_label_2>100000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>b42927f7a3e5</g:id>
+            <g:title>Rapido V56 Adventure</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/rapido-v56-adventure/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Rapido-V56-Adventure-1980891709-179672631826727.jpg?m=1796728538</g:image_link>
+            <g:price>48980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Rapido</g:brand>
+            <g:mpn>CJV-755</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2015</g:custom_label_1>
+            <g:custom_label_2>92000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>b991675569c4</g:id>
@@ -1693,19 +1708,20 @@
             <g:custom_label_2>183200 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>1058ffaba5d7</g:id>
-            <g:title>Kabe Estate</g:title>
+            <g:id>30c390222d00</g:id>
+            <g:title>Pössl Summit 640</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-estate-17/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Estate-562745228-179672587313779.jpg?m=1796728458</g:image_link>
-            <g:price>49900.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/possl-summit-640-9/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Possl-Summit-640-2010146826-179672631836451.jpg?m=1796728438</g:image_link>
+            <g:price>49980.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>Kabe</g:brand>
-            <g:mpn>K26-019</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2026</g:custom_label_1>
+            <g:brand>Pössl</g:brand>
+            <g:mpn>USF-979</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2017</g:custom_label_1>
+            <g:custom_label_2>94000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>50e1761368eb</g:id>
@@ -1724,6 +1740,22 @@
             <g:custom_label_2>39000 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>7e45b3b0041c</g:id>
+            <g:title>Sunlight 600 CVE</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/sunlight-600-cve/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Sunlight-600-CVE-2679123830-179672669214842.jpg?m=1796728380</g:image_link>
+            <g:price>54980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Sunlight</g:brand>
+            <g:mpn>SRC-193</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2024</g:custom_label_1>
+            <g:custom_label_2>15000 km</g:custom_label_2>
+    </item>
+    <item>
             <g:id>2f29e59509fd</g:id>
             <g:title>Weinsberg Caratour 540 MQ</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1740,20 +1772,20 @@
             <g:custom_label_2>32000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>30c390222d00</g:id>
-            <g:title>Pössl Summit 640</g:title>
+            <g:id>9069ad3b2c0d</g:id>
+            <g:title>Weinsberg CaraBus</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/possl-summit-640-9/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Possl-Summit-640-2010146826-179672631836451.jpg?m=1796728438</g:image_link>
-            <g:price>49980.00 EUR</g:price>
+            <g:link>https://www.helsinkicaravan.fi/autot/weinsberg-carabus-28/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Weinsberg-CaraBus-1378268155-179672682362264.jpg?m=1796728400</g:image_link>
+            <g:price>53950.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>Pössl</g:brand>
-            <g:mpn>USF-979</g:mpn>
+            <g:brand>Weinsberg</g:brand>
+            <g:mpn>LPB-313</g:mpn>
             <g:product_type>Matkailuauto</g:product_type>
             <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2017</g:custom_label_1>
-            <g:custom_label_2>94000 km</g:custom_label_2>
+            <g:custom_label_1>2020</g:custom_label_1>
+            <g:custom_label_2>89000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>6f7c62e1efa6</g:id>
@@ -1788,54 +1820,6 @@
             <g:custom_label_2>62000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>e65c66b5e028</g:id>
-            <g:title>Adria Coral S 690 SC</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-coral-s-690-sc-3/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Adria-Coral-S-690-SC-3214115182-179672390996372.jpg?m=1796724195</g:image_link>
-            <g:price>55950.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Adria</g:brand>
-            <g:mpn>FMF-870</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2016</g:custom_label_1>
-            <g:custom_label_2>95000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>9069ad3b2c0d</g:id>
-            <g:title>Weinsberg CaraBus</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/weinsberg-carabus-28/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Weinsberg-CaraBus-1378268155-179672682362264.jpg?m=1796728400</g:image_link>
-            <g:price>53950.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Weinsberg</g:brand>
-            <g:mpn>LPB-313</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2020</g:custom_label_1>
-            <g:custom_label_2>89000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>7e45b3b0041c</g:id>
-            <g:title>Sunlight 600 CVE</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/sunlight-600-cve/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Sunlight-600-CVE-2679123830-179672669214842.jpg?m=1796728380</g:image_link>
-            <g:price>54980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Sunlight</g:brand>
-            <g:mpn>SRC-193</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2024</g:custom_label_1>
-            <g:custom_label_2>15000 km</g:custom_label_2>
-    </item>
-    <item>
             <g:id>e3da781cbc49</g:id>
             <g:title>Hobby Optima On Tour T65</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1852,6 +1836,22 @@
             <g:custom_label_2>86000 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>e65c66b5e028</g:id>
+            <g:title>Adria Coral S 690 SC</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-coral-s-690-sc-3/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Adria-Coral-S-690-SC-3214115182-179672390996372.jpg?m=1796724195</g:image_link>
+            <g:price>55950.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Adria</g:brand>
+            <g:mpn>FMF-870</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2016</g:custom_label_1>
+            <g:custom_label_2>95000 km</g:custom_label_2>
+    </item>
+    <item>
             <g:id>d31c1dbcd9c6</g:id>
             <g:title>Hobby Optima Ontour</g:title>
             <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/hobby-optima-ontour-4/ Kun koko perhe lähtee reissuun, tarvitaan tilaa, toimivia ratkaisuja ja mukavuutta! Tämä auto on juuri siihen tehty…</g:description>
@@ -1866,22 +1866,6 @@
             <g:custom_label_0>Vantaa</g:custom_label_0>
             <g:custom_label_1>2021</g:custom_label_1>
             <g:custom_label_2>61400 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>572639c6343f</g:id>
-            <g:title>Hymer B 660 SL</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/hymer-b-660-sl-3/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Integroitu-Hymer-B-660-1234661493-179682603981491.jpg?m=1796828606</g:image_link>
-            <g:price>56590.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Hymer</g:brand>
-            <g:mpn>LYV-930</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2010</g:custom_label_1>
-            <g:custom_label_2>115000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>31752101ea3e</g:id>
@@ -1916,6 +1900,22 @@
             <g:custom_label_2>70000 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>572639c6343f</g:id>
+            <g:title>Hymer B 660 SL</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/hymer-b-660-sl-3/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Integroitu-Hymer-B-660-1234661493-179682603981491.jpg?m=1796828606</g:image_link>
+            <g:price>56590.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Hymer</g:brand>
+            <g:mpn>LYV-930</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2010</g:custom_label_1>
+            <g:custom_label_2>115000 km</g:custom_label_2>
+    </item>
+    <item>
             <g:id>6532fe7fc174</g:id>
             <g:title>Adria Twin 640 SLB</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1930,38 +1930,6 @@
             <g:custom_label_0>Turenki</g:custom_label_0>
             <g:custom_label_1>2020</g:custom_label_1>
             <g:custom_label_2>106000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>19b4861f15f8</g:id>
-            <g:title>Weinsberg Caratour</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/weinsberg-caratour-2/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Weinsberg-Caratour-3857204156-179672682412612.jpg?m=1796728189</g:image_link>
-            <g:price>60980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Weinsberg</g:brand>
-            <g:mpn>FPE-863</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2022</g:custom_label_1>
-            <g:custom_label_2>47000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>0d2d59408eef</g:id>
-            <g:title>Eura Mobil Activa one 690</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/eura-mobil-activa-one-690/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Alkovi-Eura-Mobil-Activa-one-690-15821007-179672510929196.jpg?m=1796728260</g:image_link>
-            <g:price>58980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Eura</g:brand>
-            <g:mpn>CRM-826</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2023</g:custom_label_1>
-            <g:custom_label_2>70000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>26de79768002</g:id>
@@ -1980,6 +1948,38 @@
             <g:custom_label_2>58000 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>ab68c2d914a4</g:id>
+            <g:title>Sunlight T67</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/sunlight-t67-8/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Sunlight-T67-3251663761-179691406658113.jpg?m=1796914927</g:image_link>
+            <g:price>59980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Sunlight</g:brand>
+            <g:mpn>YLJ-726</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2022</g:custom_label_1>
+            <g:custom_label_2>48000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>0d2d59408eef</g:id>
+            <g:title>Eura Mobil Activa one 690</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/eura-mobil-activa-one-690/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Alkovi-Eura-Mobil-Activa-one-690-15821007-179672510929196.jpg?m=1796728260</g:image_link>
+            <g:price>58980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Eura</g:brand>
+            <g:mpn>CRM-826</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2023</g:custom_label_1>
+            <g:custom_label_2>70000 km</g:custom_label_2>
+    </item>
+    <item>
             <g:id>48593d14b77d</g:id>
             <g:title>Hobby Optima Ontour T65 HFL</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -1996,36 +1996,20 @@
             <g:custom_label_2>32000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>c62cb4b48226</g:id>
-            <g:title>Weinsberg Cara Bus 540</g:title>
-            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/weinsberg-cara-bus-540/ Myydään upeasti varusteltu ja erittäin siisti retkeilyauto seuraavalle seikkailijalle! Tämä yksilö on ollut edellisen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/weinsberg-cara-bus-540/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Weinsberg-Cara-Bus-540-1230834864-179672726138287.jpg?m=1796728149</g:image_link>
-            <g:price>61480.00 EUR</g:price>
+            <g:id>19b4861f15f8</g:id>
+            <g:title>Weinsberg Caratour</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/weinsberg-caratour-2/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Weinsberg-Caratour-3857204156-179672682412612.jpg?m=1796728189</g:image_link>
+            <g:price>60980.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Weinsberg</g:brand>
-            <g:mpn>XSK-690</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2024</g:custom_label_1>
-            <g:custom_label_2>50000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>ab68c2d914a4</g:id>
-            <g:title>Sunlight T67</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/sunlight-t67-8/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Sunlight-T67-3251663761-179691406658113.jpg?m=1796914927</g:image_link>
-            <g:price>59980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Sunlight</g:brand>
-            <g:mpn>YLJ-726</g:mpn>
+            <g:mpn>FPE-863</g:mpn>
             <g:product_type>Matkailuauto</g:product_type>
             <g:custom_label_0>Turenki</g:custom_label_0>
             <g:custom_label_1>2022</g:custom_label_1>
-            <g:custom_label_2>48000 km</g:custom_label_2>
+            <g:custom_label_2>47000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>88a713a583fc</g:id>
@@ -2059,6 +2043,22 @@
             <g:custom_label_2>23000 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>c62cb4b48226</g:id>
+            <g:title>Weinsberg Cara Bus 540</g:title>
+            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/weinsberg-cara-bus-540/ Myydään upeasti varusteltu ja erittäin siisti retkeilyauto seuraavalle seikkailijalle! Tämä yksilö on ollut edellisen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/weinsberg-cara-bus-540/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Weinsberg-Cara-Bus-540-1230834864-179672726138287.jpg?m=1796728149</g:image_link>
+            <g:price>61480.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Weinsberg</g:brand>
+            <g:mpn>XSK-690</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2024</g:custom_label_1>
+            <g:custom_label_2>50000 km</g:custom_label_2>
+    </item>
+    <item>
             <g:id>a43c48137a67</g:id>
             <g:title>Kabe Travelmaster</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -2073,53 +2073,6 @@
             <g:custom_label_0>Turenki</g:custom_label_0>
             <g:custom_label_1>2015</g:custom_label_1>
             <g:custom_label_2>77000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>4b1a710a990a</g:id>
-            <g:title>Kabe Royal</g:title>
-            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/kabe-royal-92/ Tässä on KABE, jossa on puitteet vähän pidemmällekin reissulle! Tyylikäs ja käytännöllinen pohjaratkaisu tarjoaa kunnolla…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-royal-92/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Royal-2416716232-179672714517890.jpg?m=1796728032</g:image_link>
-            <g:price>67980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kabe</g:brand>
-            <g:mpn>DJB-712</g:mpn>
-            <g:product_type>Matkailuvaunu</g:product_type>
-            <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2021</g:custom_label_1>
-    </item>
-    <item>
-            <g:id>d8b9c149c828</g:id>
-            <g:title>Dethleffs Just</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-just/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Dethleffs-Just-443452896-179672498310765.jpg?m=1796728070</g:image_link>
-            <g:price>64950.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Dethleffs</g:brand>
-            <g:mpn>MZE-220</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
-            <g:custom_label_1>2021</g:custom_label_1>
-            <g:custom_label_2>62000 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>6d639d6bffd5</g:id>
-            <g:title>Grand California 680</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/grand-california-680-2/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Grand-California-680-3577576412-179672510951489.jpg?m=1796728013</g:image_link>
-            <g:price>68980.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Grand</g:brand>
-            <g:mpn>MZK-406</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turku</g:custom_label_0>
-            <g:custom_label_1>2021</g:custom_label_1>
-            <g:custom_label_2>57000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>cb2465b957e9</g:id>
@@ -2138,6 +2091,21 @@
             <g:custom_label_2>21000 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>4b1a710a990a</g:id>
+            <g:title>Kabe Royal</g:title>
+            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/kabe-royal-92/ Tässä on KABE, jossa on puitteet vähän pidemmällekin reissulle! Tyylikäs ja käytännöllinen pohjaratkaisu tarjoaa kunnolla…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-royal-92/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuvaunu-Kabe-Royal-2416716232-179672714517890.jpg?m=1796728032</g:image_link>
+            <g:price>67980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kabe</g:brand>
+            <g:mpn>DJB-712</g:mpn>
+            <g:product_type>Matkailuvaunu</g:product_type>
+            <g:custom_label_0>Vantaa</g:custom_label_0>
+            <g:custom_label_1>2021</g:custom_label_1>
+    </item>
+    <item>
             <g:id>5327923ea879</g:id>
             <g:title>Kabe Royal</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -2153,20 +2121,20 @@
             <g:custom_label_1>2027</g:custom_label_1>
     </item>
     <item>
-            <g:id>f8be829cd7e6</g:id>
-            <g:title>Adria Matrix</g:title>
-            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/adria-matrix-61/ Kesän rientoihin ilmastoidulla Adrialla, johon majoittuu koko perhe! Nostovuode helpottaa arkea ja tuplailmastointi pitää…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/adria-matrix-61/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Adria-Matrix-3570792323-179672693275319.jpg?m=1796727973</g:image_link>
-            <g:price>69980.00 EUR</g:price>
+            <g:id>d8b9c149c828</g:id>
+            <g:title>Dethleffs Just</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/dethleffs-just/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Dethleffs-Just-443452896-179672498310765.jpg?m=1796728070</g:image_link>
+            <g:price>64950.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>Adria</g:brand>
-            <g:mpn>OZO-704</g:mpn>
+            <g:brand>Dethleffs</g:brand>
+            <g:mpn>MZE-220</g:mpn>
             <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2023</g:custom_label_1>
-            <g:custom_label_2>102000 km</g:custom_label_2>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2021</g:custom_label_1>
+            <g:custom_label_2>62000 km</g:custom_label_2>
     </item>
     <item>
             <g:id>876c57f872d4</g:id>
@@ -2185,36 +2153,36 @@
             <g:custom_label_2>26000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>ab2323baf767</g:id>
-            <g:title>Kabe Affinity ONE</g:title>
-            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/kabe-affinity-one/ Syysnäyttelytarjous! Tähän ajoneuvoon laaja OMAVARAISUUSPAKETTI OFF-GRID Premium kaupanpäälle (arvo 3 550 €) + 8 000€…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-affinity-one/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Kabe-Affinity-ONE-3695602098-179672714597255.jpg?m=1796727898</g:image_link>
-            <g:price>99850.00 EUR</g:price>
+            <g:id>f8be829cd7e6</g:id>
+            <g:title>Adria Matrix</g:title>
+            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/adria-matrix-61/ Kesän rientoihin ilmastoidulla Adrialla, johon majoittuu koko perhe! Nostovuode helpottaa arkea ja tuplailmastointi pitää…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/adria-matrix-61/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Adria-Matrix-3570792323-179672693275319.jpg?m=1796727973</g:image_link>
+            <g:price>69980.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
-            <g:brand>Kabe</g:brand>
-            <g:mpn>AF25-085</g:mpn>
+            <g:brand>Adria</g:brand>
+            <g:mpn>OZO-704</g:mpn>
             <g:product_type>Matkailuauto</g:product_type>
             <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2025</g:custom_label_1>
-            <g:custom_label_2>0 km</g:custom_label_2>
+            <g:custom_label_1>2023</g:custom_label_1>
+            <g:custom_label_2>102000 km</g:custom_label_2>
     </item>
     <item>
-            <g:id>b3fa7bd43120</g:id>
-            <g:title>Kabe Affinity Duo M</g:title>
-            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/kabe-affinity-duo-m-2/ Syysnäyttelytarjous! Tähän ajoneuvoon laaja OMAVARAISUUSPAKETTI OFF-GRID Premium kaupanpäälle (arvo 3 550 €). Voimassa 3.</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-affinity-duo-m-2/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Kabe-Affinity-Duo-M-2538277817-179672714588725.jpg?m=1796727856</g:image_link>
-            <g:price>114950.00 EUR</g:price>
+            <g:id>67a6f7e2c1fd</g:id>
+            <g:title>Kabe Affinity Three</g:title>
+            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/kabe-affinity-three/ Säästä ajamattomasta esittelymallista nyt lähes 8 000€! Huipputyylikäs Affinity vaativaankin makuun!</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-affinity-three/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Kabe-Affinity-Three-3531233709-179672693299706.jpg?m=1796727877</g:image_link>
+            <g:price>99950.00 EUR</g:price>
             <g:availability>in stock</g:availability>
             <g:condition>new</g:condition>
             <g:brand>Kabe</g:brand>
-            <g:mpn>CRU-844</g:mpn>
+            <g:mpn>2Z13764</g:mpn>
             <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_0>Vantaa</g:custom_label_0>
             <g:custom_label_1>2024</g:custom_label_1>
-            <g:custom_label_2>6000 km</g:custom_label_2>
+            <g:custom_label_2>0 km</g:custom_label_2>
     </item>
     <item>
             <g:id>4341e710425f</g:id>
@@ -2233,6 +2201,38 @@
             <g:custom_label_2>7300 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>6d639d6bffd5</g:id>
+            <g:title>Grand California 680</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/grand-california-680-2/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Grand-California-680-3577576412-179672510951489.jpg?m=1796728013</g:image_link>
+            <g:price>68980.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Grand</g:brand>
+            <g:mpn>MZK-406</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turku</g:custom_label_0>
+            <g:custom_label_1>2021</g:custom_label_1>
+            <g:custom_label_2>57000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>b3fa7bd43120</g:id>
+            <g:title>Kabe Affinity Duo M</g:title>
+            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/kabe-affinity-duo-m-2/ Syysnäyttelytarjous! Tähän ajoneuvoon laaja OMAVARAISUUSPAKETTI OFF-GRID Premium kaupanpäälle (arvo 3 550 €). Voimassa 3.</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-affinity-duo-m-2/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Kabe-Affinity-Duo-M-2538277817-179672714588725.jpg?m=1796727856</g:image_link>
+            <g:price>114950.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kabe</g:brand>
+            <g:mpn>CRU-844</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Turenki</g:custom_label_0>
+            <g:custom_label_1>2024</g:custom_label_1>
+            <g:custom_label_2>6000 km</g:custom_label_2>
+    </item>
+    <item>
             <g:id>7a219e08f184</g:id>
             <g:title>Kabe Van Travelmaster 690LB</g:title>
             <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
@@ -2249,6 +2249,22 @@
             <g:custom_label_2>110500 km</g:custom_label_2>
     </item>
     <item>
+            <g:id>ab2323baf767</g:id>
+            <g:title>Kabe Affinity ONE</g:title>
+            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/kabe-affinity-one/ Syysnäyttelytarjous! Tähän ajoneuvoon laaja OMAVARAISUUSPAKETTI OFF-GRID Premium kaupanpäälle (arvo 3 550 €) + 8 000€…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-affinity-one/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Kabe-Affinity-ONE-3695602098-179672714597255.jpg?m=1796727898</g:image_link>
+            <g:price>99850.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kabe</g:brand>
+            <g:mpn>AF25-085</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Vantaa</g:custom_label_0>
+            <g:custom_label_1>2025</g:custom_label_1>
+            <g:custom_label_2>0 km</g:custom_label_2>
+    </item>
+    <item>
             <g:id>764d51fe6e8e</g:id>
             <g:title>Kabe Affinity Duo M</g:title>
             <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/kabe-affinity-duo-m/ Helsinki Caravan 50 v -juhlatarjous! Tähän ajoneuvoon laaja OMAVARAISUUSPAKETTI OFF-GRID Premium kaupanpäälle (arvo 3 550 €).</g:description>
@@ -2259,22 +2275,6 @@
             <g:condition>new</g:condition>
             <g:brand>Kabe</g:brand>
             <g:mpn>GRS-254</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2024</g:custom_label_1>
-            <g:custom_label_2>0 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>67a6f7e2c1fd</g:id>
-            <g:title>Kabe Affinity Three</g:title>
-            <g:description>Katso kuvat ja lisätiedot: https://www.miseva.fi/autot/kabe-affinity-three/ Säästä ajamattomasta esittelymallista nyt lähes 8 000€! Huipputyylikäs Affinity vaativaankin makuun!</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-affinity-three/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Retkeilyauto-Kabe-Affinity-Three-3531233709-179672693299706.jpg?m=1796727877</g:image_link>
-            <g:price>99950.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kabe</g:brand>
-            <g:mpn>2Z13764</g:mpn>
             <g:product_type>Matkailuauto</g:product_type>
             <g:custom_label_0>Vantaa</g:custom_label_0>
             <g:custom_label_1>2024</g:custom_label_1>
@@ -2294,22 +2294,6 @@
             <g:product_type>Matkailuauto</g:product_type>
             <g:custom_label_0>Vantaa</g:custom_label_0>
             <g:custom_label_1>2026</g:custom_label_1>
-            <g:custom_label_2>0 km</g:custom_label_2>
-    </item>
-    <item>
-            <g:id>385543851bcd</g:id>
-            <g:title>Kabe Classic</g:title>
-            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
-            <g:link>https://www.helsinkicaravan.fi/autot/kabe-classic-29/</g:link>
-            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Kabe-Classic-2756831957-179672587210884.jpg?m=1796727727</g:image_link>
-            <g:price>137790.00 EUR</g:price>
-            <g:availability>in stock</g:availability>
-            <g:condition>new</g:condition>
-            <g:brand>Kabe</g:brand>
-            <g:mpn>K27-055</g:mpn>
-            <g:product_type>Matkailuauto</g:product_type>
-            <g:custom_label_0>Vantaa</g:custom_label_0>
-            <g:custom_label_1>2027</g:custom_label_1>
             <g:custom_label_2>0 km</g:custom_label_2>
     </item>
     <item>
@@ -2343,6 +2327,22 @@
             <g:custom_label_0>Turenki</g:custom_label_0>
             <g:custom_label_1>2025</g:custom_label_1>
             <g:custom_label_2>20000 km</g:custom_label_2>
+    </item>
+    <item>
+            <g:id>385543851bcd</g:id>
+            <g:title>Kabe Classic</g:title>
+            <g:description>Jouluksi kotiin! Kotiintoimitus kaupan päälle 300 km saakka tai vaihtoehtoisesti 500 € reissurahaa matkaan. Rahoituskorko 3,99 %* joulukuun loppuun! Pyydä tarjous! Enemmän vapautta harrastamiseen…</g:description>
+            <g:link>https://www.helsinkicaravan.fi/autot/kabe-classic-29/</g:link>
+            <g:image_link>https://cdn.miseva.fi/miseva-Matkailuauto-Puoli-integroitu-Kabe-Classic-2756831957-179672587210884.jpg?m=1796727727</g:image_link>
+            <g:price>137790.00 EUR</g:price>
+            <g:availability>in stock</g:availability>
+            <g:condition>new</g:condition>
+            <g:brand>Kabe</g:brand>
+            <g:mpn>K27-055</g:mpn>
+            <g:product_type>Matkailuauto</g:product_type>
+            <g:custom_label_0>Vantaa</g:custom_label_0>
+            <g:custom_label_1>2027</g:custom_label_1>
+            <g:custom_label_2>0 km</g:custom_label_2>
     </item>
   </channel>
 </rss>
