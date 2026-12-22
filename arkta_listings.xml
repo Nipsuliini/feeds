@@ -1,58 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <listings>
-  <!-- Generated: 2026-12-21T01:04:50Z | 118 listings -->
-  <listing>
-    <home_listing_id>ta1654</home_listing_id>
-    <name>1h, 26 m² · Lamminpää, Tampere</name>
-    <availability>for_sale</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/hilla/ta1654/</url>
-    <price>129000 EUR</price>
-    <sales_price>33447 EUR</sales_price>
-    <property_type>apartment</property_type>
-    <num_rooms>1</num_rooms>
-    <rooms_label>1h</rooms_label>
-    <area_size>26</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2024</year_built>
-    <first_seen>2026-09-24</first_seen>
-    <description>Velaton 129 000 € · Etu 13 000 € · päättyy 23.12.</description>
-    <company_name>As Oy Tampereen Lamminpään Hilla C107</company_name>
-    <neighborhood>Lamminpää</neighborhood>
-    <location>Lamminpää, Tampere</location>
-    <room_type>1h+kt</room_type>
-    <original_price>142000 EUR</original_price>
-    <campaign_discount>13000 EUR</campaign_discount>
-    <campaign_end>2026-12-23</campaign_end>
-    <highlights>Ylin kerros · Lasitettu parveke · Avarat näkymät</highlights>
-    <highlight_1>Ylin kerros</highlight_1>
-    <highlight_2>Lasitettu parveke</highlight_2>
-    <highlight_3>Avarat näkymät</highlight_3>
-    <custom_label_0>Hilla</custom_label_0>
-    <custom_label_1>Pirkanmaa</custom_label_1>
-    <custom_label_2>kyllä</custom_label_2>
-    <custom_label_3>alle 200k</custom_label_3>
-    <custom_label_4>valmis</custom_label_4>
-    <address>
-      <component name="addr1">Nauhatehtaanraitti 25 C107</component>
-      <component name="city">Tampere</component>
-      <component name="region">Pirkanmaa</component>
-      <component name="postal_code">33420</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20240508092820_081674_p1026397.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20240508092815_908942_p1026394.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20240508092812_264848_p1026393.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20240508092823_996470_p1026398.jpg</url>
-    </image>
-  </listing>
+  <!-- Generated: 2026-12-22T03:12:19Z | 120 listings -->
   <listing>
     <home_listing_id>ta1164</home_listing_id>
     <name>2h, 42,5 m² · Tikkurila, Vantaa</name>
@@ -867,9 +815,61 @@
     </image>
   </listing>
   <listing>
+    <home_listing_id>ta1654</home_listing_id>
+    <name>1h, 26 m² · Lamminpää, Tampere</name>
+    <availability>for_sale</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/hilla/ta1654/</url>
+    <price>129000 EUR</price>
+    <sales_price>33447 EUR</sales_price>
+    <property_type>apartment</property_type>
+    <num_rooms>1</num_rooms>
+    <rooms_label>1h</rooms_label>
+    <area_size>26</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2024</year_built>
+    <first_seen>2026-09-24</first_seen>
+    <description>Velaton 129 000 € · Etu 13 000 € · päättyy 23.12.</description>
+    <company_name>As Oy Tampereen Lamminpään Hilla C107</company_name>
+    <neighborhood>Lamminpää</neighborhood>
+    <location>Lamminpää, Tampere</location>
+    <room_type>1h+kt</room_type>
+    <original_price>142000 EUR</original_price>
+    <campaign_discount>13000 EUR</campaign_discount>
+    <campaign_end>2026-12-23</campaign_end>
+    <highlights>Ylin kerros · Lasitettu parveke · Avarat näkymät</highlights>
+    <highlight_1>Ylin kerros</highlight_1>
+    <highlight_2>Lasitettu parveke</highlight_2>
+    <highlight_3>Avarat näkymät</highlight_3>
+    <custom_label_0>Hilla</custom_label_0>
+    <custom_label_1>Pirkanmaa</custom_label_1>
+    <custom_label_2>kyllä</custom_label_2>
+    <custom_label_3>alle 200k</custom_label_3>
+    <custom_label_4>valmis</custom_label_4>
+    <address>
+      <component name="addr1">Nauhatehtaanraitti 25 C107</component>
+      <component name="city">Tampere</component>
+      <component name="region">Pirkanmaa</component>
+      <component name="postal_code">33420</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20240508092820_081674_p1026397.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20240508092815_908942_p1026394.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20240508092812_264848_p1026393.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20240508092823_996470_p1026398.jpg</url>
+    </image>
+  </listing>
+  <listing>
     <home_listing_id>ta1909</home_listing_id>
     <name>2h, 35,5 m² · Ilokkaanpuisto, Tampere</name>
-    <availability>for_sale</availability>
+    <availability>sale_pending</availability>
     <listing_type>for_sale_by_agent</listing_type>
     <url>https://www.arkta.fi/asunnot/auringonpaiste/ta1909/</url>
     <price>156800 EUR</price>
@@ -1592,170 +1592,6 @@
     </image>
   </listing>
   <listing>
-    <home_listing_id>ta2331</home_listing_id>
-    <name>4h, 109,5 m² · Vatiala, Kangasala</name>
-    <availability>sale_pending</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/villavalo/ta2331/</url>
-    <price>379000 EUR</price>
-    <sales_price>151567 EUR</sales_price>
-    <property_type>house</property_type>
-    <num_beds>3</num_beds>
-    <num_rooms>4</num_rooms>
-    <rooms_label>4h</rooms_label>
-    <area_size>109</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2028</year_built>
-    <first_seen>2026-09-24</first_seen>
-    <description>Velaton 379 000 €</description>
-    <company_name>As Oy Kangasalan Villa Valo A5</company_name>
-    <neighborhood>Vatiala</neighborhood>
-    <location>Vatiala, Kangasala</location>
-    <room_type>4h+k+s</room_type>
-    <highlights>Päätyhuoneisto · Vaatehuone</highlights>
-    <highlight_1>Päätyhuoneisto</highlight_1>
-    <highlight_2>Vaatehuone</highlight_2>
-    <custom_label_0>Villa Valo</custom_label_0>
-    <custom_label_1>Pirkanmaa</custom_label_1>
-    <custom_label_2>ei</custom_label_2>
-    <custom_label_3>300-400k</custom_label_3>
-    <custom_label_4>valmistuu 2028</custom_label_4>
-    <address>
-      <component name="addr1">Varikontie 12 A5</component>
-      <component name="city">Kangasala</component>
-      <component name="region">Pirkanmaa</component>
-      <component name="postal_code">36240</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250526141035_517860_a5__b6__c16.png</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082102_532965_arkta_villa_valo_keittio_web_vesileima.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082106_840487_arkta_villa_valo_olohuone_web_vesileima.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082058_034468_250207_sisakuva_ilman_leluja_web_vesileima.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082112_874056_arkta_villa_valo_kylpyhuone_web_vesileima.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082104_714183_arkta_villa_valo_makuuhuone_web_vesileima.jpg</url>
-    </image>
-  </listing>
-  <listing>
-    <home_listing_id>ta2332</home_listing_id>
-    <name>5h, 109,5 m² · Vatiala, Kangasala</name>
-    <availability>sale_pending</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/villavalo/ta2332/</url>
-    <price>379000 EUR</price>
-    <sales_price>151567 EUR</sales_price>
-    <property_type>house</property_type>
-    <num_beds>4</num_beds>
-    <num_rooms>5</num_rooms>
-    <rooms_label>5h</rooms_label>
-    <area_size>109</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2028</year_built>
-    <first_seen>2026-09-24</first_seen>
-    <description>Velaton 379 000 €</description>
-    <company_name>As Oy Kangasalan Villa Valo B6</company_name>
-    <neighborhood>Vatiala</neighborhood>
-    <location>Vatiala, Kangasala</location>
-    <room_type>5h+k+s</room_type>
-    <highlights>Päätyhuoneisto · Vaatehuone</highlights>
-    <highlight_1>Päätyhuoneisto</highlight_1>
-    <highlight_2>Vaatehuone</highlight_2>
-    <custom_label_0>Villa Valo</custom_label_0>
-    <custom_label_1>Pirkanmaa</custom_label_1>
-    <custom_label_2>ei</custom_label_2>
-    <custom_label_3>300-400k</custom_label_3>
-    <custom_label_4>valmistuu 2028</custom_label_4>
-    <address>
-      <component name="addr1">Varikontie 12 B6</component>
-      <component name="city">Kangasala</component>
-      <component name="region">Pirkanmaa</component>
-      <component name="postal_code">36240</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250526141102_060065_a5__b6__c16.png</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082102_532965_arkta_villa_valo_keittio_web_vesileima.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082106_840487_arkta_villa_valo_olohuone_web_vesileima.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082058_034468_250207_sisakuva_ilman_leluja_web_vesileima.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082112_874056_arkta_villa_valo_kylpyhuone_web_vesileima.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082104_714183_arkta_villa_valo_makuuhuone_web_vesileima.jpg</url>
-    </image>
-  </listing>
-  <listing>
-    <home_listing_id>ta2333</home_listing_id>
-    <name>4h, 96,5 m² · Vatiala, Kangasala</name>
-    <availability>sale_pending</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/villavalo/ta2333/</url>
-    <price>349000 EUR</price>
-    <sales_price>139623 EUR</sales_price>
-    <property_type>house</property_type>
-    <num_beds>3</num_beds>
-    <num_rooms>4</num_rooms>
-    <rooms_label>4h</rooms_label>
-    <area_size>96</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2028</year_built>
-    <first_seen>2026-09-24</first_seen>
-    <description>Velaton 349 000 €</description>
-    <company_name>As Oy Kangasalan Villa Valo B7</company_name>
-    <neighborhood>Vatiala</neighborhood>
-    <location>Vatiala, Kangasala</location>
-    <room_type>4h+k+s</room_type>
-    <highlights>Vaatehuone</highlights>
-    <highlight_1>Vaatehuone</highlight_1>
-    <custom_label_0>Villa Valo</custom_label_0>
-    <custom_label_1>Pirkanmaa</custom_label_1>
-    <custom_label_2>ei</custom_label_2>
-    <custom_label_3>300-400k</custom_label_3>
-    <custom_label_4>valmistuu 2028</custom_label_4>
-    <address>
-      <component name="addr1">Varikontie 12 B7</component>
-      <component name="city">Kangasala</component>
-      <component name="region">Pirkanmaa</component>
-      <component name="postal_code">36240</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250526141135_117053_b7__b8__c13__c14__c15.png</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082102_532965_arkta_villa_valo_keittio_web_vesileima.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082106_840487_arkta_villa_valo_olohuone_web_vesileima.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082058_034468_250207_sisakuva_ilman_leluja_web_vesileima.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082112_874056_arkta_villa_valo_kylpyhuone_web_vesileima.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082104_714183_arkta_villa_valo_makuuhuone_web_vesileima.jpg</url>
-    </image>
-  </listing>
-  <listing>
     <home_listing_id>b28</home_listing_id>
     <name>4h, 92 m² · Oulunkylä, Helsinki</name>
     <availability>for_sale</availability>
@@ -2274,6 +2110,116 @@
     </image>
   </listing>
   <listing>
+    <home_listing_id>ta2332</home_listing_id>
+    <name>5h, 109,5 m² · Vatiala, Kangasala</name>
+    <availability>sale_pending</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/villavalo/ta2332/</url>
+    <price>379000 EUR</price>
+    <sales_price>151567 EUR</sales_price>
+    <property_type>house</property_type>
+    <num_beds>4</num_beds>
+    <num_rooms>5</num_rooms>
+    <rooms_label>5h</rooms_label>
+    <area_size>109</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2028</year_built>
+    <first_seen>2026-09-24</first_seen>
+    <description>Velaton 379 000 €</description>
+    <company_name>As Oy Kangasalan Villa Valo B6</company_name>
+    <neighborhood>Vatiala</neighborhood>
+    <location>Vatiala, Kangasala</location>
+    <room_type>5h+k+s</room_type>
+    <highlights>Päätyhuoneisto · Vaatehuone</highlights>
+    <highlight_1>Päätyhuoneisto</highlight_1>
+    <highlight_2>Vaatehuone</highlight_2>
+    <custom_label_0>Villa Valo</custom_label_0>
+    <custom_label_1>Pirkanmaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>300-400k</custom_label_3>
+    <custom_label_4>valmistuu 2028</custom_label_4>
+    <address>
+      <component name="addr1">Varikontie 12 B6</component>
+      <component name="city">Kangasala</component>
+      <component name="region">Pirkanmaa</component>
+      <component name="postal_code">36240</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250526141102_060065_a5__b6__c16.png</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082102_532965_arkta_villa_valo_keittio_web_vesileima.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082106_840487_arkta_villa_valo_olohuone_web_vesileima.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082058_034468_250207_sisakuva_ilman_leluja_web_vesileima.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082112_874056_arkta_villa_valo_kylpyhuone_web_vesileima.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082104_714183_arkta_villa_valo_makuuhuone_web_vesileima.jpg</url>
+    </image>
+  </listing>
+  <listing>
+    <home_listing_id>ta2331</home_listing_id>
+    <name>4h, 109,5 m² · Vatiala, Kangasala</name>
+    <availability>sale_pending</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/villavalo/ta2331/</url>
+    <price>379000 EUR</price>
+    <sales_price>151567 EUR</sales_price>
+    <property_type>house</property_type>
+    <num_beds>3</num_beds>
+    <num_rooms>4</num_rooms>
+    <rooms_label>4h</rooms_label>
+    <area_size>109</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2028</year_built>
+    <first_seen>2026-09-24</first_seen>
+    <description>Velaton 379 000 €</description>
+    <company_name>As Oy Kangasalan Villa Valo A5</company_name>
+    <neighborhood>Vatiala</neighborhood>
+    <location>Vatiala, Kangasala</location>
+    <room_type>4h+k+s</room_type>
+    <highlights>Päätyhuoneisto · Vaatehuone</highlights>
+    <highlight_1>Päätyhuoneisto</highlight_1>
+    <highlight_2>Vaatehuone</highlight_2>
+    <custom_label_0>Villa Valo</custom_label_0>
+    <custom_label_1>Pirkanmaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>300-400k</custom_label_3>
+    <custom_label_4>valmistuu 2028</custom_label_4>
+    <address>
+      <component name="addr1">Varikontie 12 A5</component>
+      <component name="city">Kangasala</component>
+      <component name="region">Pirkanmaa</component>
+      <component name="postal_code">36240</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250526141035_517860_a5__b6__c16.png</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082102_532965_arkta_villa_valo_keittio_web_vesileima.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082106_840487_arkta_villa_valo_olohuone_web_vesileima.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082058_034468_250207_sisakuva_ilman_leluja_web_vesileima.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082112_874056_arkta_villa_valo_kylpyhuone_web_vesileima.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082104_714183_arkta_villa_valo_makuuhuone_web_vesileima.jpg</url>
+    </image>
+  </listing>
+  <listing>
     <home_listing_id>ta2334</home_listing_id>
     <name>4h, 96,5 m² · Vatiala, Kangasala</name>
     <availability>for_sale</availability>
@@ -2310,6 +2256,60 @@
     </address>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250526141156_869703_b7__b8__c13__c14__c15.png</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082102_532965_arkta_villa_valo_keittio_web_vesileima.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082106_840487_arkta_villa_valo_olohuone_web_vesileima.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082058_034468_250207_sisakuva_ilman_leluja_web_vesileima.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082112_874056_arkta_villa_valo_kylpyhuone_web_vesileima.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082104_714183_arkta_villa_valo_makuuhuone_web_vesileima.jpg</url>
+    </image>
+  </listing>
+  <listing>
+    <home_listing_id>ta2333</home_listing_id>
+    <name>4h, 96,5 m² · Vatiala, Kangasala</name>
+    <availability>sale_pending</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/villavalo/ta2333/</url>
+    <price>349000 EUR</price>
+    <sales_price>139623 EUR</sales_price>
+    <property_type>house</property_type>
+    <num_beds>3</num_beds>
+    <num_rooms>4</num_rooms>
+    <rooms_label>4h</rooms_label>
+    <area_size>96</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2028</year_built>
+    <first_seen>2026-09-24</first_seen>
+    <description>Velaton 349 000 €</description>
+    <company_name>As Oy Kangasalan Villa Valo B7</company_name>
+    <neighborhood>Vatiala</neighborhood>
+    <location>Vatiala, Kangasala</location>
+    <room_type>4h+k+s</room_type>
+    <highlights>Vaatehuone</highlights>
+    <highlight_1>Vaatehuone</highlight_1>
+    <custom_label_0>Villa Valo</custom_label_0>
+    <custom_label_1>Pirkanmaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>300-400k</custom_label_3>
+    <custom_label_4>valmistuu 2028</custom_label_4>
+    <address>
+      <component name="addr1">Varikontie 12 B7</component>
+      <component name="city">Kangasala</component>
+      <component name="region">Pirkanmaa</component>
+      <component name="postal_code">36240</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250526141135_117053_b7__b8__c13__c14__c15.png</url>
     </image>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20250528082102_532965_arkta_villa_valo_keittio_web_vesileima.jpg</url>
@@ -2890,109 +2890,6 @@
     </image>
   </listing>
   <listing>
-    <home_listing_id>ta2400</home_listing_id>
-    <name>2h, 35,5 m² · Tapiola, Espoo</name>
-    <availability>for_sale</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/elissa/ta2400/</url>
-    <price>217000 EUR</price>
-    <sales_price>86831 EUR</sales_price>
-    <property_type>apartment</property_type>
-    <num_beds>1</num_beds>
-    <num_rooms>2</num_rooms>
-    <rooms_label>2h</rooms_label>
-    <area_size>35</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2027</year_built>
-    <first_seen>2026-09-24</first_seen>
-    <description>Velaton 217 000 €</description>
-    <company_name>Asunto Oy Espoon Tapiolan Elissa A3</company_name>
-    <neighborhood>Tapiola</neighborhood>
-    <location>Tapiola, Espoo</location>
-    <room_type>2h+kt+vh+p+terassi</room_type>
-    <highlights>Terassi länteen · Lasitettu parveke länteen · Vaatehuone</highlights>
-    <highlight_1>Terassi länteen</highlight_1>
-    <highlight_2>Lasitettu parveke länteen</highlight_2>
-    <highlight_3>Vaatehuone</highlight_3>
-    <custom_label_0>Elissa</custom_label_0>
-    <custom_label_1>Uusimaa</custom_label_1>
-    <custom_label_2>ei</custom_label_2>
-    <custom_label_3>200-300k</custom_label_3>
-    <custom_label_4>valmistuu 2027</custom_label_4>
-    <address>
-      <component name="addr1">Metsäpirtintie 19 A3</component>
-      <component name="city">Espoo</component>
-      <component name="region">Uusimaa</component>
-      <component name="postal_code">02130</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409213005_843997_elissa_a3.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411153846_811131_elissa_sisustuskuva_kuvakaruselliin_1.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411153954_361498_a12_olohuone2_2_tapiolan_elissa_web.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411153958_719146_b24_makuuhuone_tapiolan_elissa_web.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411153956_478465_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
-    </image>
-  </listing>
-  <listing>
-    <home_listing_id>ta2403</home_listing_id>
-    <name>2h, 48,5 m² · Tapiola, Espoo</name>
-    <availability>for_sale</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/elissa/ta2403/</url>
-    <price>244000 EUR</price>
-    <sales_price>97608 EUR</sales_price>
-    <property_type>apartment</property_type>
-    <num_beds>1</num_beds>
-    <num_rooms>2</num_rooms>
-    <rooms_label>2h</rooms_label>
-    <area_size>48</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2027</year_built>
-    <first_seen>2026-09-24</first_seen>
-    <description>Velaton 244 000 €</description>
-    <company_name>Asunto Oy Espoon Tapiolan Elissa B14</company_name>
-    <neighborhood>Tapiola</neighborhood>
-    <location>Tapiola, Espoo</location>
-    <room_type>2h+kt+vh+p+terassi</room_type>
-    <highlights>Terassi länteen · Lasitettu parveke länteen · Vaatehuone</highlights>
-    <highlight_1>Terassi länteen</highlight_1>
-    <highlight_2>Lasitettu parveke länteen</highlight_2>
-    <highlight_3>Vaatehuone</highlight_3>
-    <custom_label_0>Elissa</custom_label_0>
-    <custom_label_1>Uusimaa</custom_label_1>
-    <custom_label_2>ei</custom_label_2>
-    <custom_label_3>200-300k</custom_label_3>
-    <custom_label_4>valmistuu 2027</custom_label_4>
-    <address>
-      <component name="addr1">Metsäpirtintie 19 B14</component>
-      <component name="city">Espoo</component>
-      <component name="region">Uusimaa</component>
-      <component name="postal_code">02130</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409215557_477942_elissa_b14.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409215530_914884_b23_keittio___tapiolan_elissa_web.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411154915_557245_elissa_sisustuskuva_kuvakaruselliin_2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411154913_316912_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
-    </image>
-  </listing>
-  <listing>
     <home_listing_id>ta2379</home_listing_id>
     <name>2h, 51,5 m² · Hatanpää, Tampere</name>
     <availability>for_sale</availability>
@@ -3049,59 +2946,6 @@
     </image>
   </listing>
   <listing>
-    <home_listing_id>ta2411</home_listing_id>
-    <name>3h, 74 m² · Tapiola, Espoo</name>
-    <availability>for_sale</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/elissa/ta2411/</url>
-    <price>403000 EUR</price>
-    <sales_price>161202 EUR</sales_price>
-    <property_type>apartment</property_type>
-    <num_beds>2</num_beds>
-    <num_rooms>3</num_rooms>
-    <rooms_label>3h</rooms_label>
-    <area_size>74</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2027</year_built>
-    <first_seen>2026-09-24</first_seen>
-    <description>Velaton 403 000 €</description>
-    <company_name>Asunto Oy Espoon Tapiolan Elissa B22</company_name>
-    <neighborhood>Tapiola</neighborhood>
-    <location>Tapiola, Espoo</location>
-    <room_type>3h+kt+vh+wc+s+p</room_type>
-    <highlights>Ylin kerros · Oma sauna · Lasitettu parveke länteen</highlights>
-    <highlight_1>Ylin kerros</highlight_1>
-    <highlight_2>Oma sauna</highlight_2>
-    <highlight_3>Lasitettu parveke länteen</highlight_3>
-    <custom_label_0>Elissa</custom_label_0>
-    <custom_label_1>Uusimaa</custom_label_1>
-    <custom_label_2>ei</custom_label_2>
-    <custom_label_3>yli 400k</custom_label_3>
-    <custom_label_4>valmistuu 2027</custom_label_4>
-    <address>
-      <component name="addr1">Metsäpirtintie 19 B22</component>
-      <component name="city">Espoo</component>
-      <component name="region">Uusimaa</component>
-      <component name="postal_code">02130</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409222230_451050_elissa_b22.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409222238_743809_a11_olohuone-keittio_tapiolan_elissa_web.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413133619_666589_elissa_sisustuskuva_kuvakaruselliin_1.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413133628_026777_a12_makuuhuone_tapiolan_elissa_web__1_.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413133625_554707_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
-    </image>
-  </listing>
-  <listing>
     <home_listing_id>ta2410</home_listing_id>
     <name>3h, 74 m² · Tapiola, Espoo</name>
     <availability>for_sale</availability>
@@ -3155,6 +2999,59 @@
     </image>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413133135_781028_a12_makuuhuone_tapiolan_elissa_web__1_.jpg</url>
+    </image>
+  </listing>
+  <listing>
+    <home_listing_id>ta2411</home_listing_id>
+    <name>3h, 74 m² · Tapiola, Espoo</name>
+    <availability>for_sale</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/elissa/ta2411/</url>
+    <price>403000 EUR</price>
+    <sales_price>161202 EUR</sales_price>
+    <property_type>apartment</property_type>
+    <num_beds>2</num_beds>
+    <num_rooms>3</num_rooms>
+    <rooms_label>3h</rooms_label>
+    <area_size>74</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2027</year_built>
+    <first_seen>2026-09-24</first_seen>
+    <description>Velaton 403 000 €</description>
+    <company_name>Asunto Oy Espoon Tapiolan Elissa B22</company_name>
+    <neighborhood>Tapiola</neighborhood>
+    <location>Tapiola, Espoo</location>
+    <room_type>3h+kt+vh+wc+s+p</room_type>
+    <highlights>Ylin kerros · Oma sauna · Lasitettu parveke länteen</highlights>
+    <highlight_1>Ylin kerros</highlight_1>
+    <highlight_2>Oma sauna</highlight_2>
+    <highlight_3>Lasitettu parveke länteen</highlight_3>
+    <custom_label_0>Elissa</custom_label_0>
+    <custom_label_1>Uusimaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>yli 400k</custom_label_3>
+    <custom_label_4>valmistuu 2027</custom_label_4>
+    <address>
+      <component name="addr1">Metsäpirtintie 19 B22</component>
+      <component name="city">Espoo</component>
+      <component name="region">Uusimaa</component>
+      <component name="postal_code">02130</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409222230_451050_elissa_b22.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409222238_743809_a11_olohuone-keittio_tapiolan_elissa_web.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413133619_666589_elissa_sisustuskuva_kuvakaruselliin_1.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413133628_026777_a12_makuuhuone_tapiolan_elissa_web__1_.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413133625_554707_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
     </image>
   </listing>
   <listing>
@@ -3429,11 +3326,11 @@
     </image>
   </listing>
   <listing>
-    <home_listing_id>ta2418</home_listing_id>
+    <home_listing_id>ta2417</home_listing_id>
     <name>3h, 75,5 m² · Tapiola, Espoo</name>
-    <availability>sale_pending</availability>
+    <availability>for_sale</availability>
     <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/elissa/ta2418/</url>
+    <url>https://www.arkta.fi/asunnot/elissa/ta2417/</url>
     <price>392000 EUR</price>
     <sales_price>156833 EUR</sales_price>
     <property_type>apartment</property_type>
@@ -3445,43 +3342,40 @@
     <year_built>2027</year_built>
     <first_seen>2026-09-24</first_seen>
     <description>Velaton 392 000 €</description>
-    <company_name>Asunto Oy Espoon Tapiolan Elissa B18</company_name>
+    <company_name>Asunto Oy Espoon Tapiolan Elissa B15</company_name>
     <neighborhood>Tapiola</neighborhood>
     <location>Tapiola, Espoo</location>
-    <room_type>3h+kt+vh+wc+s+p</room_type>
-    <highlights>Oma sauna · Lasitettu parveke länteen · Vaatehuone</highlights>
+    <room_type>3h+kt+vh+wc+s+p+terassi+piha</room_type>
+    <highlights>Oma sauna · Oma piha länteen · Lasitettu parveke länteen</highlights>
     <highlight_1>Oma sauna</highlight_1>
-    <highlight_2>Lasitettu parveke länteen</highlight_2>
-    <highlight_3>Vaatehuone</highlight_3>
+    <highlight_2>Oma piha länteen</highlight_2>
+    <highlight_3>Lasitettu parveke länteen</highlight_3>
     <custom_label_0>Elissa</custom_label_0>
     <custom_label_1>Uusimaa</custom_label_1>
     <custom_label_2>ei</custom_label_2>
     <custom_label_3>300-400k</custom_label_3>
     <custom_label_4>valmistuu 2027</custom_label_4>
     <address>
-      <component name="addr1">Metsäpirtintie 19 B18</component>
+      <component name="addr1">Metsäpirtintie 19 B15</component>
       <component name="city">Espoo</component>
       <component name="region">Uusimaa</component>
       <component name="postal_code">02130</component>
       <component name="country">FI</component>
     </address>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409223423_488970_elissa_b18.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409222802_965404_elissa_b15.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409223428_108470_b24_olohuone_tapiolan_elissa_web.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409222756_313697_b24_olohuone_tapiolan_elissa_web.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409223425_504477_b24_makuuhuone_tapiolan_elissa_web.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413134234_255129_elissa_sisustuskuva_kuvakaruselliin_1.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413135030_255280_elissa_sisustuskuva_kuvakaruselliin_1.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409222751_444396_b24_makuuhuone_tapiolan_elissa_web.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413135037_745457_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413135035_429955_a8_olohuone_tapiolan_elissa_web.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413134231_840176_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
     </image>
   </listing>
   <listing>
@@ -3656,135 +3550,168 @@
     </image>
   </listing>
   <listing>
-    <home_listing_id>ta2423</home_listing_id>
-    <name>1h, 26 m² · Vantaa</name>
+    <home_listing_id>ta2400</home_listing_id>
+    <name>2h, 35,5 m² · Tapiola, Espoo</name>
     <availability>for_sale</availability>
     <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2423/</url>
-    <price>143900 EUR</price>
-    <sales_price>43204 EUR</sales_price>
+    <url>https://www.arkta.fi/asunnot/elissa/ta2400/</url>
+    <price>217000 EUR</price>
+    <sales_price>86831 EUR</sales_price>
     <property_type>apartment</property_type>
-    <num_rooms>1</num_rooms>
-    <rooms_label>1h</rooms_label>
-    <area_size>26</area_size>
+    <num_beds>1</num_beds>
+    <num_rooms>2</num_rooms>
+    <rooms_label>2h</rooms_label>
+    <area_size>35</area_size>
     <area_size_unit>sqm</area_size_unit>
-    <year_built>2028</year_built>
-    <first_seen>2026-11-11</first_seen>
-    <description>Velaton 143 900 €</description>
-    <company_name>Asunto Oy Vantaan Aamuaurinko C 51</company_name>
-    <location>Vantaa</location>
-    <room_type>1h+kt</room_type>
-    <highlights>Terassi</highlights>
-    <highlight_1>Terassi</highlight_1>
-    <custom_label_0>Aamuaurinko</custom_label_0>
-    <custom_label_1>Uusimaa</custom_label_1>
-    <custom_label_2>ei</custom_label_2>
-    <custom_label_3>alle 200k</custom_label_3>
-    <custom_label_4>valmistuu 2028</custom_label_4>
-    <address>
-      <component name="addr1">Auringonkehrä 2 C 51</component>
-      <component name="city">Vantaa</component>
-      <component name="region">Uusimaa</component>
-      <component name="postal_code">01340</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109120905_111416_leinela-aamuaurinko-c51.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
-    </image>
-  </listing>
-  <listing>
-    <home_listing_id>ta2424</home_listing_id>
-    <name>3h, 63,5 m² · Vantaa</name>
-    <availability>for_sale</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2424/</url>
-    <price>285900 EUR</price>
-    <sales_price>85792 EUR</sales_price>
-    <property_type>apartment</property_type>
-    <num_beds>2</num_beds>
-    <num_rooms>3</num_rooms>
-    <rooms_label>3h</rooms_label>
-    <area_size>63</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2028</year_built>
-    <first_seen>2026-11-11</first_seen>
-    <description>Velaton 285 900 €</description>
-    <company_name>Asunto Oy Vantaan Aamuaurinko C 52</company_name>
-    <location>Vantaa</location>
-    <room_type>2h+kt+s+var+viherhuone</room_type>
-    <highlights>Kulmahuoneisto · Terassi</highlights>
-    <highlight_1>Kulmahuoneisto</highlight_1>
-    <highlight_2>Terassi</highlight_2>
-    <custom_label_0>Aamuaurinko</custom_label_0>
+    <year_built>2027</year_built>
+    <first_seen>2026-09-24</first_seen>
+    <description>Velaton 217 000 €</description>
+    <company_name>Asunto Oy Espoon Tapiolan Elissa A3</company_name>
+    <neighborhood>Tapiola</neighborhood>
+    <location>Tapiola, Espoo</location>
+    <room_type>2h+kt+vh+p+terassi</room_type>
+    <highlights>Terassi länteen · Lasitettu parveke länteen · Vaatehuone</highlights>
+    <highlight_1>Terassi länteen</highlight_1>
+    <highlight_2>Lasitettu parveke länteen</highlight_2>
+    <highlight_3>Vaatehuone</highlight_3>
+    <custom_label_0>Elissa</custom_label_0>
     <custom_label_1>Uusimaa</custom_label_1>
     <custom_label_2>ei</custom_label_2>
     <custom_label_3>200-300k</custom_label_3>
-    <custom_label_4>valmistuu 2028</custom_label_4>
+    <custom_label_4>valmistuu 2027</custom_label_4>
     <address>
-      <component name="addr1">Auringonkehrä 2 C 52</component>
-      <component name="city">Vantaa</component>
+      <component name="addr1">Metsäpirtintie 19 A3</component>
+      <component name="city">Espoo</component>
       <component name="region">Uusimaa</component>
-      <component name="postal_code">01340</component>
+      <component name="postal_code">02130</component>
       <component name="country">FI</component>
     </address>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109120919_236666_leinela-aamuaurinko-c52.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409213005_843997_elissa_a3.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411153846_811131_elissa_sisustuskuva_kuvakaruselliin_1.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411153954_361498_a12_olohuone2_2_tapiolan_elissa_web.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411153958_719146_b24_makuuhuone_tapiolan_elissa_web.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411153956_478465_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
     </image>
   </listing>
   <listing>
-    <home_listing_id>ta2417</home_listing_id>
-    <name>3h, 75,5 m² · Tapiola, Espoo</name>
+    <home_listing_id>ta2401</home_listing_id>
+    <name>2h, 35,5 m² · Tapiola, Espoo</name>
+    <availability>sale_pending</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/elissa/ta2401/</url>
+    <price>227000 EUR</price>
+    <sales_price>90779 EUR</sales_price>
+    <property_type>apartment</property_type>
+    <num_beds>1</num_beds>
+    <num_rooms>2</num_rooms>
+    <rooms_label>2h</rooms_label>
+    <area_size>35</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2027</year_built>
+    <first_seen>2026-12-22</first_seen>
+    <description>Velaton 227 000 €</description>
+    <company_name>Asunto Oy Espoon Tapiolan Elissa A10</company_name>
+    <neighborhood>Tapiola</neighborhood>
+    <location>Tapiola, Espoo</location>
+    <room_type>2h+kt+vh+p</room_type>
+    <highlights>Lasitettu parveke länteen · Vaatehuone</highlights>
+    <highlight_1>Lasitettu parveke länteen</highlight_1>
+    <highlight_2>Vaatehuone</highlight_2>
+    <custom_label_0>Elissa</custom_label_0>
+    <custom_label_1>Uusimaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>200-300k</custom_label_3>
+    <custom_label_4>valmistuu 2027</custom_label_4>
+    <address>
+      <component name="addr1">Metsäpirtintie 19 A10</component>
+      <component name="city">Espoo</component>
+      <component name="region">Uusimaa</component>
+      <component name="postal_code">02130</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409214441_663086_elissa_a10.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411154617_944066_a12_olohuone2_2_tapiolan_elissa_web.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411154620_071413_b24_makuuhuone_tapiolan_elissa_web.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411154608_016942_elissa_sisustuskuva_kuvakaruselliin_2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411154615_752913_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
+    </image>
+  </listing>
+  <listing>
+    <home_listing_id>ta2402</home_listing_id>
+    <name>2h, 35,5 m² · Tapiola, Espoo</name>
     <availability>for_sale</availability>
     <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/elissa/ta2417/</url>
+    <url>https://www.arkta.fi/asunnot/elissa/ta2402/</url>
+    <price>223000 EUR</price>
+    <sales_price>89226 EUR</sales_price>
+    <property_type>apartment</property_type>
+    <num_beds>1</num_beds>
+    <num_rooms>2</num_rooms>
+    <rooms_label>2h</rooms_label>
+    <area_size>35</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2027</year_built>
+    <first_seen>2026-12-22</first_seen>
+    <description>Velaton 223 000 €</description>
+    <company_name>Asunto Oy Espoon Tapiolan Elissa A6</company_name>
+    <neighborhood>Tapiola</neighborhood>
+    <location>Tapiola, Espoo</location>
+    <room_type>2h+kt+vh+p</room_type>
+    <highlights>Lasitettu parveke länteen · Vaatehuone</highlights>
+    <highlight_1>Lasitettu parveke länteen</highlight_1>
+    <highlight_2>Vaatehuone</highlight_2>
+    <custom_label_0>Elissa</custom_label_0>
+    <custom_label_1>Uusimaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>200-300k</custom_label_3>
+    <custom_label_4>valmistuu 2027</custom_label_4>
+    <address>
+      <component name="addr1">Metsäpirtintie 19 A6</component>
+      <component name="city">Espoo</component>
+      <component name="region">Uusimaa</component>
+      <component name="postal_code">02130</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409214143_186491_elissa_a6.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411154246_633371_elissa_sisustuskuva_kuvakaruselliin_2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411154244_546273_a12_olohuone2_2_tapiolan_elissa_web.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411154252_608933_b24_makuuhuone_tapiolan_elissa_web.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411154242_274868_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
+    </image>
+  </listing>
+  <listing>
+    <home_listing_id>ta2418</home_listing_id>
+    <name>3h, 75,5 m² · Tapiola, Espoo</name>
+    <availability>sale_pending</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/elissa/ta2418/</url>
     <price>392000 EUR</price>
     <sales_price>156833 EUR</sales_price>
     <property_type>apartment</property_type>
@@ -3796,101 +3723,93 @@
     <year_built>2027</year_built>
     <first_seen>2026-09-24</first_seen>
     <description>Velaton 392 000 €</description>
-    <company_name>Asunto Oy Espoon Tapiolan Elissa B15</company_name>
+    <company_name>Asunto Oy Espoon Tapiolan Elissa B18</company_name>
     <neighborhood>Tapiola</neighborhood>
     <location>Tapiola, Espoo</location>
-    <room_type>3h+kt+vh+wc+s+p+terassi+piha</room_type>
-    <highlights>Oma sauna · Oma piha länteen · Lasitettu parveke länteen</highlights>
+    <room_type>3h+kt+vh+wc+s+p</room_type>
+    <highlights>Oma sauna · Lasitettu parveke länteen · Vaatehuone</highlights>
     <highlight_1>Oma sauna</highlight_1>
-    <highlight_2>Oma piha länteen</highlight_2>
-    <highlight_3>Lasitettu parveke länteen</highlight_3>
+    <highlight_2>Lasitettu parveke länteen</highlight_2>
+    <highlight_3>Vaatehuone</highlight_3>
     <custom_label_0>Elissa</custom_label_0>
     <custom_label_1>Uusimaa</custom_label_1>
     <custom_label_2>ei</custom_label_2>
     <custom_label_3>300-400k</custom_label_3>
     <custom_label_4>valmistuu 2027</custom_label_4>
     <address>
-      <component name="addr1">Metsäpirtintie 19 B15</component>
+      <component name="addr1">Metsäpirtintie 19 B18</component>
       <component name="city">Espoo</component>
       <component name="region">Uusimaa</component>
       <component name="postal_code">02130</component>
       <component name="country">FI</component>
     </address>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409222802_965404_elissa_b15.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409223423_488970_elissa_b18.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409222756_313697_b24_olohuone_tapiolan_elissa_web.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409223428_108470_b24_olohuone_tapiolan_elissa_web.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413134234_255129_elissa_sisustuskuva_kuvakaruselliin_1.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409223425_504477_b24_makuuhuone_tapiolan_elissa_web.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409222751_444396_b24_makuuhuone_tapiolan_elissa_web.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413135030_255280_elissa_sisustuskuva_kuvakaruselliin_1.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413134231_840176_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413135037_745457_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413135035_429955_a8_olohuone_tapiolan_elissa_web.jpg</url>
     </image>
   </listing>
   <listing>
-    <home_listing_id>ta2425</home_listing_id>
-    <name>1h, 40 m² · Vantaa</name>
+    <home_listing_id>ta2403</home_listing_id>
+    <name>2h, 48,5 m² · Tapiola, Espoo</name>
     <availability>for_sale</availability>
     <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2425/</url>
-    <price>186900 EUR</price>
-    <sales_price>56095 EUR</sales_price>
+    <url>https://www.arkta.fi/asunnot/elissa/ta2403/</url>
+    <price>244000 EUR</price>
+    <sales_price>97608 EUR</sales_price>
     <property_type>apartment</property_type>
-    <num_rooms>1</num_rooms>
-    <rooms_label>1h</rooms_label>
-    <area_size>40</area_size>
+    <num_beds>1</num_beds>
+    <num_rooms>2</num_rooms>
+    <rooms_label>2h</rooms_label>
+    <area_size>48</area_size>
     <area_size_unit>sqm</area_size_unit>
-    <year_built>2028</year_built>
-    <first_seen>2026-11-11</first_seen>
-    <description>Velaton 186 900 €</description>
-    <company_name>Asunto Oy Vantaan Aamuaurinko C 53</company_name>
-    <location>Vantaa</location>
-    <room_type>1h+kt+viherh.</room_type>
-    <highlights>Terassi</highlights>
-    <highlight_1>Terassi</highlight_1>
-    <custom_label_0>Aamuaurinko</custom_label_0>
+    <year_built>2027</year_built>
+    <first_seen>2026-09-24</first_seen>
+    <description>Velaton 244 000 €</description>
+    <company_name>Asunto Oy Espoon Tapiolan Elissa B14</company_name>
+    <neighborhood>Tapiola</neighborhood>
+    <location>Tapiola, Espoo</location>
+    <room_type>2h+kt+vh+p+terassi</room_type>
+    <highlights>Terassi länteen · Lasitettu parveke länteen · Vaatehuone</highlights>
+    <highlight_1>Terassi länteen</highlight_1>
+    <highlight_2>Lasitettu parveke länteen</highlight_2>
+    <highlight_3>Vaatehuone</highlight_3>
+    <custom_label_0>Elissa</custom_label_0>
     <custom_label_1>Uusimaa</custom_label_1>
     <custom_label_2>ei</custom_label_2>
-    <custom_label_3>alle 200k</custom_label_3>
-    <custom_label_4>valmistuu 2028</custom_label_4>
+    <custom_label_3>200-300k</custom_label_3>
+    <custom_label_4>valmistuu 2027</custom_label_4>
     <address>
-      <component name="addr1">Auringonkehrä 2 C 53</component>
-      <component name="city">Vantaa</component>
+      <component name="addr1">Metsäpirtintie 19 B14</component>
+      <component name="city">Espoo</component>
       <component name="region">Uusimaa</component>
-      <component name="postal_code">01340</component>
+      <component name="postal_code">02130</component>
       <component name="country">FI</component>
     </address>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109120938_735481_leinela-aamuaurinko-c53.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409215557_477942_elissa_b14.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409215530_914884_b23_keittio___tapiolan_elissa_web.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411154915_557245_elissa_sisustuskuva_kuvakaruselliin_2.jpg</url>
     </image>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260411154913_316912_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
     </image>
   </listing>
   <listing>
@@ -4154,6 +4073,238 @@
     </image>
   </listing>
   <listing>
+    <home_listing_id>ta2423</home_listing_id>
+    <name>1h, 26 m² · Vantaa</name>
+    <availability>for_sale</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2423/</url>
+    <price>143900 EUR</price>
+    <sales_price>43204 EUR</sales_price>
+    <property_type>apartment</property_type>
+    <num_rooms>1</num_rooms>
+    <rooms_label>1h</rooms_label>
+    <area_size>26</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2028</year_built>
+    <first_seen>2026-11-11</first_seen>
+    <description>Velaton 143 900 €</description>
+    <company_name>Asunto Oy Vantaan Aamuaurinko C 51</company_name>
+    <location>Vantaa</location>
+    <room_type>1h+kt</room_type>
+    <highlights>Terassi</highlights>
+    <highlight_1>Terassi</highlight_1>
+    <custom_label_0>Aamuaurinko</custom_label_0>
+    <custom_label_1>Uusimaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>alle 200k</custom_label_3>
+    <custom_label_4>valmistuu 2028</custom_label_4>
+    <address>
+      <component name="addr1">Auringonkehrä 2 C 51</component>
+      <component name="city">Vantaa</component>
+      <component name="region">Uusimaa</component>
+      <component name="postal_code">01340</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109120905_111416_leinela-aamuaurinko-c51.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
+    </image>
+  </listing>
+  <listing>
+    <home_listing_id>ta2405</home_listing_id>
+    <name>2h, 48,5 m² · Tapiola, Espoo</name>
+    <availability>for_sale</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/elissa/ta2405/</url>
+    <price>263000 EUR</price>
+    <sales_price>105213 EUR</sales_price>
+    <property_type>apartment</property_type>
+    <num_beds>1</num_beds>
+    <num_rooms>2</num_rooms>
+    <rooms_label>2h</rooms_label>
+    <area_size>48</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2027</year_built>
+    <first_seen>2026-09-24</first_seen>
+    <description>Velaton 263 000 €</description>
+    <company_name>Asunto Oy Espoon Tapiolan Elissa B23</company_name>
+    <neighborhood>Tapiola</neighborhood>
+    <location>Tapiola, Espoo</location>
+    <room_type>2h+kt+vh+p</room_type>
+    <highlights>Ylin kerros · Lasitettu parveke länteen · Vaatehuone</highlights>
+    <highlight_1>Ylin kerros</highlight_1>
+    <highlight_2>Lasitettu parveke länteen</highlight_2>
+    <highlight_3>Vaatehuone</highlight_3>
+    <custom_label_0>Elissa</custom_label_0>
+    <custom_label_1>Uusimaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>200-300k</custom_label_3>
+    <custom_label_4>valmistuu 2027</custom_label_4>
+    <address>
+      <component name="addr1">Metsäpirtintie 19 B23</component>
+      <component name="city">Espoo</component>
+      <component name="region">Uusimaa</component>
+      <component name="postal_code">02130</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409220204_350776_b23_keittio___tapiolan_elissa_web.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413131547_106399_elissa_sisustuskuva_kuvakaruselliin_2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413131554_846225_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
+    </image>
+  </listing>
+  <listing>
+    <home_listing_id>ta2424</home_listing_id>
+    <name>3h, 63,5 m² · Vantaa</name>
+    <availability>for_sale</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2424/</url>
+    <price>285900 EUR</price>
+    <sales_price>85792 EUR</sales_price>
+    <property_type>apartment</property_type>
+    <num_beds>2</num_beds>
+    <num_rooms>3</num_rooms>
+    <rooms_label>3h</rooms_label>
+    <area_size>63</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2028</year_built>
+    <first_seen>2026-11-11</first_seen>
+    <description>Velaton 285 900 €</description>
+    <company_name>Asunto Oy Vantaan Aamuaurinko C 52</company_name>
+    <location>Vantaa</location>
+    <room_type>2h+kt+s+var+viherhuone</room_type>
+    <highlights>Kulmahuoneisto · Terassi</highlights>
+    <highlight_1>Kulmahuoneisto</highlight_1>
+    <highlight_2>Terassi</highlight_2>
+    <custom_label_0>Aamuaurinko</custom_label_0>
+    <custom_label_1>Uusimaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>200-300k</custom_label_3>
+    <custom_label_4>valmistuu 2028</custom_label_4>
+    <address>
+      <component name="addr1">Auringonkehrä 2 C 52</component>
+      <component name="city">Vantaa</component>
+      <component name="region">Uusimaa</component>
+      <component name="postal_code">01340</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109120919_236666_leinela-aamuaurinko-c52.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
+    </image>
+  </listing>
+  <listing>
+    <home_listing_id>ta2425</home_listing_id>
+    <name>1h, 40 m² · Vantaa</name>
+    <availability>for_sale</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2425/</url>
+    <price>186900 EUR</price>
+    <sales_price>56095 EUR</sales_price>
+    <property_type>apartment</property_type>
+    <num_rooms>1</num_rooms>
+    <rooms_label>1h</rooms_label>
+    <area_size>40</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2028</year_built>
+    <first_seen>2026-11-11</first_seen>
+    <description>Velaton 186 900 €</description>
+    <company_name>Asunto Oy Vantaan Aamuaurinko C 53</company_name>
+    <location>Vantaa</location>
+    <room_type>1h+kt+viherh.</room_type>
+    <highlights>Terassi</highlights>
+    <highlight_1>Terassi</highlight_1>
+    <custom_label_0>Aamuaurinko</custom_label_0>
+    <custom_label_1>Uusimaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>alle 200k</custom_label_3>
+    <custom_label_4>valmistuu 2028</custom_label_4>
+    <address>
+      <component name="addr1">Auringonkehrä 2 C 53</component>
+      <component name="city">Vantaa</component>
+      <component name="region">Uusimaa</component>
+      <component name="postal_code">01340</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109120938_735481_leinela-aamuaurinko-c53.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
+    </image>
+  </listing>
+  <listing>
     <home_listing_id>ta2426</home_listing_id>
     <name>2h, 45,5 m² · Vantaa</name>
     <availability>for_sale</availability>
@@ -4271,53 +4422,6 @@
     </image>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
-    </image>
-  </listing>
-  <listing>
-    <home_listing_id>ta2405</home_listing_id>
-    <name>2h, 48,5 m² · Tapiola, Espoo</name>
-    <availability>for_sale</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/elissa/ta2405/</url>
-    <price>263000 EUR</price>
-    <sales_price>105213 EUR</sales_price>
-    <property_type>apartment</property_type>
-    <num_beds>1</num_beds>
-    <num_rooms>2</num_rooms>
-    <rooms_label>2h</rooms_label>
-    <area_size>48</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2027</year_built>
-    <first_seen>2026-09-24</first_seen>
-    <description>Velaton 263 000 €</description>
-    <company_name>Asunto Oy Espoon Tapiolan Elissa B23</company_name>
-    <neighborhood>Tapiola</neighborhood>
-    <location>Tapiola, Espoo</location>
-    <room_type>2h+kt+vh+p</room_type>
-    <highlights>Ylin kerros · Lasitettu parveke länteen · Vaatehuone</highlights>
-    <highlight_1>Ylin kerros</highlight_1>
-    <highlight_2>Lasitettu parveke länteen</highlight_2>
-    <highlight_3>Vaatehuone</highlight_3>
-    <custom_label_0>Elissa</custom_label_0>
-    <custom_label_1>Uusimaa</custom_label_1>
-    <custom_label_2>ei</custom_label_2>
-    <custom_label_3>200-300k</custom_label_3>
-    <custom_label_4>valmistuu 2027</custom_label_4>
-    <address>
-      <component name="addr1">Metsäpirtintie 19 B23</component>
-      <component name="city">Espoo</component>
-      <component name="region">Uusimaa</component>
-      <component name="postal_code">02130</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260409220204_350776_b23_keittio___tapiolan_elissa_web.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413131547_106399_elissa_sisustuskuva_kuvakaruselliin_2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20260413131554_846225_a12_kylpyhuone_tapiolan_elissa_web.jpg</url>
     </image>
   </listing>
   <listing>
@@ -4440,38 +4544,39 @@
     </image>
   </listing>
   <listing>
-    <home_listing_id>ta2430</home_listing_id>
-    <name>1h, 26 m² · Vantaa</name>
+    <home_listing_id>ta2431</home_listing_id>
+    <name>3h, 63,5 m² · Vantaa</name>
     <availability>for_sale</availability>
     <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2430/</url>
-    <price>148900 EUR</price>
-    <sales_price>44651 EUR</sales_price>
+    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2431/</url>
+    <price>292900 EUR</price>
+    <sales_price>87856 EUR</sales_price>
     <property_type>apartment</property_type>
-    <num_rooms>1</num_rooms>
-    <rooms_label>1h</rooms_label>
-    <area_size>26</area_size>
+    <num_beds>2</num_beds>
+    <num_rooms>3</num_rooms>
+    <rooms_label>3h</rooms_label>
+    <area_size>63</area_size>
     <area_size_unit>sqm</area_size_unit>
     <year_built>2028</year_built>
     <first_seen>2026-11-11</first_seen>
-    <description>Velaton 148 900 €</description>
-    <company_name>Asunto Oy Vantaan Aamuaurinko C 58</company_name>
+    <description>Velaton 292 900 €</description>
+    <company_name>Asunto Oy Vantaan Aamuaurinko C 59</company_name>
     <location>Vantaa</location>
-    <room_type>1h+kt</room_type>
+    <room_type>3h+kt+s+var</room_type>
     <custom_label_0>Aamuaurinko</custom_label_0>
     <custom_label_1>Uusimaa</custom_label_1>
     <custom_label_2>ei</custom_label_2>
-    <custom_label_3>alle 200k</custom_label_3>
+    <custom_label_3>200-300k</custom_label_3>
     <custom_label_4>valmistuu 2028</custom_label_4>
     <address>
-      <component name="addr1">Auringonkehrä 2 C 58</component>
+      <component name="addr1">Auringonkehrä 2 C 59</component>
       <component name="city">Vantaa</component>
       <component name="region">Uusimaa</component>
       <component name="postal_code">01340</component>
       <component name="country">FI</component>
     </address>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121049_679625_leinela-aamuaurinko-c58.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121103_496191_leinela-aamuaurinko-c59.jpg</url>
     </image>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
@@ -4741,6 +4846,65 @@
     </image>
   </listing>
   <listing>
+    <home_listing_id>ta2430</home_listing_id>
+    <name>1h, 26 m² · Vantaa</name>
+    <availability>for_sale</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2430/</url>
+    <price>148900 EUR</price>
+    <sales_price>44651 EUR</sales_price>
+    <property_type>apartment</property_type>
+    <num_rooms>1</num_rooms>
+    <rooms_label>1h</rooms_label>
+    <area_size>26</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2028</year_built>
+    <first_seen>2026-11-11</first_seen>
+    <description>Velaton 148 900 €</description>
+    <company_name>Asunto Oy Vantaan Aamuaurinko C 58</company_name>
+    <location>Vantaa</location>
+    <room_type>1h+kt</room_type>
+    <custom_label_0>Aamuaurinko</custom_label_0>
+    <custom_label_1>Uusimaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>alle 200k</custom_label_3>
+    <custom_label_4>valmistuu 2028</custom_label_4>
+    <address>
+      <component name="addr1">Auringonkehrä 2 C 58</component>
+      <component name="city">Vantaa</component>
+      <component name="region">Uusimaa</component>
+      <component name="postal_code">01340</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121049_679625_leinela-aamuaurinko-c58.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
+    </image>
+  </listing>
+  <listing>
     <home_listing_id>ta2436</home_listing_id>
     <name>2h, 35,5 m² · Vantaa</name>
     <availability>for_sale</availability>
@@ -4833,66 +4997,6 @@
     </address>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121217_954112_leinela-aamuaurinko-c65.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
-    </image>
-  </listing>
-  <listing>
-    <home_listing_id>ta2431</home_listing_id>
-    <name>3h, 63,5 m² · Vantaa</name>
-    <availability>for_sale</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2431/</url>
-    <price>292900 EUR</price>
-    <sales_price>87856 EUR</sales_price>
-    <property_type>apartment</property_type>
-    <num_beds>2</num_beds>
-    <num_rooms>3</num_rooms>
-    <rooms_label>3h</rooms_label>
-    <area_size>63</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2028</year_built>
-    <first_seen>2026-11-11</first_seen>
-    <description>Velaton 292 900 €</description>
-    <company_name>Asunto Oy Vantaan Aamuaurinko C 59</company_name>
-    <location>Vantaa</location>
-    <room_type>3h+kt+s+var</room_type>
-    <custom_label_0>Aamuaurinko</custom_label_0>
-    <custom_label_1>Uusimaa</custom_label_1>
-    <custom_label_2>ei</custom_label_2>
-    <custom_label_3>200-300k</custom_label_3>
-    <custom_label_4>valmistuu 2028</custom_label_4>
-    <address>
-      <component name="addr1">Auringonkehrä 2 C 59</component>
-      <component name="city">Vantaa</component>
-      <component name="region">Uusimaa</component>
-      <component name="postal_code">01340</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121103_496191_leinela-aamuaurinko-c59.jpg</url>
     </image>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
@@ -5105,42 +5209,42 @@
     </image>
   </listing>
   <listing>
-    <home_listing_id>ta2442</home_listing_id>
-    <name>4h, 76 m² · Vantaa</name>
+    <home_listing_id>ta2441</home_listing_id>
+    <name>4h, 72,5 m² · Vantaa</name>
     <availability>sale_pending</availability>
     <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2442/</url>
-    <price>349900 EUR</price>
-    <sales_price>104973 EUR</sales_price>
+    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2441/</url>
+    <price>337900 EUR</price>
+    <sales_price>101364 EUR</sales_price>
     <property_type>apartment</property_type>
     <num_beds>3</num_beds>
     <num_rooms>4</num_rooms>
     <rooms_label>4h</rooms_label>
-    <area_size>76</area_size>
+    <area_size>72</area_size>
     <area_size_unit>sqm</area_size_unit>
     <year_built>2028</year_built>
     <first_seen>2026-11-11</first_seen>
-    <description>Velaton 349 900 €</description>
-    <company_name>Asunto Oy Vantaan Aamuaurinko C 70</company_name>
+    <description>Velaton 337 900 €</description>
+    <company_name>Asunto Oy Vantaan Aamuaurinko C 69</company_name>
     <location>Vantaa</location>
-    <room_type>4h+kt+s+var</room_type>
-    <highlights>Ylin kerros · Vaatehuone</highlights>
-    <highlight_1>Ylin kerros</highlight_1>
-    <highlight_2>Vaatehuone</highlight_2>
+    <room_type>4h+k+s+var</room_type>
+    <highlights>Päätyhuoneisto · Ylin kerros</highlights>
+    <highlight_1>Päätyhuoneisto</highlight_1>
+    <highlight_2>Ylin kerros</highlight_2>
     <custom_label_0>Aamuaurinko</custom_label_0>
     <custom_label_1>Uusimaa</custom_label_1>
     <custom_label_2>ei</custom_label_2>
     <custom_label_3>300-400k</custom_label_3>
     <custom_label_4>valmistuu 2028</custom_label_4>
     <address>
-      <component name="addr1">Auringonkehrä 2 C 70</component>
+      <component name="addr1">Auringonkehrä 2 C 69</component>
       <component name="city">Vantaa</component>
       <component name="region">Uusimaa</component>
       <component name="postal_code">01340</component>
       <component name="country">FI</component>
     </address>
     <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121319_693186_leinela-aamuaurinko-c70.jpg</url>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121308_304721_leinela-aamuaurinko-c69.jpg</url>
     </image>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
@@ -5417,69 +5521,6 @@
     </image>
   </listing>
   <listing>
-    <home_listing_id>ta2441</home_listing_id>
-    <name>4h, 72,5 m² · Vantaa</name>
-    <availability>sale_pending</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2441/</url>
-    <price>337900 EUR</price>
-    <sales_price>101364 EUR</sales_price>
-    <property_type>apartment</property_type>
-    <num_beds>3</num_beds>
-    <num_rooms>4</num_rooms>
-    <rooms_label>4h</rooms_label>
-    <area_size>72</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2028</year_built>
-    <first_seen>2026-11-11</first_seen>
-    <description>Velaton 337 900 €</description>
-    <company_name>Asunto Oy Vantaan Aamuaurinko C 69</company_name>
-    <location>Vantaa</location>
-    <room_type>4h+k+s+var</room_type>
-    <highlights>Päätyhuoneisto · Ylin kerros</highlights>
-    <highlight_1>Päätyhuoneisto</highlight_1>
-    <highlight_2>Ylin kerros</highlight_2>
-    <custom_label_0>Aamuaurinko</custom_label_0>
-    <custom_label_1>Uusimaa</custom_label_1>
-    <custom_label_2>ei</custom_label_2>
-    <custom_label_3>300-400k</custom_label_3>
-    <custom_label_4>valmistuu 2028</custom_label_4>
-    <address>
-      <component name="addr1">Auringonkehrä 2 C 69</component>
-      <component name="city">Vantaa</component>
-      <component name="region">Uusimaa</component>
-      <component name="postal_code">01340</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121308_304721_leinela-aamuaurinko-c69.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
-    </image>
-  </listing>
-  <listing>
     <home_listing_id>ta2447</home_listing_id>
     <name>1h, 26 m² · Vantaa</name>
     <availability>for_sale</availability>
@@ -5514,6 +5555,69 @@
     </address>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121440_675538_leinela-aamuaurinko-d75.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
+    </image>
+  </listing>
+  <listing>
+    <home_listing_id>ta2442</home_listing_id>
+    <name>4h, 76 m² · Vantaa</name>
+    <availability>sale_pending</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2442/</url>
+    <price>349900 EUR</price>
+    <sales_price>104973 EUR</sales_price>
+    <property_type>apartment</property_type>
+    <num_beds>3</num_beds>
+    <num_rooms>4</num_rooms>
+    <rooms_label>4h</rooms_label>
+    <area_size>76</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2028</year_built>
+    <first_seen>2026-11-11</first_seen>
+    <description>Velaton 349 900 €</description>
+    <company_name>Asunto Oy Vantaan Aamuaurinko C 70</company_name>
+    <location>Vantaa</location>
+    <room_type>4h+kt+s+var</room_type>
+    <highlights>Ylin kerros · Vaatehuone</highlights>
+    <highlight_1>Ylin kerros</highlight_1>
+    <highlight_2>Vaatehuone</highlight_2>
+    <custom_label_0>Aamuaurinko</custom_label_0>
+    <custom_label_1>Uusimaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>300-400k</custom_label_3>
+    <custom_label_4>valmistuu 2028</custom_label_4>
+    <address>
+      <component name="addr1">Auringonkehrä 2 C 70</component>
+      <component name="city">Vantaa</component>
+      <component name="region">Uusimaa</component>
+      <component name="postal_code">01340</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121319_693186_leinela-aamuaurinko-c70.jpg</url>
     </image>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
@@ -5908,6 +6012,65 @@
     </image>
   </listing>
   <listing>
+    <home_listing_id>ta2454</home_listing_id>
+    <name>1h, 26 m² · Vantaa</name>
+    <availability>for_sale</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2454/</url>
+    <price>148900 EUR</price>
+    <sales_price>44651 EUR</sales_price>
+    <property_type>apartment</property_type>
+    <num_rooms>1</num_rooms>
+    <rooms_label>1h</rooms_label>
+    <area_size>26</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2028</year_built>
+    <first_seen>2026-11-11</first_seen>
+    <description>Velaton 148 900 €</description>
+    <company_name>Asunto Oy Vantaan Aamuaurinko D 82</company_name>
+    <location>Vantaa</location>
+    <room_type>1h+kt</room_type>
+    <custom_label_0>Aamuaurinko</custom_label_0>
+    <custom_label_1>Uusimaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>alle 200k</custom_label_3>
+    <custom_label_4>valmistuu 2028</custom_label_4>
+    <address>
+      <component name="addr1">Auringonkehrä 2 D 82</component>
+      <component name="city">Vantaa</component>
+      <component name="region">Uusimaa</component>
+      <component name="postal_code">01340</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121610_483385_leinela-aamuaurinko-d82.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
+    </image>
+  </listing>
+  <listing>
     <home_listing_id>ta2455</home_listing_id>
     <name>2h, 35,5 m² · Vantaa</name>
     <availability>for_sale</availability>
@@ -6150,125 +6313,6 @@
     </image>
   </listing>
   <listing>
-    <home_listing_id>ta2459</home_listing_id>
-    <name>3h, 45,5 m² · Vantaa</name>
-    <availability>for_sale</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2459/</url>
-    <price>222900 EUR</price>
-    <sales_price>66822 EUR</sales_price>
-    <property_type>apartment</property_type>
-    <num_beds>2</num_beds>
-    <num_rooms>3</num_rooms>
-    <rooms_label>3h</rooms_label>
-    <area_size>45</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2028</year_built>
-    <first_seen>2026-11-22</first_seen>
-    <description>Velaton 222 900 €</description>
-    <company_name>Asunto Oy Vantaan Aamuaurinko D 87</company_name>
-    <location>Vantaa</location>
-    <room_type>2h+kt+var</room_type>
-    <custom_label_0>Aamuaurinko</custom_label_0>
-    <custom_label_1>Uusimaa</custom_label_1>
-    <custom_label_2>ei</custom_label_2>
-    <custom_label_3>200-300k</custom_label_3>
-    <custom_label_4>valmistuu 2028</custom_label_4>
-    <address>
-      <component name="addr1">Auringonkehrä 2 D 87</component>
-      <component name="city">Vantaa</component>
-      <component name="region">Uusimaa</component>
-      <component name="postal_code">01340</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121711_939188_leinela-aamuaurinko-d87.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
-    </image>
-  </listing>
-  <listing>
-    <home_listing_id>ta2454</home_listing_id>
-    <name>1h, 26 m² · Vantaa</name>
-    <availability>for_sale</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2454/</url>
-    <price>148900 EUR</price>
-    <sales_price>44651 EUR</sales_price>
-    <property_type>apartment</property_type>
-    <num_rooms>1</num_rooms>
-    <rooms_label>1h</rooms_label>
-    <area_size>26</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2028</year_built>
-    <first_seen>2026-11-11</first_seen>
-    <description>Velaton 148 900 €</description>
-    <company_name>Asunto Oy Vantaan Aamuaurinko D 82</company_name>
-    <location>Vantaa</location>
-    <room_type>1h+kt</room_type>
-    <custom_label_0>Aamuaurinko</custom_label_0>
-    <custom_label_1>Uusimaa</custom_label_1>
-    <custom_label_2>ei</custom_label_2>
-    <custom_label_3>alle 200k</custom_label_3>
-    <custom_label_4>valmistuu 2028</custom_label_4>
-    <address>
-      <component name="addr1">Auringonkehrä 2 D 82</component>
-      <component name="city">Vantaa</component>
-      <component name="region">Uusimaa</component>
-      <component name="postal_code">01340</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121610_483385_leinela-aamuaurinko-d82.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
-    </image>
-  </listing>
-  <listing>
     <home_listing_id>ta2460</home_listing_id>
     <name>1h, 55 m² · Vantaa</name>
     <availability>for_sale</availability>
@@ -6479,6 +6523,66 @@
     </address>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121900_440236_leinela-aamuaurinko-d91.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
+    </image>
+  </listing>
+  <listing>
+    <home_listing_id>ta2459</home_listing_id>
+    <name>3h, 45,5 m² · Vantaa</name>
+    <availability>for_sale</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2459/</url>
+    <price>222900 EUR</price>
+    <sales_price>66822 EUR</sales_price>
+    <property_type>apartment</property_type>
+    <num_beds>2</num_beds>
+    <num_rooms>3</num_rooms>
+    <rooms_label>3h</rooms_label>
+    <area_size>45</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2028</year_built>
+    <first_seen>2026-11-22</first_seen>
+    <description>Velaton 222 900 €</description>
+    <company_name>Asunto Oy Vantaan Aamuaurinko D 87</company_name>
+    <location>Vantaa</location>
+    <room_type>2h+kt+var</room_type>
+    <custom_label_0>Aamuaurinko</custom_label_0>
+    <custom_label_1>Uusimaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>200-300k</custom_label_3>
+    <custom_label_4>valmistuu 2028</custom_label_4>
+    <address>
+      <component name="addr1">Auringonkehrä 2 D 87</component>
+      <component name="city">Vantaa</component>
+      <component name="region">Uusimaa</component>
+      <component name="postal_code">01340</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109121711_939188_leinela-aamuaurinko-d87.jpg</url>
     </image>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
@@ -6754,6 +6858,69 @@
     </image>
   </listing>
   <listing>
+    <home_listing_id>ta2468</home_listing_id>
+    <name>4h, 76 m² · Vantaa</name>
+    <availability>sale_pending</availability>
+    <listing_type>for_sale_by_agent</listing_type>
+    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2468/</url>
+    <price>349900 EUR</price>
+    <sales_price>104973 EUR</sales_price>
+    <property_type>apartment</property_type>
+    <num_beds>3</num_beds>
+    <num_rooms>4</num_rooms>
+    <rooms_label>4h</rooms_label>
+    <area_size>76</area_size>
+    <area_size_unit>sqm</area_size_unit>
+    <year_built>2028</year_built>
+    <first_seen>2026-11-11</first_seen>
+    <description>Velaton 349 900 €</description>
+    <company_name>Asunto Oy Vantaan Aamuaurinko D 96</company_name>
+    <location>Vantaa</location>
+    <room_type>4h+kt+s+var</room_type>
+    <highlights>Ylin kerros · Vaatehuone</highlights>
+    <highlight_1>Ylin kerros</highlight_1>
+    <highlight_2>Vaatehuone</highlight_2>
+    <custom_label_0>Aamuaurinko</custom_label_0>
+    <custom_label_1>Uusimaa</custom_label_1>
+    <custom_label_2>ei</custom_label_2>
+    <custom_label_3>300-400k</custom_label_3>
+    <custom_label_4>valmistuu 2028</custom_label_4>
+    <address>
+      <component name="addr1">Auringonkehrä 2 D 96</component>
+      <component name="city">Vantaa</component>
+      <component name="region">Uusimaa</component>
+      <component name="postal_code">01340</component>
+      <component name="country">FI</component>
+    </address>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109122015_192532_leinela-aamuaurinko-d96.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
+    </image>
+    <image>
+      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
+    </image>
+  </listing>
+  <listing>
     <home_listing_id>ta2469</home_listing_id>
     <name>4h, 81 m² · Vantaa</name>
     <availability>for_sale</availability>
@@ -6852,69 +7019,6 @@
     </address>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109122042_718838_leinela-aamuaurinko-d98.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095607_754595_vantaan-leinela-aamuaurinko-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095616_890671_arkta-vantaan-aamuaurinko-81m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095615_092691_arkta-vantaan-aamuaurinko-55m2.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095624_030643_vantaan-leinela-aamuaurinko-myyntivaltit-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095620_473721_vantaan-leinela-rautatieasema-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095625_736576_vantaan-leinela-alueena-pdx.jpg</url>
-    </image>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109101543_459609_leinela-aamuaurinko-asema.jpg</url>
-    </image>
-  </listing>
-  <listing>
-    <home_listing_id>ta2468</home_listing_id>
-    <name>4h, 76 m² · Vantaa</name>
-    <availability>sale_pending</availability>
-    <listing_type>for_sale_by_agent</listing_type>
-    <url>https://www.arkta.fi/asunnot/aamuaurinko/ta2468/</url>
-    <price>349900 EUR</price>
-    <sales_price>104973 EUR</sales_price>
-    <property_type>apartment</property_type>
-    <num_beds>3</num_beds>
-    <num_rooms>4</num_rooms>
-    <rooms_label>4h</rooms_label>
-    <area_size>76</area_size>
-    <area_size_unit>sqm</area_size_unit>
-    <year_built>2028</year_built>
-    <first_seen>2026-11-11</first_seen>
-    <description>Velaton 349 900 €</description>
-    <company_name>Asunto Oy Vantaan Aamuaurinko D 96</company_name>
-    <location>Vantaa</location>
-    <room_type>4h+kt+s+var</room_type>
-    <highlights>Ylin kerros · Vaatehuone</highlights>
-    <highlight_1>Ylin kerros</highlight_1>
-    <highlight_2>Vaatehuone</highlight_2>
-    <custom_label_0>Aamuaurinko</custom_label_0>
-    <custom_label_1>Uusimaa</custom_label_1>
-    <custom_label_2>ei</custom_label_2>
-    <custom_label_3>300-400k</custom_label_3>
-    <custom_label_4>valmistuu 2028</custom_label_4>
-    <address>
-      <component name="addr1">Auringonkehrä 2 D 96</component>
-      <component name="city">Vantaa</component>
-      <component name="region">Uusimaa</component>
-      <component name="postal_code">01340</component>
-      <component name="country">FI</component>
-    </address>
-    <image>
-      <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109122015_192532_leinela-aamuaurinko-d96.jpg</url>
     </image>
     <image>
       <url>https://www.arkta.fi/wp-content/uploads/pdx/full/20261109095618_652591_arkta-vantaan-aamuaurinko-45.5m2.jpg</url>
